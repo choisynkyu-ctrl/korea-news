@@ -1,422 +1,343 @@
 {
-  "headline_of_day": "민주당의 최민희 최고위원 중징계 결정으로 여야 모두 내부 계파 갈등이 격화되는 가운데, 정부의 야간근무 제한 추진과 정년연장 논의 등 주요 민생·노동 현안이 부각되고 있습니다.",
-  "market_headline": "코스피가 반도체와 2차전지 반등 및 증안펀드 확대 기대감에 힘입어 4.34% 급등한 4,915.68을 기록했고 원/달러 환율은 1,333.00원으로 하락했습니다.",
-  "market_comment": "27일 코스피는 외국인 매수세와 엔비디아발 우려 완화 속에 전일 대비 4.34% 오른 4,915.68로 마감했습니다. 삼성전자(+4.55%)와 SK하이닉스(+5.41%) 등 대형 반도체주가 강세를 이끌었고 필라델피아 반도체 지수도 4.69% 급등했습니다. 다만 코스피는 최근 1개월간 18.24% 하락한 상태이며, 시장에서는 증안펀드의 20조~40조 원 확대 편성 가능성에 주목하고 있습니다.",
+  "headline_of_day": "내년도 예산안 법정 시한을 앞두고 여야 대치가 이어지는 가운데 동해 초대형 AI 데이터센터 착공과 증시안정펀드 출자 논의 등 경제 전열 정비가 본격화하고 있습니다.",
+  "market_headline": "주말·휴일로 새 거래가 없습니다. 시장 숫자는 11/27 종가 기준입니다.",
+  "market_comment": "",
   "stories": [
     {
       "rank": 1,
-      "category": "정치",
-      "title": "민주당 윤리심판원, 최민희 '당원권 정지 2년' 중징계",
-      "summary": "더불어민주당 윤리심판원이 최민희 수석최고위원에 대해 품위 훼손 등을 이유로 당원 자격정지 2년의 중징계를 의결했습니다. 징계가 최종 확정되면 최 최고위원은 당직이 박탈되고 2028년 차기 총선 출마가 불가능해집니다. 최 최고위원 측은 수용할 수 없다며 즉각 재심을 신청하겠다고 밝혀 계파 갈등이 격화되고 있습니다.",
-      "why_it_matters": "여당 지도부 내 친명계와 친청계 간의 권력 다툼이 전면전으로 번지며 향후 국정 운영과 당내 역학 구도에 큰 파장을 미칠 수 있습니다.",
-      "related": [],
+      "category": "IT/과학",
+      "title": "강원 동해 아시아 최대 AI 데이터센터 착공",
+      "summary": "강원도 동해시에서 아시아 최대 규모 수준의 GS AI 데이터센터 착공식이 열렸으며, 최대 120조원 규모의 투자가 추진됩니다. 착공식에 참석한 이재명 대통령은 한국이 세계 AI 경쟁에서 선도국가로 자리 잡을 수 있도록 정부 역량을 총동원하겠다고 밝혔습니다.",
+      "why_it_matters": "국내 초대형 AI 인프라 구축은 고성능 반도체 수요 창출과 전력·냉각 설비 등 연관 산업 생태계 성장을 견인합니다.",
+      "related": [
+        "삼성전자",
+        "SK하이닉스",
+        "LS ELECTRIC"
+      ],
       "sources": [
         {
           "name": "한겨레",
-          "title": "[사설] 최민희 중징계 결정, ‘당내 내전’으로 이어져선 안돼",
-          "link": "https://www.hani.co.kr/arti/opinion/editorial/1289498.html"
-        },
-        {
-          "name": "한겨레",
-          "title": "최민희 ‘당원 정지 2년’ 중징계에 “수용 하기 어렵다”…민주 내홍 격화",
-          "link": "https://www.hani.co.kr/arti/politics/politics_general/1289494.html"
+          "title": "이 대통령 “AI 경쟁서 한 걸음 앞서야 선도국가…모든 역량 동원할 것”",
+          "link": "https://www.hani.co.kr/arti/politics/bluehouse/1289529.html"
         },
         {
           "name": "경향신문",
-          "title": "최민희 ‘당원 자격정지 2년’ 확정 땐 차기 총선 출마 불가능···계파갈등 전면전 치닫나",
-          "link": "https://www.khan.co.kr/article/202611272005001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-        },
-        {
-          "name": "경향신문",
-          "title": "[속보] 최민희, ‘당원 자격정지 2년’ 중징계에 “수용 어려워…재심 신청”",
-          "link": "https://www.khan.co.kr/article/202611271819001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-        },
-        {
-          "name": "경향신문",
-          "title": "[속보] 민주당 윤리심판원, 최민희 중징계 의결…“당원 자격정지 2년”",
-          "link": "https://www.khan.co.kr/article/202611271807001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-        },
-        {
-          "name": "경향신문",
-          "title": "[속보] 민주당 윤리심판원 “최민희 당직자격정지 이상 중징계”…구체 수위는 발표 안해",
-          "link": "https://www.khan.co.kr/article/202611271725001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-        },
-        {
-          "name": "동아일보",
-          "title": "최민희 ‘당원권 정지 2년’… 전면전 치닫는 명청갈등",
-          "link": "https://www.donga.com/news/Politics/article/all/20261127/135106376/2"
-        },
-        {
-          "name": "동아일보",
-          "title": "최민희 징계 확정땐 차기 총선 출마 못해… 친청 “김민석도 징계”",
-          "link": "https://www.donga.com/news/Politics/article/all/20261127/135106481/2"
-        },
-        {
-          "name": "조선일보",
-          "title": "최민희 당원권 2년 정지… 김민석 ‘신천지’ 경징계 땐 전면전 불가피",
-          "link": "https://www.chosun.com/politics/assembly/2026/11/28/R6MDWXBFWNGY3GBNUR57MKL4KQ/"
+          "title": "이 대통령 “총성 없는 전쟁서 ‘한 걸음 먼저’ 선도국으로”…‘3대 메가’ 동해 GS 데이터센터 첫 삽",
+          "link": "https://www.khan.co.kr/article/202611281234001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
         },
         {
           "name": "SBS",
-          "title": "'당원권 2년 정지' 중징계…\"수용 불가 재심 신청\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867470"
+          "title": "이 대통령, 3주 연속 현장 방문…\"AI 선도국가에 모든 역량 동원\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867913"
         },
         {
           "name": "SBS",
-          "title": "다음 총선 길 막히나…'당원권 2년 정지' 배경은 (풀영상)",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867319"
+          "title": "이 대통령, 강원 AIDC 착공식 참석…\"아시아 최대 규모 인프라\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867923"
         },
         {
           "name": "SBS",
-          "title": "\"수용 불가, 재심 신청\" 최민희 측 반발…다음 행보는?",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867301"
-        },
-        {
-          "name": "SBS",
-          "title": "'당원권 2년 정지' 중징계…최고위원직 박탈 위기",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867300"
-        },
-        {
-          "name": "SBS",
-          "title": "최민희 '당원권 2년 정지' 중징계…\"수용 불가, 재심 신청\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867257"
-        },
-        {
-          "name": "SBS",
-          "title": "민주당 윤리심판원, 최민희 최고위원 '당원자격 정지 2년' 의결",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867192"
-        },
-        {
-          "name": "SBS",
-          "title": "최민희 징계 수위 오늘 결정될 듯…윤리심판원 심의 중",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008866953"
+          "title": "이 대통령 \"전세계 AI 경쟁서 선도국가 되도록 모든 역량 동원\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867832"
         },
         {
           "name": "JTBC",
-          "title": "최민희 '당원권 정지 2년' 중징계에…\"수용 불가\" 재심 신청",
-          "link": "https://news.jtbc.co.kr/article/NB12330246"
+          "title": "미 관세 압박에도 AI 현장으로…이 대통령 \"세계 기준 세울 것\"",
+          "link": "https://news.jtbc.co.kr/article/NB12330310"
         },
         {
           "name": "JTBC",
-          "title": "[맞수토론] \"당직자격정지 이상의 중징계\"…최민희 차기 총선 먹구름",
-          "link": "https://news.jtbc.co.kr/article/NB12330197"
+          "title": "이 대통령 \"AI 선도 국가로 자리 잡도록 정부 역량 총동원\"",
+          "link": "https://news.jtbc.co.kr/article/NB12330288"
         },
         {
-          "name": "JTBC",
-          "title": "민주당 윤리심판원, 최민희 중징계 의결…최소 당직 자격 정지",
-          "link": "https://news.jtbc.co.kr/article/NB12330238"
+          "name": "연합뉴스",
+          "title": "아시아 최대 규모 동해 GS AI데이터센터 첫 삽…최대 120조원",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1penppMHc1bExJS0JDaV9RY0NHQXNiNVp4SXY4eklwellMcmQ5eVpSUWpnUy0yUl9JZFlnNnozcWFQMzhFZDJwM0Vhb0w3WVNtUF9seXRZWGVHWFXSAWBBVV95cUxORXJNNXMyNlFER0JiODc0V1B3NkNvUGVzUlNpeGlMX244Uk1BNjVWMW5Camg5OXVMWnZyOWY2WlhMRlhlV185NXZIdWE5ZE5JYzI2eDhiMG9BN3pfM0VlLWE?oc=5"
         },
         {
-          "name": "JTBC",
-          "title": "7시간 논의 끝…민주당 윤리심판원 \"최민희 중징계 결론\"",
-          "link": "https://news.jtbc.co.kr/article/NB12330220"
-        },
-        {
-          "name": "JTBC",
-          "title": "[속보] 민주 윤리심판원 “최민희 중징계 의결”…최소 당직 자격 정지",
-          "link": "https://news.jtbc.co.kr/article/NB12330224"
+          "name": "KBC광주방송",
+          "title": "李대통령 \"AI 경쟁 선도국가 위해 총력 지원\"…'메가프로젝트' 동해 데이터센터 착공",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTam9TZkNmTnR6bWRPOWNwOFU1LTF2cGNfVVFIRU5OUGhDWnFPTnpPTGZOQ1oybXotRDVWTjVzRThJNmFXdmVGcE4xbGJNdTVyd1JRcUZsRzU1eThXbk03YTR0NmNzZTRqdGQyQ2I2SmxaUEpCMjJHTmhkWQ?oc=5"
         }
       ],
       "llm_rank": 2,
-      "outlets": 6,
-      "score": 0.957
+      "outlets": 5,
+      "score": 0.877
     },
     {
       "rank": 2,
-      "category": "증시/금융",
-      "title": "코스피 4.34% 급등 4,915선 회복…반도체주 훈풍",
-      "summary": "코스피가 엔비디아발 AI 우려 완화와 외국인 저가 매수세 유입에 힘입어 전일 대비 4.34% 오른 4,915.68로 마감했습니다. 삼성전자가 4.55%, SK하이닉스가 5.41% 상승하며 증시 반등을 주도했습니다. 금융시장에서는 약 10조7천억 원 규모의 증권시장안정펀드가 20조~40조 원으로 확대 투입될 수 있다는 기대감도 작용했습니다.",
-      "why_it_matters": "반도체 대형주 중심의 반등세와 정책 펀드 기대감이 최근 1개월간 지속된 국내 증시 급락세를 진정시키는 전환점이 될지 주목됩니다.",
+      "category": "국제/외교",
+      "title": "수출통제 엔비디아 최신 칩 中 반입 정황에 청문회 촉각",
+      "summary": "미국의 대중 수출통제 대상인 엔비디아의 최첨단 AI 반도체 ‘블랙웰’이 중국 내 데이터센터 서버에 탑재된 정황이 보도되어 파장이 일고 있습니다. 이번 주 미국 의회 청문회에 출석하는 젠슨 황 엔비디아 CEO를 상대로 고강도 규제 및 정치적 압박이 가해질 전망입니다.",
+      "why_it_matters": "미·중 기술 패권 갈등과 엔비디아에 대한 규제 수위는 글로벌 AI 밸류체인과 국내 메모리 반도체 업계 수익성에 중대한 영향을 미칩니다.",
       "related": [
+        "SK하이닉스",
         "삼성전자",
-        "SK하이닉스"
+        "한미반도체"
       ],
       "sources": [
         {
           "name": "연합뉴스",
-          "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
-          "link": "https://www.yna.co.kr/view/AKR20261127144700011"
+          "title": "이번주 의회 불려가는 젠슨황…'적극 두둔' 트럼프 불똥 맞나",
+          "link": "https://www.yna.co.kr/view/AKR20261129006600071"
         },
         {
-          "name": "연합뉴스",
-          "title": "엔비디아발 'AI 조정' 잦아드나…코스피·코스닥, 급등 마감(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261127078351008"
+          "name": "한겨레",
+          "title": "“‘젠슨 황 외도 상대’ 연계 중국 업체에 ‘수출 통제’ 엔비디아 AI 칩 설치”",
+          "link": "https://www.hani.co.kr/arti/international/china/1289521.html"
         },
         {
-          "name": "연합뉴스",
-          "title": "씨티 \"증안펀드 20∼40조 확대 가능…이르면 12월 1∼2조 투입\"",
-          "link": "https://www.yna.co.kr/view/AKR20261127130600008"
+          "name": "경향신문",
+          "title": "‘수출통제’ 엔비디아 블랙웰, 중국 내 서버 탑재 첫 확인···앨리스 황 연계 의심",
+          "link": "https://www.khan.co.kr/article/202611281034001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
         },
         {
-          "name": "연합뉴스",
-          "title": "코스피 4.3% 상승 4,900선 회복…코스닥 8%대 급등 700선 탈환(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261127120451008"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "[특징주] 삼성전자 4.6%·SK하이닉스 5.4% 급등 마감(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261127032851008"
-        },
-        {
-          "name": "매일경제",
-          "title": "“오래 기다렸죠?” 돌아온 외국인…삼전닉스 내다팔더니 ‘이것’ 샀다",
-          "link": "https://www.mk.co.kr/news/stock/12220584"
+          "name": "YTN",
+          "title": "다음 주 청문회 앞둔 젠슨 황, 세계 증시도 '촉각'",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LVDFtNXVjSVh3dVczd2JNcVZpSWp6eFpZVXRvcUc1ZkdacHlQQWNkeUsySnhPM0d4LTdEMklLUXhlbVJWSkg5TWx0UW5LR3c3UzQwU3k5M3dmSEluT2c?oc=5"
         },
         {
           "name": "KBS",
-          "title": "코스피·코스닥 동반 급등…외국인 순매수",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KWmpJNDZVZVBFWDBETjVpR0FaOXprVFdnSWtHSnFoOFBMQ2dMS2lNc01pQWtSeG5HUG5qa1AySVVtVGxrZHJkVG1fRTY2MTl0N3VPc2laMnVtTkk?oc=5"
+          "title": "“엔비디아 칩 블랙웰 중국 반입 확인”…젠슨 황 앞날은?",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9od2JLZGdLMElaLTFvR3l3VjJwX0xNMW1jMURqNjhDaTY2WHNUcFZCMFZfSGxXSW1kRk85UUs5a3g2SC1ldm1nTW1TZXl1enotaU5Dcnp0bnNoakFzSmh5Y0FhYUJ2dw?oc=5"
         },
         {
-          "name": "MBC",
-          "title": "씨티은행 측 \"증안펀드 최대 40조 원으로 커질 수도\" 전망",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LdnNVdUhUcWZwbTc5bFQzTzlpQVY2SmtMWmxsZU15dzhuVGFlYjRWQzBKSURQcFl5V0VWOWE4ZmdjcGtvUk5RWUFWM2w0ckRRV2o4ai1XdjJESjIzdFduU085dVdVQTQyMi1HX2lRRXY5QV800gF0QVVfeXFMTi13NnZ3azY1ZTIzbExLN281QkwzemJYbVFyWE9LelpWNXpMYlpCbTlXbk1tcTdTMFM3cThycHVEVXpzc3FVTFhBQUF6RW9Oa2o0aFFCUGp1QTRoMEs0eGFnREJ3bVozZm1Bbm9FZ3hqZHlnRGI?oc=5"
-        }
-      ],
-      "llm_rank": 1,
-      "outlets": 4,
-      "score": 0.84
-    },
-    {
-      "rank": 3,
-      "category": "경제/정책",
-      "title": "국민연금 적립금, 3분기에만 202조 원 급감",
-      "summary": "올해 3분기 국민연금기금 적립금이 6월 말 대비 202조 원가량 감소한 1천664조 원 수준으로 집계되었습니다. 상반기 수익을 견인했던 국내 증시가 조정을 받고 원화 강세에 따른 외화 환산 이익 감소가 겹쳤기 때문입니다. 다만 1~9월 누적 운용 수익률은 13.28%를 유지했습니다.",
-      "why_it_matters": "국민연금의 자산 규모 변동은 향후 국내 주식 비중 조절과 연금 재정 건전성 논의에 직접적인 영향을 줍니다.",
-      "related": [],
-      "sources": [
-        {
-          "name": "연합뉴스",
-          "title": "국민연금 적립금 석달만에 202조원↓…3분기 수익률 13%",
-          "link": "https://www.yna.co.kr/view/AKR20261127153400530"
-        },
-        {
-          "name": "한겨레",
-          "title": "국민연금 1∼9월 국내주식 수익률 66%…상반기 견주면 반토막",
-          "link": "https://www.hani.co.kr/arti/economy/finance/1289492.html"
-        },
-        {
-          "name": "경향신문",
-          "title": "국민연금, 석달 새 적립금 202조 줄어",
-          "link": "https://www.khan.co.kr/article/202611271805001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-        },
-        {
-          "name": "동아일보",
-          "title": "국민연금 적립금… 석달새 202조 줄어",
-          "link": "https://www.donga.com/news/Society/article/all/20261127/135106505/2"
-        },
-        {
-          "name": "매일경제",
-          "title": "3개월만에 202조원 사라진 국민연금 적립금…국내주식 하락률 가장 컸다",
-          "link": "https://www.mk.co.kr/news/economy/12220533"
-        }
-      ],
-      "llm_rank": 3,
-      "outlets": 5,
-      "score": 0.834
-    },
-    {
-      "rank": 4,
-      "category": "경제/정책",
-      "title": "정부, '연속 야간근로 3일 이하' 제한 권고 추진",
-      "summary": "고용노동부가 근로자 건강권 보호를 위해 연속 야간근무를 3일 이하로 제한하는 권고안을 마련 중입니다. 자정부터 오전 4시까지를 '초심야시간대'로 별도 규정해 집중 관리할 방침입니다. 다만 교대근무 제조업과 병원 등 주요 사업장에 적용하되 새벽배송 등 일부 업종은 제외될 예정입니다.",
-      "why_it_matters": "야간 교대근무 비중이 높은 제조업과 서비스업계의 인력 운용 및 비용 구조 전반에 적지 않은 영향을 줄 전망입니다.",
-      "related": [],
-      "sources": [
-        {
-          "name": "연합뉴스",
-          "title": "정부, '연속 야간근로 3일 이하 제한' 추진…초심야 별도 관리",
-          "link": "https://www.yna.co.kr/view/AKR20261127166100530"
-        },
-        {
-          "name": "경향신문",
-          "title": "정부, 연속 야간노동 3일 이하 제한토록 권고 추진…새벽배송 업무는 제외",
-          "link": "https://www.khan.co.kr/article/202611272236001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-        },
-        {
-          "name": "조선일보",
-          "title": "정부 “야간근무, 연속 3일 이하로”",
-          "link": "https://www.chosun.com/national/labor/2026/11/28/YMPANCXMCNDXDMZO33ZNGBQTWA/"
-        },
-        {
-          "name": "매일경제",
-          "title": "“밤근무 연속 사흘까지만” 같은 야간근무라도 자정~오전 4시 따로 관리한다",
-          "link": "https://www.mk.co.kr/news/society/12220598"
+          "name": "JTBC",
+          "title": "[인터뷰] \"미 정쟁 소재 된 젠슨 황\"…김광석 교수가 짚은 세 가지 쟁점",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01Z1hqWW5HWldEdklfMVJVRTYtcWRtMUIxZW91eUg4Z3QtdDlqYzhTSEhqbk5WRWNZb09JRXVZR3RDRlpKM0NYY2I0Y0wzdzhmUGRrUQ?oc=5"
         }
       ],
       "llm_rank": 4,
-      "outlets": 4,
-      "score": 0.711
+      "outlets": 6,
+      "score": 0.871
     },
     {
-      "rank": 5,
+      "rank": 3,
+      "category": "증시/금융",
+      "title": "금융권 10조~20조 규모 증시안정펀드 조성 회동",
+      "summary": "금융권이 최근 증시 급변동에 대응해 10조원 이상 규모의 증시안정펀드(증안펀드) 출자금 납입 및 자금 조달 방안을 점검하는 회동을 가졌습니다. 5대 금융그룹의 출자 약정액을 그룹별 최대 2조원까지 늘리는 방안이 거론되는 한편, 개인투자자들의 공매도 금지 요구에 대해 금융당국은 난색을 보이고 있습니다.",
+      "why_it_matters": "최근 1개월간 큰 폭 조정을 겪은 국내 주식시장에 대규모 기관 유동성이 공급될지 여부를 가를 핵심 분수령입니다.",
+      "related": [
+        "미래에셋증권",
+        "KB금융",
+        "신한지주"
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "title": "증안펀드 가동 논의에 채권시장도 촉각…추가 출자 규모가 변수",
+          "link": "https://www.yna.co.kr/view/AKR20261128018400008"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향해 주목",
+          "link": "https://www.yna.co.kr/view/AKR20261128025800008"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "증안펀드 20조원까지 커지나…5대 금융 최대 2조씩 검토",
+          "link": "https://www.yna.co.kr/view/AKR20261128040900002"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "10조원대 증안펀드 가동 채비…공매도 금지엔 당국 난색",
+          "link": "https://www.yna.co.kr/view/AKR20261128040600002"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "10조원대 증안펀드 약정사 오늘 회동…출자 여력 점검",
+          "link": "https://www.yna.co.kr/view/AKR20261128037400002"
+        },
+        {
+          "name": "YTN",
+          "title": "증시안정펀드 곧 윤곽...개미투자자 \"공매도 금지 필요\"",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RWGFSOEFtSEdNLVV3NEZMcjBWcU0yeUZfR1Y3TUlkeXBVUURQT2JzOFNMSm04UE0wMFQteUtPMGxBUEdjWTdFQ2g0UXJ5ZjRaYlZnazRaaFNBMDI5dGc?oc=5"
+        }
+      ],
+      "llm_rank": 1,
+      "outlets": 2,
+      "score": 0.68
+    },
+    {
+      "rank": 4,
       "category": "정치",
-      "title": "법사위서 與 장관·의원 충돌…박홍근 \"법사위가 상원이냐\"",
-      "summary": "국회 법제사법위원회 전체회의에서 박홍근 기획예산처 장관이 새만금 예산 관련 여당 의원의 질의에 답변을 거부하며 파행을 빚었습니다. 박 장관은 서영교 법사위원장을 향해 상원이냐고 반발했고 여당 의원들은 강하게 항의했습니다. 결국 회의는 개회 15분 만에 정회되는 등 초유의 당정 충돌 상황이 발생했습니다.",
-      "why_it_matters": "내년도 예산안 심사 기한을 앞두고 내각과 여당 간의 갈등이 국회 파행으로 번지면서 예산 처리 지연 우려를 낳고 있습니다.",
+      "title": "예산안 법정 시한 사흘 앞…'미래대응기금' 평행선",
+      "summary": "내년도 예산안 법정 처리 시한(12월 2일)이 사흘 앞으로 다가왔으나, 162조원 규모 미래대응기금 신설 등을 둘러싸고 여야 대치가 이어지고 있습니다. 야당은 재정 건전성 악화와 미래세대 부담을 들어 전면 재검토를 촉구하는 반면, 여당은 재정 안정 방파제라며 단독 처리 가능성까지 시사했습니다.",
+      "why_it_matters": "국가 예산의 법정 시한 내 통과 여부와 미래대응기금 규모는 내년 정부 재정 지출과 거시 경제 정책 전반에 직결됩니다.",
       "related": [],
       "sources": [
         {
-          "name": "한겨레",
-          "title": "법사위 당정 충돌 왜…박홍근 “상원이냐” vs 서영교 “이런 장관 처음”",
-          "link": "https://www.hani.co.kr/arti/politics/politics_general/1289499.html"
+          "name": "연합뉴스",
+          "title": "사흘앞 시한에도 미래기금 평행선…與, 예산안 단독 처리 나서나",
+          "link": "https://www.yna.co.kr/view/AKR20261128038400001"
         },
         {
-          "name": "동아일보",
-          "title": "박홍근 “법사위가 상원이냐”… 민주당 장관이 與의원 이례적 비판",
-          "link": "https://www.donga.com/news/Politics/article/all/20261127/135106477/2"
-        },
-        {
-          "name": "조선일보",
-          "title": "박홍근 “법사위답게 하라” 서영교 “충격”… 민주당 장관·의원끼리 법사위에서 충돌",
-          "link": "https://www.chosun.com/politics/assembly/2026/11/28/S7SU75MCUBCKZC3XQFSW42NC4M/"
+          "name": "경향신문",
+          "title": "예산안 시한 나흘앞인데…‘방파제 vs 빚잔치’ 여야 샅바싸움 치열",
+          "link": "https://www.khan.co.kr/article/202611281406001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
         },
         {
           "name": "SBS",
-          "title": "\"법사위가 상원?\" vs \"충격적\"…민주당끼리 충돌",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867475"
+          "title": "나흘 앞 다가온 예산안 처리 시한…여야, 미래대응기금 '평행선'",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867776"
         },
         {
-          "name": "JTBC",
-          "title": "[비하인드 뉴스] '박홍근 vs 서영교' 붙자…\"너무하네\" 거든 건 국힘",
-          "link": "https://news.jtbc.co.kr/article/NB12330242"
-        },
-        {
-          "name": "JTBC",
-          "title": "박홍근 장관 답변 거부…'이런 경우 처음' 법사위 초유 상황 [현장영상]",
-          "link": "https://news.jtbc.co.kr/article/NB12330188"
+          "name": "SBS",
+          "title": "국민의힘 \"정권은 떠나지만, 국민이 갚을 빚은 임기 없어\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867708"
         }
       ],
-      "llm_rank": 6,
+      "llm_rank": 3,
+      "outlets": 3,
+      "score": 0.674
+    },
+    {
+      "rank": 5,
+      "category": "국제/외교",
+      "title": "김정은 방중설 확산에 국정원 동향 주시",
+      "summary": "김정은 북한 국무위원장의 중국 방문이 임박했다는 관측과 단둥 일대 통제 정황이 잇따르자 국가정보원은 관련 동향을 예의주시하고 있다고 밝혔습니다. 북한이 12월 하순 노동당 전원회의 소집을 예고한 가운데, 북·중 정상회담을 통해 향후 대미·대남 협상 문턱을 높이려 한다는 분석이 제기됩니다.",
+      "why_it_matters": "북·중 밀착과 북미 대화 재개 여부는 한반도 지정학적 리스크와 방산·남북경협 관련 금융시장의 심리에 직결됩니다.",
+      "related": [
+        "한화에어로스페이스",
+        "한화시스템"
+      ],
+      "sources": [
+        {
+          "name": "한겨레",
+          "title": "연말 전원회의 소집한 북한…북미 대화 메시지 낼까",
+          "link": "https://www.hani.co.kr/arti/politics/defense/1289524.html"
+        },
+        {
+          "name": "한겨레",
+          "title": "‘김정은 추가 방중설’에 국정원 “여러 동향 주시 중”",
+          "link": "https://www.hani.co.kr/arti/politics/defense/1289523.html"
+        },
+        {
+          "name": "경향신문",
+          "title": "김정은 또 중국 방문할까…국정원 “여러 동향 주시 중”",
+          "link": "https://www.khan.co.kr/article/202611281207001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+        },
+        {
+          "name": "SBS",
+          "title": "북중 정상회담 임박?…\"의외로 가까운 시기\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868010"
+        },
+        {
+          "name": "SBS",
+          "title": "'김정은 추가 방중설'에 국정원 \"여러 동향 주시 중\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867914"
+        },
+        {
+          "name": "SBS",
+          "title": "김정은 추가 방중설에…국정원 \"여러 동향 주시 중\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867780"
+        },
+        {
+          "name": "JTBC",
+          "title": "국정원, '김정은 방중설'에 촉각…북·미 대화 논의 가능성도",
+          "link": "https://news.jtbc.co.kr/article/NB12330328"
+        },
+        {
+          "name": "JTBC",
+          "title": "국정원, 김정은 추가 방중 가능성에 \"여러 동향을 주시 중\"",
+          "link": "https://news.jtbc.co.kr/article/NB12330285"
+        },
+        {
+          "name": "동아일보",
+          "title": "김정은, G20 앞 訪中 가능성… 美 압박하며 ‘대화 문턱 높이기’",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54aW5qcVF6TWZub3piYk1qalE4ZE1VX0V0VnVDdGdYeW1BX3VPY3RQZDdfX25zMFFKR2M1M0N0LW01N0d5WUdfTXdQRVNZaEVHYktkeG9TX2FZd0lQN3JaRDgyX3pGdjV4NnZISDZMSWY1M1VrMm5N0gFmQVVfeXFMUFNHMEJuZVBsd1F6c2c4ZnRPMHhJVmFTOXVoUWtFYUJJa3ZJMFNqb1l5X2dNSk5YRXVuSUUyaXVVVGtIdmRvM0ZYa2Jkb2tSdGZZYm9ZQmk0N3NKalBOUUJhQ0xVYXhn?oc=5"
+        }
+      ],
+      "llm_rank": 8,
       "outlets": 5,
-      "score": 0.706
+      "score": 0.62
     },
     {
       "rank": 6,
       "category": "정치",
-      "title": "국힘 '하명 징계' 갈등 격화…장동혁 \"복당해도 재징계\"",
-      "summary": "국민의힘 중앙윤리위원회의 한동훈 전 대표 징계를 둘러싸고 당권파와 친한계 간의 갈등이 극단으로 치닫고 있습니다. 장동혁 대표는 한 의원이 복당하더라도 다시 징계할 수 있다고 선을 그었으며 내달 2일 관련 긴급 의원총회가 소집되었습니다. 당내에서는 계파 충돌로 인한 리더십 진공상태를 우려하는 목소리가 높습니다.",
-      "why_it_matters": "보수 야당의 극심한 내홍은 정기국회 예산안 및 법안 심사 국면에서 야당의 원내 견제력을 크게 약화시키고 있습니다.",
+      "title": "野 '조작기소 특검' 대전 장외집회…與 조희대 탄핵 추진 대립",
+      "summary": "국민의힘은 대전에서 대규모 규탄대회를 열고 민주당의 조작기소 특검 임명 요구와 조희대 대법원장 탄핵 추진을 ‘이재명 탈옥 시도’라며 강력 비판했습니다. 반면 여당은 대법원장 탄핵소추안 발의를 검토하며 12·3 비상계엄에 대한 야당 지도부의 명확한 입장 표명을 요구해 정국 경색이 심화하고 있습니다.",
+      "why_it_matters": "사법부 수장 탄핵과 특검 임명을 둘러싼 여야의 극한 대립은 국회 파행을 부르고 정기국회 법안 처리를 지연시킬 수 있습니다.",
       "related": [],
       "sources": [
         {
-          "name": "한겨레",
-          "title": "“당 꼬라지” “탈당” “민주당 세작”…국힘 흔든 ‘조작 징계’ 뭐길래 [뉴스AS]",
-          "link": "https://www.hani.co.kr/arti/politics/assembly/1289507.html"
-        },
-        {
-          "name": "경향신문",
-          "title": "[사설]12·3 내란 2주년에 장외 나가겠다는 장동혁 대표 귀엔 “당 꼬라지” 탄식 안들리나",
-          "link": "https://www.khan.co.kr/article/202611271809001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-        },
-        {
-          "name": "동아일보",
-          "title": "‘하명 징계’ 싸움에 리더십 실종 국힘… 장동혁 “한동훈 복당해도 다시 징계”",
-          "link": "https://www.donga.com/news/Politics/article/all/20261127/135106479/2"
-        },
-        {
-          "name": "조선일보",
-          "title": "장동혁 “한동훈 복당해도 다시 징계 가능”",
-          "link": "https://www.chosun.com/politics/assembly/2026/11/28/ECKONTYWC5CLHOBGZRCIN6R5RU/"
+          "name": "SBS",
+          "title": "장동혁 \"재판 재개는 국민의 발포 명령\"…국민의힘, 대전서 규탄대회",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868034"
         },
         {
           "name": "SBS",
-          "title": "[여담야담] \"복당해도 재징계\"…장동혁 '강경' 대응",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008866819"
+          "title": "닷새 앞 다가온 '12·3'…민주, \"계엄, 내란 맞나\" 장동혁에 답변 요구",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867791"
+        },
+        {
+          "name": "SBS",
+          "title": "정점식, 대통령 특검 임명 회피 가능성 제기하며 \"비겁하게 행동 말라\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867767"
+        },
+        {
+          "name": "SBS",
+          "title": "국민의힘 \"'공소 취소' 방아쇠 당긴다면 정권 퇴출의 날이 될 것\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867672"
         },
         {
           "name": "JTBC",
-          "title": "[비하인드 뉴스] 배현진 \"장동혁 안광 기묘해\"…또 눈빛 공격",
-          "link": "https://news.jtbc.co.kr/article/NB12330216"
+          "title": "특검·인사 겨냥 \"이재명 탈옥 시도\"…장동혁, 주말 대여 공세",
+          "link": "https://news.jtbc.co.kr/article/NB12330321"
         },
         {
-          "name": "JTBC",
-          "title": "'박근혜 수사 전력' 언급하며 \"한동훈, 보수 궤멸시켜\"",
-          "link": "https://news.jtbc.co.kr/article/NB12330200"
+          "name": "에너지경제신문",
+          "title": "“다음 내 차례?” 폭풍전야 사법부…사법파동 조짐도",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1UY2V5VGhaUkdESS1ydHc0TDlLMElWUXZMUFV2VzhnT1VZVkVOOEQ0RzlIeE5mNXJWd2IteWk5bUZFdnhZY0JwY2xIdkFRQzQ4WWphREQ3a3dXbzFONXJVdlUtcw?oc=5"
         },
         {
-          "name": "JTBC",
-          "title": "[맞수토론] \"또 제명하겠다\"는 장동혁…야권서 \"전략 없다\" 냉정한 평가",
-          "link": "https://news.jtbc.co.kr/article/NB12330196"
+          "name": "조선일보",
+          "title": "대전으로 간 국힘 장외집회... \"조희대 탄핵은 법원 인사 겨냥\"",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcVAyRGlMVnFfMzJPaVF1elJSdVNLaG5DNTF3MWJKTDBUWUtxRGdjaXVxN0Z6WGExaHcwazFsQ3NaZHVxZWlSc0MtTUVFWC1YUy1sSmQxMEpIWHAxOUJEV3NON3dDVTNZUnpUem1IMGw0VnNPMGZZdGswSk9uVG51LW53aF94eXU5RkxjWnhXczc?oc=5"
         }
       ],
-      "llm_rank": 9,
-      "outlets": 6,
-      "score": 0.657
+      "llm_rank": 6,
+      "outlets": 3,
+      "score": 0.546
     },
     {
       "rank": 7,
-      "category": "경제/정책",
-      "title": "노사 '정년 65세 연장' 협의 또 불발…연내 입법 진통",
-      "summary": "더불어민주당 정년연장특별위원회가 10개월 만에 노사 협의를 재개했으나 현행 60세인 법정 정년을 65세로 단계적 연장하는 방식을 두고 합의 도출에 실패했습니다. 경영계와 노동계의 이견이 좁혀지지 않은 가운데 여당은 중재안을 바탕으로 연내 입법 추진을 검토하고 있습니다. 다음 달 2일 마지막 회의가 예정되어 있습니다.",
-      "why_it_matters": "초고령 사회 진입에 따른 청년 고용 시장과 기업의 임금체계 개편, 국민연금 수급 연령 연계 등 사회경제 전반의 핵심 쟁점입니다.",
+      "category": "정치",
+      "title": "최민희 중징계 후폭풍…與 계파 갈등 격화",
+      "summary": "더불어민주당 윤리심판원이 친청(친정청래)계 최민희 최고위원에게 자격정지 중징계를 내린 후 당내 계파 갈등이 거리 집회로 번졌습니다. 친청계 당원들은 김민석 대표의 사퇴와 중징계를 요구하고 나섰으나 김 대표는 관련 질의에 말을 아끼며 침묵을 유지했습니다.",
+      "why_it_matters": "여당 내 권력 구도와 계파 간 갈등 격화는 향후 국정 동력과 주요 입법 과제 추진력에 불안 요인으로 작용합니다.",
       "related": [],
       "sources": [
         {
-          "name": "동아일보",
-          "title": "‘정년 65세 연장’ 與중재안 노사 합의 불발",
-          "link": "https://www.donga.com/news/Society/article/all/20261127/135106374/2"
-        },
-        {
-          "name": "조선일보",
-          "title": "與, 2037년 정년 65세로… 2029년부터 단계적 연장",
-          "link": "https://www.chosun.com/national/labor/2026/11/28/C5SVVEJTTNFE7HPORY4MASNR3Y/"
-        },
-        {
-          "name": "SBS",
-          "title": "10달 만에 만났지만…'65세 정년 연장' 합의 실패",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867471"
-        },
-        {
-          "name": "SBS",
-          "title": "시작부터 날 선 대화…'정년 연장' 합의 또 불발",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867270"
-        },
-        {
-          "name": "SBS",
-          "title": "'10개월만 회동' 정년연장특위 노사합의 불발",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008866982"
-        }
-      ],
-      "llm_rank": 5,
-      "outlets": 3,
-      "score": 0.589
-    },
-    {
-      "rank": 8,
-      "category": "산업/기업",
-      "title": "SK하이닉스, 자사주 매수 속도 2배 확대…주주가치 제고",
-      "summary": "SK하이닉스가 최근 글로벌 메모리 반도체 주가 변동성 확대에 대응해 일일 자사주 매수 주문량을 기존의 2배 수준으로 높이기로 결정했습니다. 정규장에서 주가가 5.41% 반등한 가운데 회사의 주가 방어 및 주주가치 제고 의지를 명확히 한 조치입니다. 시장에서는 대규모 배당과 함께 주가 안정화에 기여할지 주목하고 있습니다.",
-      "why_it_matters": "대형 기술주의 적극적인 자사주 매입 정책은 코스피 시장의 투자심리를 지지하는 강력한 안전판 역할을 할 수 있습니다.",
-      "related": [
-        "SK하이닉스",
-        "반도체"
-      ],
-      "sources": [
-        {
           "name": "연합뉴스",
-          "title": "SK하이닉스, 자사주 일일 매수 주문량 2배로…주주가치 제고",
-          "link": "https://www.yna.co.kr/view/AKR20261127165200003"
+          "title": "친청계, 崔징계에 전방위 투쟁 돌입 모드…與내전 '악화일로'",
+          "link": "https://www.yna.co.kr/view/AKR20261128047800001"
         },
         {
-          "name": "연합뉴스",
-          "title": "[특징주] 삼성전자 4.6%·SK하이닉스 5.4% 급등 마감(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261127032851008"
+          "name": "SBS",
+          "title": "'최민희 중징계' 묻자 침묵…국회 밖으로까지 파장",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868015"
         },
         {
-          "name": "매일경제",
-          "title": "한국서 5% 뛴 SK하이닉스, 미국선 7%대 급등…나스닥도 2.31%↑",
-          "link": "https://www.mk.co.kr/news/stock/12220603"
+          "name": "SBS",
+          "title": "김민석 \"10대부터 크는 정당 돼야\"…최민희 중징계엔 말 아껴",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867931"
+        },
+        {
+          "name": "SBS",
+          "title": "최민희 중징계 후폭풍…오늘 '김민석 사퇴' 촉구 집회",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867915"
+        },
+        {
+          "name": "SBS",
+          "title": "최민희 '2년 정지' 징계에 친청 반발…오늘 '김민석 사퇴' 촉구 집회",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867774"
         },
         {
           "name": "JTBC",
-          "title": "[뉴스룸 오프닝] 배당금 '30조' 풀었다 / '노란 디올' 선물의 목적 / 당원권 2년 정지",
-          "link": "https://news.jtbc.co.kr/article/NB12330228"
-        },
-        {
-          "name": "네이버페이 머니스토리",
-          "title": "내 계좌엔 얼마 들어올까? 역대급 배당금 쏘는 삼성전자",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXRlBHOHpxOTVUYk5waVAxTkNRTHQ0UmxQVlJybXdnUU5HU0tQVWo5QWFTd0Nna3V1QUR2SnJRV2tHVUFkSlA4aS1taWRqVG0wdEE?oc=5"
+          "title": "\"최민희가 중징계면 김민석은 제명\"…민주당 계파 갈등 격화",
+          "link": "https://news.jtbc.co.kr/article/NB12330323"
         }
       ],
       "llm_rank": 7,
@@ -424,69 +345,77 @@
       "score": 0.503
     },
     {
-      "rank": 9,
-      "category": "사회",
-      "title": "인터넷우체국 해킹으로 하루치만 11만여 명 정보 유출",
-      "summary": "인터넷우체국이 해외 IP를 통한 해킹 공격을 받아 고객 개인정보가 유출된 사실이 확인되어 우정사업본부가 조사에 착수했습니다. 해커들이 8일간 배달 중인 등기우편물 접수 정보를 조회했으며 하루치 분석 결과만 11만3천 명의 성명·주소·연락처가 털렸습니다. 최근 금융권과 공공 플랫폼을 겨냥한 사이버 침해가 잇따르며 보안 경고등이 켜졌습니다.",
-      "why_it_matters": "국가 공공 서비스의 개인정보 유출은 2차 금융사기나 보이스피싱 등 대규모 민생 피해로 직결될 수 있습니다.",
-      "related": [],
+      "rank": 8,
+      "category": "증시/금융",
+      "title": "삼성전자 30조 역대급 배당 지급…외환시장 하방 압력",
+      "summary": "삼성전자가 총 30조원 규모의 역대급 분기 배당금을 지급하면서 시장 유동성 공급과 외환시장 흐름에 영향을 미쳤습니다. 대규모 외국인 배당 역송금 수요에도 불구하고 수출업체의 무거운 월말 네고 물량과 주가 반등이 맞물려 원/달러 환율은 하락 마감했습니다.",
+      "why_it_matters": "대형 상장사의 대규모 배당은 증시 재투자 여력과 연말 원/달러 환율의 단기 방향성을 좌우하는 핵심 수급 변수입니다.",
+      "related": [
+        "삼성전자"
+      ],
       "sources": [
         {
-          "name": "연합뉴스",
-          "title": "75만명 개인정보 유출 '동행복권'…법원 \"5억원 과징금 적법\"",
-          "link": "https://www.yna.co.kr/view/AKR20261127165400004"
+          "name": "연합인포맥스",
+          "title": "[외환] 글로벌 달러 강세에도 하락…얇은 장서 월말 네고",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsUkFlMlVyVjR2TWZEMm5QcjQ1ZFRLcDJjOVNxMXZaTzBaRGNzQlJwZ3IwR0ExdTJ0eklpbFdrVTRNSXY2b1ZmRUY5cEJia3FWSlU3SWdLV1dTd3pHZzhvd0ZEcWZKUFpMNzJ6eVBxdDjSAXRBVV95cUxQNzl1UVUzQ3gwQ2lrNV93dVVnVVZIWDZ6Z3VIRXlRRDd3WkdMaHhJUzM1WTBmRGw2VGQ0OVNDb2EzMlJEeGVnN1ZRWGh1c2dOdXk1RlVkX3JUY2xRSGFrS294bWVFZWQ5WGRrYnV2cnRCQXEtTA?oc=5"
         },
         {
-          "name": "한겨레",
-          "title": "인터넷우체국 등기우편 고객정보 유출…하루치만 11만3천명 확인",
-          "link": "https://www.hani.co.kr/arti/society/society_general/1289501.html"
-        },
-        {
-          "name": "동아일보",
-          "title": "인터넷우체국도 털렸다…하루치만 11.3만명 개인정보 유출",
-          "link": "https://www.donga.com/news/Economy/article/all/20261128/135106656/1"
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "개인정보 유출신고 10월까지 1019건…긴급 대응체계 가동",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KM28zQWN3elVWX052RmZBbVF5ZnVuWmc2a24wZmw0X0ZDOUFZTEttMXlJa3gySFNyXzhyZ2Eya2ZXc2F4Zk5NRWtleE1DemxwQzJSdXgzQzN0Y0h6Snp4RWduYzNhbFlUZlFNNA?oc=5"
+          "name": "네이버페이 머니스토리",
+          "title": "내 계좌엔 얼마 들어올까? 역대급 배당금 쏘는 삼성전자",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXRlBHOHpxOTVUYk5waVAxTkNRTHQ0UmxQVlJybXdnUU5HU0tQVWo5QWFTd0Nna3V1QUR2SnJRV2tHVUFkSlA4aS1taWRqVG0wdEE?oc=5"
         }
       ],
-      "llm_rank": 8,
-      "outlets": 3,
-      "score": 0.46
+      "llm_rank": 5,
+      "outlets": 0,
+      "score": 0.429
     },
     {
-      "rank": 10,
-      "category": "경제/정책",
-      "title": "기준금리 인상 여파…주담대 5%·마통 7% 돌파",
-      "summary": "한국은행의 잇따른 기준금리 인상 여파로 시중은행 주택담보대출 평균 금리가 연 5.13%를 기록하며 13개월 연속 상승했습니다. 일부 은행의 신용대출 및 마이너스통장 금리 상단은 연 7%를 넘어섰습니다. 통화 긴축으로 인한 서민 이자 부담이 가중되는 가운데 청와대는 확장재정을 통한 보완을 강조했습니다.",
-      "why_it_matters": "가계 대출 이자 부담이 급증하면서 민간 소비 위축과 부동산 매수 심리 둔화가 가속화될 우려가 있습니다.",
+      "rank": 9,
+      "category": "산업/기업",
+      "title": "한성숙 총리, 삼성·SK에 신입 채용 확대 요청",
+      "summary": "한성숙 국무총리가 청년미래콘서트 행사에 참석해 삼성전자와 SK하이닉스 등 주요 대기업 부스를 방문하고 내년도 청년 신입 채용 확대를 당부했습니다. 정부는 민간 기업의 채용 확대를 유도하는 한편 청년 일 경험 지원 사업 규모를 더욱 키우겠다고 약속했습니다.",
+      "why_it_matters": "주요 대기업의 채용 규모는 청년층 고용 지표와 내수 경기 회복에 실질적인 파급효과를 미칩니다.",
       "related": [
-        "KB금융",
-        "신한지주",
-        "하나금융지주"
+        "삼성전자",
+        "SK하이닉스"
       ],
       "sources": [
         {
-          "name": "동아일보",
-          "title": "주담대 5% - 마통 7%… 가계 덮친 ‘눈덩이 금리’",
-          "link": "https://www.donga.com/news/Economy/article/all/20261127/135106378/2"
+          "name": "경향신문",
+          "title": "한성숙 총리, 삼성전자·SK하이닉스에 “채용 많이 해달라”",
+          "link": "https://www.khan.co.kr/article/202611281802001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
         },
         {
-          "name": "동아일보",
-          "title": "‘통화긴축-확장재정 충돌’ 지적에… 靑 “엇박자 아닌 정교한 조합”",
-          "link": "https://www.donga.com/news/Politics/article/all/20261127/135106503/2"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "노무라 \"한은 금리 인상 사이클 사실상 끝났다\"",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lemRJc0I3T1FjYzBOSnZUTFNUMjZDRWoyYkhHMEIyZ1NhVUYxenVpWWdUX1lNTV81c1VZd3FuVng3aXp1eFhlbFUyVVZrbk5SUHRhLWNheXJHa1nSAWBBVV95cUxQcTVleWxNT2hGUUg1d0FaNEIwc1pITWtFd0lWVFl6b1M5UlZpRy1FbWdacXowZF81SnZfalBHZlRTY3VjdDRNQ2lSNU13aVd6Nkl5NVFlTjZMbzFtWUVpSlg?oc=5"
+          "name": "조선일보",
+          "title": "한성숙 총리, 삼전·하이닉스에 \"신입 많이 채용해 달라\"",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNGxtNDU1T3owalJPRUdpLXN2QWpaWHg3dWR3cDJIQ1JWbk9MU0Q4UVd6UTZ6dzNHQVAtMFZNcmJCOEVHOU5kT0RyNXNCSFZ4NlhocXJ4UWJiSlRaM2toeHNqM3BXQnlISDAyMkZ1a3RzYW5LRU11SHRYSXNqOFNaaFcwVkROLTQ?oc=5"
         }
       ],
       "llm_rank": 10,
       "outlets": 2,
       "score": 0.294
+    },
+    {
+      "rank": 10,
+      "category": "산업/기업",
+      "title": "포스코 노사 임단협 5개월 만에 최종 타결",
+      "summary": "포스코 노사가 마련한 임금 및 단체협약 잠정합의안이 조합원 찬반투표에서 찬성 65.01%로 최종 가결되며 5개월간 이어진 진통이 마무리되었습니다. 창사 58년 만의 파업 사태 등을 겪었던 노사는 격려금 지급 등에 합의해 연말 철강 생산 및 공급망 차질 우려를 털어냈습니다.",
+      "why_it_matters": "주요 기간산업인 철강 부문의 파업 리스크가 해소되며 자동차·조선 등 전방 산업의 안정적 소재 조달이 가능해졌습니다.",
+      "related": [
+        "POSCO홀딩스",
+        "현대차",
+        "HD현대중공업"
+      ],
+      "sources": [
+        {
+          "name": "연합인포맥스",
+          "title": "포스코 임단협 최종 타결…5개월 진통 마무리",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vRG1mMENoT0tkSG1walFhdE52aVVvd3NYRlNMb1Q3Q1ViMjl5djUwMGtBMElaeGhqVkVLTjdTc2NTZkprRFRWMWdBck1hRm8zSHZ2eUdSdEdsYzRvMWlubWhUaFR6eHFfTWNxb1BmMHo?oc=5"
+        }
+      ],
+      "llm_rank": 9,
+      "outlets": 0,
+      "score": 0.257
     }
   ],
   "market": {
@@ -711,43 +640,43 @@
         "symbol": "KRW=X",
         "group": "환율",
         "decimals": 2,
-        "date": "2026-11-27",
-        "price": 1333.0,
-        "change": -9.97,
-        "change_pct": -0.74,
-        "y1_pct": -9.36,
-        "m1_pct": 0.47,
+        "date": "2026-11-28",
+        "price": 1333.9,
+        "change": -9.63,
+        "change_pct": -0.72,
+        "y1_pct": -8.72,
+        "m1_pct": -0.48,
         "quarters": [
           {
             "label": "26.1Q",
             "start": "2026-01-01",
             "since": "연초",
-            "pct": -7.3,
+            "pct": -7.23,
             "ongoing": false
           },
           {
             "label": "26.2Q",
             "start": "2026-04-01",
             "since": "4/1",
-            "pct": -11.33,
+            "pct": -11.27,
             "ongoing": false
           },
           {
             "label": "26.3Q",
             "start": "2026-07-01",
             "since": "7/1",
-            "pct": -13.92,
+            "pct": -13.86,
             "ongoing": false
           },
           {
             "label": "26.4Q",
             "start": "2026-10-01",
             "since": "10/1",
-            "pct": -1.76,
+            "pct": -1.69,
             "ongoing": true
           }
         ],
-        "ytd_pct": -7.3
+        "ytd_pct": -7.23
       },
       {
         "name": "원/엔(100엔)",
@@ -4453,22 +4382,22 @@
         "note": "평가손익·수익률·배당금은 비밀번호를 넣어야 보입니다 (이 기기의 브라우저 안에서만 풀림)."
       }
     ],
-    "closed": null,
+    "closed": "all",
     "kr_date": "2026-11-27"
   },
   "holdings_enc": {
     "v": 1,
     "iter": 200000,
-    "salt": "PLarby5WCpXuM56U0GPdHQ==",
-    "iv": "R5kEKPhFjhX8mKQN",
-    "ct": "U5TAANCKDN8S1t/MMck1E+A6rLzd3aPQpi/aHEGkA2oWW2ig/1G8B3XIsidZGbSxOn6mvshDHi3l1yYp6hnJvMniMOuOQ6XJHKhokBqdQSLq7S6FM/PulkF2Ak46BVqzHF7+1+o/TqXCNL4TQgqfRM/mIXHvZfjGt49g8+X99OlDlWI3lHqgUtIBaTHOCLzvtHPEyLVIeqG5iGmZPGfci9FFywXIhtaSxMnYITRVZO+oTY6tXAYe4F+5GKOgUX/+tPwAxQekirlwAG37pSbpLimU5iqOOvfwQUygSk4eEX4GRAQosdFdh45QdtixoDImQDJjl5n+5mi7uXaFdOgzPvo7g80mPoeh2gHoBt6rQ6Da5KcevXeI+A34JWDMSTCrudXrcJViS8M2nIwm1N1nOTRHTkhkt/VWJlYTEShAjoCfI/spHYasIXLuArn04dfdpWWROCs1Lo4fLuHQaWdyNTo1xXSwFO8BSgfBwfcaR4nT18zS8aEIaJzAvsSMWncx2pp92pG8xI+Df3/t0SI6qjOMy5tOEpZha4IUxm/DJfY8rKaMbt5DL8qgIKZ0qZwMESSmHCFVQfWU1cUQpAsWu7wGPxz1l7Xg3ey8Rdd+oCA20Q9Hn3cDPGs/oxdmKxJxHNoHDg3z5CzrsQaptpZ8JPqSF96x/PEEGj0d0RKmK7tEQJpHJZnLBPpqohcqrlhLmiq8FweDjZNWqqAgTBcTHkbNi2JKi744gD8U5bkKIGUWDv3TYo7goXRi/ahzLr5tRspP59J1wMDYXSshVWGR8rCQ13ms8oauSYKQTKs8v5nAjtf7NPGZoU0dPNDUNQpGTmnrj7vDWEvn9sZRKmiq59qr//9UBj35UMsKX74aiQQB7GC01cAUOk3Y6SfIHWHmbZq8+kQ5hDsZvj8oRRHZKSzXLERj23y32usXUMhYjuipI4LJEWbyC4INYUbYkModTXwU3ZlmCf+uGIOklJusHoGAAOF3Iyvo/TB8c0qyBO2Jab3xmukYAgixjTvFX7ytqAN0lPmGBprlrrEvpnrnFa4CkcDo4EU+7SKfq/odvrSHdKZ1jB5p9ZVQYd/b23gPERGz2y0Y8TdxkkI4+Fe1VM0B7DJm+lSChagClL5Q2YGtghD9Rs8UbYTt6Yz3aPSV8oRLjwVhHlWlXhIBZU2EviGjqt/+axWjO6U4CtdMYKeXMoPYOm3ngL+J3xFJM9G+1JpvgpRbLYsYetQkPOSg7Cx+Sac74top8Wv6VB6bIcjzlbTynbqvd0apU8uaXd7TauCT8tdCfH4tnHcwLi6eI4GrkCQNnZOUNEWkdJHPpLShDTLRH8tQWkl52xHZy0W2YomNppoGHe5zmx3WCSEOi25m0rCK22AJrb/EQ5nj5XMnvespB6LNe2AcR2J5gc9ncDssjWW7VQhYwtWGHoQuHRWzOpsG75JCs2a+lV2myHjMqO2GBXelo21RoxWoL2Yn1EplMLcxrtSCJYZdnSCtKztT6hg2Ba/RIwNMNl7KN+Br0hLVnrOstVpOsRHNwmMHPwAfNEUUMk9Z99DxSxad1ZO42o5FI4kcd0A4ib4/UtURn7dJ+VqxbsY4mJVonRw9bIaUXdTvlguhLBDGNFCUsG3v3jAIHTe95bHcJdgL2HgsTJ3aF1TBQzStkddbPzBzMkinb9wfYrLIsfyomNevNyNIPNJBrfoKeDCR+CqGgw+MKecg1TA1BTHsfWKXRzt3wIkUeeuijh5l9+L77FqwGxYY52Tu69psuactRF5k5QfFWio="
+    "salt": "lVJg7CF/vSBYz5dKhWRl4w==",
+    "iv": "EuJdliyFwuELz1dX",
+    "ct": "8nESBDJDLcTde7hPRWmWDiUSrrk9KhDuv/hc0Etmu/hxB+UxY9KRH6L1BslHGnpPaRJM0NCZ4dLtc4neUII0aORzLABxdCXgmD9xTHFWlU6Xy/cSxIMz45sYddRmWyRPY8NnFfviJX8+tncgkh7opo5e7BNDDt/e8cQaHDj900QP3MJeqpAgNjmpOtOzdpz1Tiri7+E8E9MGE7kiTj0XS4XTlqu1iehenbEMGbZY5QwM9nAgZKrxghcbXYAqmeNwawJkzCaiQfLfPvSqjG9mc6eCgcwJrarcuLTo3PX8LJr2HTRVM4WceSNtnTeh/H5odXCjBNx0WWXx6sOLrdPVAphiTB4bZvCpPjZLXE0Q92PkjslR8aKO+iLAoNy4Ycc+soWr+6gH+BbHh2CVGOmHLfVO2TZQhMPcvI9yfgm5zKQdBz1FPlHcC9rZAQPTDy4FVG/kUkjOeA8bGa2i1qZoqxfTUloUk2pZCibJfIV1oBXEGsPxbp4fVx1WRD8ZbLrgHS6WXSkszC84AmxmP2eHE7yFnhkoDLM9/AUDOEzVIsYS9DaMZ/rMcHNHjSMczyJcAkULxtWC/hwtGoRgf7qNRXGWsYng2EbH9iAge/J7LF0JxGtmM5Ak/sX3h5LDr3OIB1+w+uTzKmV3Tz0G2XVN/+bmVCKmkGr4fo3pxRpVXYNNrPRqnplqeiaX/P0aKtPMHJ2559tUrJBk5ukYKnZPETjS/HEoaWjVlfFz7nF1Pem7DynRcLIoiSVLvoWsDlVL3OQ0UdfIfIFxNQHeiJcY1bv0gxIFhdK6XjpMQRtK2u2M7UM1p4vhV1pv0c05ScYmjP71HVooj1BlpKtwqGFf2CQwQFCn+L5+M1mNS2PkWud9ROTY7zcrRkMUimgKYepsut7CmKc9ZxlO4Ieyekbmd9bU8j/IzI6SEIUZIo/qI8wB/1xx1owKrRfgkYeO6zQauPvRrJ2M8QrG8L+CLBZ2iT7zXGkl38zwRNHPh1sLu+Z3bJVBladCLhI2P10K3B9lW6fY31hjz3LFYYgubxGx6374LlgcCG4IzZ5rzAXGllQFKnd1lPpNTmv+HJcg+JB56w7+36CsCrbt5nNcqIJX0kAH1aYtMOhHmduyIWKAenV9dOKcqC64mVUy56KXbCUC5MQNXNeo9Mqfjt5d9HatQeau0sqbmAzf59ClADNRrOhvm4lMuRDl0YBJHwelH534yKZ6Z3CQMrhann5hoYR8aeqnc+HNrXeK+ff3TXyntzTJMKPDNMmOfRN+xx2MoFxnD8sPafw15ErOEbAAwCCrzUIIOB9iB5qSe+U4+0o3z3y2em859+SfWm4pqE5LVtzYMCr0uTeq7Hz2AHMR90oK6mdOByk5cnYc+2P54UALkxsqVuDiobqIVvcRUrgFaJYN2psQX3S1gNADa1ZcyVWGUhdQmFHyEp4B/hGdGbAM9POCVI1xviAsnan9RhBS3rMBCqnOU5GQU3PfAU3zrJAbOGLshVdjXjpO9yn2Dg4stuW16EV1tphzYsneZX/aM7lGY3Vc11sX6OF9uyGsl9pJShe8id2o3IYU2F9z64nxz2jPWOQh8J5fV/qLoQHVs/+GU4Fmb+8lzjKb22cRRTNfaae4GF6r3yHkPewhc0EJHaMIuWAEYwIR3zyUK4q8ghxRxKoDbO6UaRmZOipWrjUtnT+NtPjZvza6WLE5JrBdCHO3qswaWVsgS9K+ol6ORLnqBeQogvLRk4j9NUqg88Zi8pj3YikgX72ehsaQNcfdTkerBg=="
   },
   "digest": {
     "weekly": {
-      "news": "정치권에서는 더불어민주당 윤리심판원이 최민희 최고위원에게 당원권 정지 2년의 중징계를 의결한 데 이어 국민의힘에서도 내적 갈등이 격화되는 등 혼란이 이어졌다. 한편 고용노동부가 연속 야간근무를 3일 이하로 제한하는 권고안 추진에 나섰고, 인터넷우체국 해킹으로 대규모 개인정보가 유출되는 등 사회·경제 전반에 걸쳐 현안들이 부각되었다.",
-      "market": "코스피는 글로벌 증시 호조세와 외국인 매수세에 힘입어 4,900선을 회복하며 급등세를 나타냈다. 삼성전자와 SK하이닉스 등 대형 반도체주가 강세를 보이며 지수 상승을 이끌었고, 환율은 하락 안정세를 기록했다.",
-      "days": 2
+      "news": "더불어민주당의 최민희 최고위원 중징계 처분과 국민의힘의 한동훈 전 대표 징계 갈등으로 여야 모두 극심한 계파 내홍을 겪었으며, 국회에서는 162조 원 규모의 미래대응기금 신설 등 내년도 예산안을 두고 여야 대치가 이어졌습니다. 한편 고용노동부의 연속 야간근무 제한 추진, 포스코 노사의 임단협 5개월 만의 최종 타결, 강원 동해 아시아 최대 규모 AI 데이터센터 착공 등 산업·노동계의 주요 현안도 잇따랐습니다.",
+      "market": "미국 증시와 필라델피아 반도체 지수의 호조세, 증시안정펀드 조성 기대감 속에 삼성전자와 SK하이닉스 등 대형 반도체주가 반등을 주도하며 코스피는 4,900선을 회복했습니다. 환율 시장에서는 삼성전자의 대규모 배당 지급과 외국인 순매수, 월말 네고 물량 유입 등이 맞물리며 원/달러 환율이 1,330원대 초반으로 하락세를 보였습니다.",
+      "days": 3
     }
   },
-  "date": "2026-11-28"
+  "date": "2026-11-29"
 }
