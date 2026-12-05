@@ -1,14 +1,57 @@
 {
-  "headline_of_day": "내란 혐의 윤석열 전 대통령의 2심 감형과 야권의 한준호 장관 후보자 검증 공방 속에 전국 법원장들이 대법원장 탄핵 반대 입장을 표명했습니다.",
-  "market_headline": "오픈AI 실적 부진과 AI 암호 위협 등 글로벌 악재로 코스피가 5.01% 급락하며 반도체와 2차전지주를 중심으로 일제히 약세를 보였습니다.",
-  "market_comment": "코스피는 전일 대비 5.01% 하락한 5,241.55로 마감하며 7거래일 만에 급락세로 돌아섰습니다. 삼성전자(-6.07%)와 SK하이닉스(-6.28%) 등 주요 반도체주가 오픈AI의 실적 우려와 필라델피아 반도체 지수(-6.40%) 급락 여파로 동반 하락했습니다. 원/달러 환율은 전일 대비 0.57% 내린 1,318.08원에 거래를 마쳤습니다.",
+  "headline_of_day": "엔비디아 사태와 오픈AI 악재 여파로 글로벌 증시와 가상자산이 크게 흔들린 가운데, 국내에서는 한준호 후보자 이력 논란과 조희대 대법원장 탄핵을 둘러싼 정계 공방이 가열되었습니다.",
+  "market_headline": "주말·휴일로 새 거래가 없습니다. 시장 숫자는 12/4 종가 기준입니다.",
+  "market_comment": "",
   "stories": [
     {
       "rank": 1,
+      "category": "정치",
+      "title": "민주당 '조희대 대법원장 탄핵' 추진…여야 TK 맞불 집회",
+      "summary": "더불어민주당이 정기국회 종료를 앞두고 조희대 대법원장 탄핵 추진에 속도를 내는 가운데, 전국법원장회의가 반대 입장을 밝혔다. 이에 국민의힘 장동혁 대표와 무소속 한동훈 의원이 각각 경북 영주를 찾아 야당의 사법부 압박을 거세게 규탄했다.",
+      "why_it_matters": "삼권분립과 사법부 독립을 둘러싼 여야의 정면충돌이 심화되면서 정국 경색이 최고조에 달하고 있습니다.",
+      "related": [],
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "title": "9일 의총 보고뒤 15일 국회 처리?…與, '曺탄핵 열차' 시동 임박",
+          "link": "https://www.yna.co.kr/view/AKR20261205045900001"
+        },
+        {
+          "name": "경향신문",
+          "title": "민주당 “내란 땐 침묵한 법원장들, 탄핵엔 단호히 반대···정치를 그만두라”",
+          "link": "https://www.khan.co.kr/article/202612051655001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+        },
+        {
+          "name": "경향신문",
+          "title": "장동혁 이 악물고 “대법원장 탄핵? 개가 주인 무는 것···조작기소 특검은 조폭특검”",
+          "link": "https://www.khan.co.kr/article/202612051643001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+        },
+        {
+          "name": "SBS",
+          "title": "장동혁 \"조희대 탄핵, 개가 주인을 무는 짓\"…국힘, 경북 영주서 규탄대회",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879052"
+        },
+        {
+          "name": "JTBC",
+          "title": "\"조희대 탄핵 부당\" 법원장들 한목소리…여야 공방 격화",
+          "link": "https://news.jtbc.co.kr/article/NB12331529"
+        },
+        {
+          "name": "MBC",
+          "title": "장동혁·한동훈, 오늘 각각 TK 찾아 '조희대 탄핵 추진' 규탄",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5OMEtUTlAwbkMxVXJvU0oteTA4WXgxRFdxTXZKYm9Dd21kVEc3XzNYYXRNelhfWW5zZm93UVU3c0wwSkZfLXFWVnkwTmEyeVBBWG9xZnplZDNVZkJZSy03V2lCRjZuNVliU0xfZkQxU195czdNVDhTNdIBeEFVX3lxTE12TFI3SWgyZWtJZTVNTFlwNmJhNDNVbVB5SzE2Q3dObndlTXJmdVo3bXJPUTM4NmFMYXkwOHVzLUhaaHpvcDQ0YXM2dVJNYXQwZXprbl9WZ3FEZlV4ajhGOFg5RmF3cHg0cDZQbDkyV0trRXNOLUVYdQ?oc=5"
+        }
+      ],
+      "llm_rank": 2,
+      "outlets": 5,
+      "score": 0.877
+    },
+    {
+      "rank": 2,
       "category": "증시/금융",
-      "title": "오픈AI 실적 부진 충격에 코스피 5% 급락",
-      "summary": "오픈AI의 4분기 실적이 부진하다는 소식과 미국 반도체주 약세 여파로 코스피가 전일 대비 5.01% 급락했습니다. 삼성전자(-6.07%)와 SK하이닉스(-6.28%)를 비롯한 대형 기술주들이 일제히 폭락하며 시장에 매도 사이드카가 발동됐습니다. 시장에서는 AI 생태계의 성장성 둔화와 설비투자 축소 가능성을 우려하고 있습니다.",
-      "why_it_matters": "증시를 견인하던 인공지능 테마에 대한 실적 의구심이 번지며 국내 기술주와 증시 전반에 강한 하방 압력을 가하고 있습니다.",
+      "title": "엔비디아 겹악재·오픈AI 충격에 코스피 5%대 급락",
+      "summary": "엔비디아의 분기보고서 제출 연기 및 젠슨 황 CEO 관련 리스크와 오픈AI의 매출 정체 보도 등 인공지능 관련 겹악재가 터지며 코스피가 5.01% 하락한 5,241.55로 마감했다. 외국인 매도세가 집중되며 코스닥과 함께 매도 사이드카가 발동되는 등 국내 증시가 큰 충격을 받았다.",
+      "why_it_matters": "글로벌 AI 인프라 투자 심리 위축이 국내 반도체 대형주 중심의 지수 급락으로 직결되어 투자자들의 경계감이 커지고 있습니다.",
       "related": [
         "삼성전자",
         "SK하이닉스"
@@ -16,291 +59,89 @@
       "sources": [
         {
           "name": "연합뉴스",
-          "title": "오픈AI·엔비디아 악재에 AI 인프라주 급락",
-          "link": "https://www.yna.co.kr/view/AKR20261205010000009"
+          "title": "[마켓인사이트] 잘나다가 오픈AI발 악재에 '덜컹'…코스피 향배는",
+          "link": "https://www.yna.co.kr/view/AKR20261205028400008"
         },
         {
           "name": "연합뉴스",
-          "title": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락…나스닥 2.4%↓",
-          "link": "https://www.yna.co.kr/view/AKR20261205008900072"
+          "title": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락…나스닥 2.4%↓(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261205008951072"
         },
         {
-          "name": "연합뉴스",
-          "title": "상승세 타던 코스피 '오픈AI 암초'에 급락마감…반등세 꺾이나(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261204101451008"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "'검은 금요일' 코스피, 5% 급락…7거래일만에 상승세 꺾여(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261204135100008"
+          "name": "YTN",
+          "title": "뉴욕증시, 엔비디아·오픈AI 겹악재 하락...비트코인도 5만달러선 깨져",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02bXRqeTR5Q3Q4bW1kaTNaWmlCY1dJNl9UdVFTVlZNMWRwNDRHa1VVMncwakxTQzZzLURlNmtuTS11cFNZZTNsb00yQ3NRbVdTRDQwV2FRNzNYMGswN3c?oc=5"
         },
         {
           "name": "동아일보",
           "title": "‘오픈AI 충격’ 韓증시 덮쳤다… 코스피-코스닥 매도 사이드카",
-          "link": "https://www.donga.com/news/Economy/article/all/20261204/135147183/2"
-        },
-        {
-          "name": "매일경제",
-          "title": "매경이 전하는 세상의 지식 (매-세-지, 12월 5일)",
-          "link": "https://www.mk.co.kr/news/society/12226386"
-        },
-        {
-          "name": "한국경제",
-          "title": "WSJ \"오픈AI 매출 두 달째 제자리…4분기 내부 목표 20% 미달\"",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43SndMZGtEb29sd241aFgtRUJpVkM0ZWg4QnR4ZnA5SFUtbDJWY2E5Zk1Ba2tfMkZDS2dNZ0JFUHc1bGt3M2VfSkloZUpHSmVuRGZxVmQ1SzRUdw?oc=5"
-        },
-        {
-          "name": "YTN",
-          "title": "[속보] 코스닥 이어 코스피도 매도 사이드카...4%대 급락",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MZF9PdEN2ZGF4dEtraDVlcEZ0cEotVFU0MkpaNXA2V0FmbnZoVlppbEI3dGlKeUh6MzZkNWdPelZrYUdIbVVTSHFWTXRhSUNyRmx4MmYtbFFaMFdnUGkySXo0ZTlXcWdtTFgyQVVZOA?oc=5"
-        },
-        {
-          "name": "연합인포맥스",
-          "title": "오픈AI 실적 우려에 亞 증시 급락…나스닥 선물 '뚝'(상보)",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fVlJkYi01ZDdvd1d5OWpoYlQ1V2dvZG13MEpiYlNPVWxGTURobXYydkxtU3FPOExuQ3pGMmg4UTd3SmxPWTFpSDRmNkYtUm0waVR4Y1NaV09fOEJMZzZCY2c1VUJkWC00b2lpOUdGNEw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DaDFlc2NERk1DTzNLWERNS3hLVF9xeVZYcGtWbThOcTF4MzZhVGNwYkFZbHg1X2pHTkxJcFVVOHQzQVVFQ2EzVTlPaWUtdmtmQ0RPdkxiWFBaQXF0eThqZ0szdEljWno1Z0NNTUgybEhVWmk2QkHSAWZBVV95cUxOYmZDak5aeEJKXzRQTTVvM2JIa190R2VkSkx1dTBrakMxRmRqSXBPRzFWaFhqRWxBTzlKcXFhWkpKWVdRSk12aGNaQ3VHaHpOQnF4SGd3bFJrTGtLNzc2d01nVWpfV1E?oc=5"
         }
       ],
       "llm_rank": 1,
-      "outlets": 5,
-      "score": 0.92
-    },
-    {
-      "rank": 2,
-      "category": "정치",
-      "title": "전국 법원장들 \"대법원장 탄핵 등 정치적 시도에 단호히 반대\"",
-      "summary": "조희대 대법원장에 대한 탄핵 추진과 관련해 전국 법원장들이 4일 전국법원장회의를 열고 반대 입장을 밝혔습니다. 법원장들은 사법권과 재판의 독립을 심대하게 침해하는 정치적 시도에 단호히 반대한다는 공동 입장을 발표했습니다. 반면 더불어민주당은 사법 독립 침해가 아닌 위법 행위에 책임을 묻는 정당한 절차라며 법원장들의 행동을 비판했습니다.",
-      "why_it_matters": "사법부 수장을 둘러싼 입법부와 사법부 간의 정면충돌이 격화되며 헌정 질서와 정치적 긴장감이 최고조에 달하고 있습니다.",
-      "related": [],
-      "sources": [
-        {
-          "name": "한겨레",
-          "title": "전국 법원장들 “재판 독립 침해하는 부당한 탄핵, 단호히 반대”",
-          "link": "https://www.hani.co.kr/arti/society/society_general/1290618.html"
-        },
-        {
-          "name": "경향신문",
-          "title": "전국 법원장들 “부당한 탄핵 등 정치적 시도에 단호히 반대”…‘탄핵 반대’ 목소리 확산할 듯",
-          "link": "https://www.khan.co.kr/article/202612041904001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-        },
-        {
-          "name": "경향신문",
-          "title": "[속보]전국 법원장들 “부당한 탄핵 등 정치적 시도 단호히 반대”",
-          "link": "https://www.khan.co.kr/article/202612041839001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-        },
-        {
-          "name": "동아일보",
-          "title": "전국 법원장 “재판 독립 침해, 부당한 탄핵 단호히 반대”",
-          "link": "https://www.donga.com/news/Society/article/all/20261204/135147032/2"
-        },
-        {
-          "name": "SBS",
-          "title": "정점식, 단식 중인 이기인 찾아 \"함께 싸울 방안 찾자\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877620"
-        },
-        {
-          "name": "JTBC",
-          "title": "민주당, 전국법원장회의 비판…\"조희대 대법원장을 비호하는 집단행동\"",
-          "link": "https://news.jtbc.co.kr/article/NB12331470"
-        },
-        {
-          "name": "JTBC",
-          "title": "이기인 \"조희대 탄핵 반대 건의하자 이 대통령, 반말로 '이런 데서 그런 얘기 하는 거 아냐'\"",
-          "link": "https://news.jtbc.co.kr/article/NB12331396"
-        }
-      ],
-      "llm_rank": 3,
-      "outlets": 5,
-      "score": 0.834
+      "outlets": 3,
+      "score": 0.76
     },
     {
       "rank": 3,
-      "category": "산업/기업",
-      "title": "SK하이닉스, 美 뉴욕주 59조원 낸드 공장 계획 철회",
-      "summary": "SK하이닉스가 미국 뉴욕주에 약 450억 달러(약 59조 원)를 투입해 낸드플래시 공장을 짓기로 했던 계획을 철회했습니다. 뉴욕주 당국은 실망스럽지만 기업의 결정을 존중한다는 입장을 표명했습니다. 이에 따라 시장에서는 대규모 해외 투자 전략의 수정 배경과 향후 자본적 지출 계획 변화에 주목하고 있습니다.",
-      "why_it_matters": "국내 대표 반도체 기업의 천문학적 대미 투자가 철회되면서 글로벌 공급망 재편 및 미·일 중심 반도체 투자 전략에 적지 않은 파장이 예상됩니다.",
-      "related": [
-        "SK하이닉스",
-        "반도체"
-      ],
+      "category": "사회",
+      "title": "중부지방 등 전국에 이례적 '겨울 폭우'…관측 이래 최고 기록 경신",
+      "summary": "주말 동안 전국에 이례적인 겨울비가 쏟아지며 서울의 12월 일강수량이 역대 상위권에 오르는 등 폭우가 내렸다. 제주는 낮 최고기온이 25.2도를 기록하고 초속 20ｍ의 강풍이 불어 항공기 결항과 시설물 피해가 잇따랐다.",
+      "why_it_matters": "이상기후로 인한 겨울철 집중호우와 강풍이 교통, 항공, 농수산업 등 민생 전반에 직접적인 피해를 주고 있습니다.",
+      "related": [],
       "sources": [
         {
+          "name": "연합뉴스",
+          "title": "\"눈 대신 비 옵니다\"…스키장 개장 밀리고 동남아 여행도 '주춤'",
+          "link": "https://www.yna.co.kr/view/AKR20261205043600030"
+        },
+        {
+          "name": "한겨레",
+          "title": "12월인데 제주 낮 최고 25.2도…90년 만에 기록 깨져",
+          "link": "https://www.hani.co.kr/arti/area/jeju/1290672.html"
+        },
+        {
           "name": "경향신문",
-          "title": "“SK하이닉스, 뉴욕주 450억달러 낸드플래시 공장 계획 철회”",
-          "link": "https://www.khan.co.kr/article/202612042305001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+          "title": "백록담 눈 녹겠네…12월인데 ‘25.2도’ 역대 최고기온 찍은 제주",
+          "link": "https://www.khan.co.kr/article/202612052204001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+        },
+        {
+          "name": "동아일보",
+          "title": "‘강풍’ 제주 피해 31건에 항공기 47편 결항",
+          "link": "https://www.donga.com/news/Society/article/all/20261205/135148288/1"
+        },
+        {
+          "name": "동아일보",
+          "title": "기록 갈아치운 ‘겨울 호우’…간판 떨어지고 가로수 쓰러져",
+          "link": "https://www.donga.com/news/Society/article/all/20261205/135148167/2"
+        },
+        {
+          "name": "매일경제",
+          "title": "초속 20ｍ 강풍 덮친 제주…하늘길 48편 끊기고 시설 피해 31건 속출",
+          "link": "https://www.mk.co.kr/news/society/12226951"
         },
         {
           "name": "조선일보",
-          "title": "SK하이닉스, 뉴욕주에 지으려던 ’59조원 낸드 공장' 계획 철회",
-          "link": "https://www.chosun.com/economy/int_economy/2026/12/04/WHXC4EUKJBEPPBRALBOQ23DKNA/"
-        },
-        {
-          "name": "매일경제",
-          "title": "\"하이닉스 450억弗 규모 뉴욕주 공장 계획 철회\"",
-          "link": "https://www.mk.co.kr/news/business/12226664"
-        },
-        {
-          "name": "매일경제",
-          "title": "SK하이닉스, 美 뉴욕주 59조원 규모 낸드공장 건설 계획 철회",
-          "link": "https://www.mk.co.kr/news/stock/12226648"
-        },
-        {
-          "name": "JTBC",
-          "title": "\"SK하이닉스, 60조 미국 공장 계획 철회\"",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Fa3NETUp4NXlkZW5QU1RyTG16OTJkdUNrYWNNWDd4V0trb0Zicm44V0NZZVQ1ZFU5LXptalhOVWdtS2FuSFc0dndvVzBvWHJqVmIyRQ?oc=5"
+          "title": "수도권 곳곳 이례적 ‘겨울 폭우’... 12월 하루 강수량 기록 깼다",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWDI1Sm05QVZsc0EwSk5WellJckhOZ2czNFZvc015WjlLT1dyZ05mS2xMWGItbkw2V015Q0p0RDdLUHBaRDdTc3FhcHFwTjhINDJyLWhjdlQwOVdCWExqWDU4WmtJc0NWTDZ6aFU1cG1OZS1pcklWdDdMSW03dnRjSk9HTG9tUG1nZVU5MEE3a25CX1hIS0FR?oc=5"
         }
       ],
-      "llm_rank": 2,
-      "outlets": 4,
-      "score": 0.797
+      "llm_rank": 7,
+      "outlets": 6,
+      "score": 0.743
     },
     {
       "rank": 4,
       "category": "정치",
-      "title": "'평양 무인기 지시' 尹 전 대통령 2심서 징역 23년 선고",
-      "summary": "비상계엄 명분을 만들기 위해 북한 평양에 무인기 침투를 지시한 혐의 등으로 기소된 윤석열 전 대통령이 항소심에서 징역 23년을 선고받았습니다. 1심의 징역 30년에서 일반이적죄 성립 범위에 대한 법리적 판단 차이로 7년 감형됐으나 유죄 판단은 유지됐습니다. 함께 기소된 김용현 전 국방부 장관에게는 징역 23년, 여인형 전 국군방첩사령관에게는 징역 10년이 선고됐습니다.",
-      "why_it_matters": "비상계엄 및 대북 군사작전 지시와 관련한 중대 혐의에 대해 2심에서도 중형이 확정되면서 정치적·사법적 후폭풍이 이어지고 있습니다.",
+      "title": "야권, 한준호 장안 후보자 '학력 누락' 맹공…고발장 접수",
+      "summary": "한준호 행정안전부 장관 후보자가 인사청문요청안에 전문대 졸업 이력을 누락하고 입학 연도를 다르게 적은 사실이 드러나 논란이 일고 있다. 국민의힘은 허위공문서 작성 및 공무집행방해 혐의로 중수청에 고발장을 접수하며 자진 사퇴를 촉구했다.",
+      "why_it_matters": "인사청문을 앞둔 장관 후보자의 도덕성과 이력 진위 여부가 정국 최대 뇌폭탄으로 부상했습니다.",
       "related": [],
       "sources": [
         {
-          "name": "연합뉴스",
-          "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
-          "link": "https://www.yna.co.kr/view/AKR20261204147300011"
-        },
-        {
-          "name": "경향신문",
-          "title": "윤석열 ‘평양 무인기 의혹’ 징역 30년→23년…“북한 도발 유도” 판단에도 감형, 이유는?",
-          "link": "https://www.khan.co.kr/article/202612041842001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-        },
-        {
           "name": "동아일보",
-          "title": "尹 ‘평양 무인기’ 2심도 유죄, 징역 23년 선고",
-          "link": "https://www.donga.com/news/Society/article/all/20261204/135147028/2"
-        },
-        {
-          "name": "JTBC",
-          "title": "[뉴스룸 오프닝] '이적행위' 징역 23년 / '학력 의혹' 재차 해명 / '중국 밀반입' 첫 시인",
-          "link": "https://news.jtbc.co.kr/article/NB12331442"
-        },
-        {
-          "name": "조선일보",
-          "title": "尹 ‘평양 무인기 침투’ 2심 30년→23년 감형… 외환 혐의 일부 무죄로",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZDk3VzIyVktJSjFQemVDUjRIaEpZRE5VQ3d1b2loZ2c2bEJqMWY4UGZWck9lRWd3RTloWHAxWG9RV2VLY1dVbHhsN2hDbmsyellaMjlUREd4Y2x6SGNOUFVMaHJfZHdKWFJ1YVMzNkFOV1BXbmMwZWhVNEYyZ2dJQWJ4S1U5Zmc?oc=5"
-        }
-      ],
-      "llm_rank": 4,
-      "outlets": 5,
-      "score": 0.791
-    },
-    {
-      "rank": 5,
-      "category": "경제/정책",
-      "title": "OECD, 한국 경제성장률 전망 올해 3.8%·내년 3.1%로 상향",
-      "summary": "경제협력개발기구(OECD)가 한국의 경제성장률 전망치를 올해 3.8%, 내년 3.1%로 각각 상향 조정했습니다. 반도체 호황과 내수 회복세를 근거로 꼽으며 한국 경제가 2년 연속 3%대 성장세를 이어갈 것으로 전망했습니다. 잠재성장률 역시 올해 2.1%에서 2028년 2.3% 수준으로 개선될 수 있다고 내다봤습니다.",
-      "why_it_matters": "국제기구가 한국의 견조한 반도체 수출과 성장 잠재력을 긍정적으로 평가하며 거시경제 펀더멘털에 대한 신뢰를 뒷받침했습니다.",
-      "related": [
-        "반도체"
-      ],
-      "sources": [
-        {
-          "name": "연합뉴스",
-          "title": "OECD, 한국 성장률 전망 올해 3.8%로 올려…내년 3.1%로 상향",
-          "link": "https://www.yna.co.kr/view/AKR20261204130700002"
-        },
-        {
-          "name": "한겨레",
-          "title": "OECD, 한국 성장률 전망 올해 3.8%·내년 3.1%로 상향",
-          "link": "https://www.hani.co.kr/arti/economy/economy_general/1290622.html"
-        },
-        {
-          "name": "경향신문",
-          "title": "OECD, 한국 성장률 전망 올해 3.8%·내년 3.1%로 상향···‘2년 연속 3%대’ 전망",
-          "link": "https://www.khan.co.kr/article/202612041900001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-        },
-        {
-          "name": "동아일보",
-          "title": "“내년 韓경제 3.1% 성장”",
-          "link": "https://www.donga.com/news/Economy/article/all/20261204/135147179/2"
-        },
-        {
-          "name": "대한민국 정책브리핑",
-          "title": "OECD, 올해 한국 경제 성장률 3.8%로 올려…내년엔 3.1%",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TNzZabng3NVRGajdnWTNQY0djSEljN0N2LWZyb1NlcEZteUd6dnFockZ4WlVUR084WHRQVmVGckp6Rk01WGE4SUVQTVJ6akVtQW1LSmdmbXd5bldqQ0pNR0h4S3pvUXJfZVFjTw?oc=5"
-        }
-      ],
-      "llm_rank": 5,
-      "outlets": 4,
-      "score": 0.669
-    },
-    {
-      "rank": 6,
-      "category": "증시/금융",
-      "title": "AI 암호 무력화 위협에 가상자산 급락 및 보안주 급등",
-      "summary": "인공지능 발전으로 기존 암호 체계가 해독될 수 있다는 우려가 커지며 비트코인이 급락세를 나타냈습니다. 코인베이스 등 주요 거래소와 업계는 양자내성암호(PQC)로의 전환을 서두르는 등 보안 위험에 경고를 보냈습니다. 이에 따라 가상자산 관련주는 약세를 보인 반면 보안 및 양자컴퓨터 관련 종목들에 시장의 관심이 쏠렸습니다.",
-      "why_it_matters": "블록체인과 기존 암호화 체계 전반의 보안 패러다임 변화가 대두되며 디지털 자산 시장과 사이버 보안 산업의 지형을 흔들고 있습니다.",
-      "related": [],
-      "sources": [
-        {
-          "name": "연합뉴스",
-          "title": "AI 암호위협에 비트코인 5만달러 깨졌다…2년 4개월만에 처음",
-          "link": "https://www.yna.co.kr/view/AKR20261205006700075"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "AI發 암호 위협에 빅테크 경고…정부 \"PQC전환 가이드라인 준비\"(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261204120551017"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "[특징주] 양자컴·보안주, 암호체계 우려에 상승했다 하락장에 혼조(종합2보)",
-          "link": "https://www.yna.co.kr/view/AKR20261204038252008"
-        },
-        {
-          "name": "동아일보",
-          "title": "‘디지털 금’이 녹는다… AI發 암호해독 공포",
-          "link": "https://www.donga.com/news/Economy/article/all/20261204/135147041/2"
-        },
-        {
-          "name": "동아일보",
-          "title": "‘양자컴’ 아이온큐 20% 급등, 가상자산주는 추락",
-          "link": "https://www.donga.com/news/Economy/article/all/20261204/135147181/2"
-        },
-        {
-          "name": "매일경제",
-          "title": "비트코인 반토막 났는데 … “그 많던 돈은 다 어디로 갔나요?”",
-          "link": "https://www.mk.co.kr/news/stock/12226212"
-        },
-        {
-          "name": "머니투데이",
-          "title": "코인베이스 CEO, 양자컴퓨터 위협에 \"코드 레드\" 위기감 고조",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSb2h1eE9pMkNqUkxWZk43QVM4Vi00Y21rWlk0cEpsRVl1dUF5dkY5QkZ4bTg5ZVY3bE9tV2FyQXJ5SWExVmRrMU1YUWVGY1Z0VUNncXltVE5wc1loNGNBQjFwZ0JYZzdl0gFuQVVfeXFMTndGbmxmeDk2ek5MTHZodzJvNVZDY09qUTcyc0Z3X0FsRWFTektmY2pCZHRlc3hBS1lkTmJTd3B3b2tiblNQZVJjZTdJM29sSnZQakVSZGdJWDlKUUpvRHJSY3Y2dTZQbGxyT2dJaFE?oc=5"
-        },
-        {
-          "name": "한겨레",
-          "title": "비트코인 13% 넘게 폭락…AI의 암호체계 무력화 공포감에",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbkdqMzlfM283eVl4OUlCZ25QZDZPUVc5MDUyU3E3OVlheDA0NWFwdlc1SkFXMWRyM2lDTkVCMGxMWUlMZlUxcHFobUF0VkVIMkR0Ylo5V2pkRnVQUGhJMHRGYkN1eldCdG1WNmZjdDJweldLX05tQlJwOGpKVmJxRFVB?oc=5"
-        },
-        {
-          "name": "네이버페이 머니스토리",
-          "title": "AI 보안 경고에 엇갈린 뉴욕증시… 비트코인 2년 만에 최저",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXbjJ5YXpvdG9HcXMwUGItWEpNdXVxYkNBNUdEcDR4d0c2UlY1dGhTRkVKMklYT18xR19wR2ZLMTk4S21OV2lpdC1VVmwtZjROZTBsMHg5U2c?oc=5"
-        }
-      ],
-      "llm_rank": 7,
-      "outlets": 5,
-      "score": 0.663
-    },
-    {
-      "rank": 7,
-      "category": "정치",
-      "title": "한준호 행안부 장관 후보자, 학력 누락 및 허위 기재 논란 확산",
-      "summary": "한준호 행정안전부 장관 후보자가 인사청문요청안에서 전문대 졸업 이력을 누락하고 편입 연도를 잘못 기재해 논란이 일고 있습니다. 국민의힘 등 야당은 명백한 허위 사실 기재라며 후보직 즉각 사퇴를 강력히 요구했습니다. 한 후보자 측은 고의가 아닌 단순 착오였으며 멘사 회원 통과 사실 등을 공개하며 해명에 나섰습니다.",
-      "why_it_matters": "새 정부 내각 구성의 핵심 부처 장관 후보자를 둘러싼 자격 공방이 격화되면서 국회 인사청문 정국의 뇌관으로 부상했습니다.",
-      "related": [],
-      "sources": [
-        {
-          "name": "조선일보",
-          "title": "학력·IQ·경력… 커지는 한준호 논란에 與도 “황당”",
-          "link": "https://www.chosun.com/politics/assembly/2026/12/05/5DZTC5GZFJHAFAZ72E3JHHCNB4/"
+          "title": "국힘 “‘인생 날조’ 한준호, 검증 넘어 수사 대상…고발 준비”",
+          "link": "https://www.donga.com/news/Politics/article/all/20261205/135148285/1"
         },
         {
           "name": "SBS",
@@ -308,105 +149,156 @@
           "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878651"
         },
         {
-          "name": "SBS",
-          "title": "[정치사냥꾼] '학력 누락'에 'IQ 논란'까지…청문회 앞둔 한준호",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878487"
-        },
-        {
-          "name": "SBS",
-          "title": "주진우 \"한준호, 공직선거법 공소시효 만료일에 맞춰 원광보건대 졸업 공개\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878300"
-        },
-        {
-          "name": "SBS",
-          "title": "[바로 이뉴스] 국힘, 한준호 후보자 사퇴 촉구…“리플리 증후군이 다분히 의심”",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878098"
-        },
-        {
-          "name": "SBS",
-          "title": "\"한준호, 허언증 학력세탁범·인종혐오자\"…보수야권, 무차별 공세",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877652"
+          "name": "JTBC",
+          "title": "'학력 누락' 중수청 고발에 외신 보도까지…한준호 '첩첩산중'",
+          "link": "https://news.jtbc.co.kr/article/NB12331531"
         },
         {
           "name": "JTBC",
-          "title": "\"더러운 인종들\" 한준호 15년 전 발언 재소환…\"경악\"",
-          "link": "https://news.jtbc.co.kr/article/NB12331450"
+          "title": "중수청 고발당한 한준호, 국민의힘 \"사퇴하라\" 민주당 \"누락일 뿐\"",
+          "link": "https://news.jtbc.co.kr/article/NB12331512"
         },
         {
           "name": "JTBC",
-          "title": "원광보건대 빼고 연세대만…한준호 해명에도 '고의 아냐?'",
-          "link": "https://news.jtbc.co.kr/article/NB12331445"
+          "title": "국힘 \"한준호, 인생 날조해 온 것 아니냐\"…민주당 \"저열한 정치공세\"",
+          "link": "https://news.jtbc.co.kr/article/NB12331506"
+        }
+      ],
+      "llm_rank": 3,
+      "outlets": 3,
+      "score": 0.674
+    },
+    {
+      "rank": 5,
+      "category": "경제/정책",
+      "title": "트럼프 '미국 내 미생산 시 300% 관세' 엄포…한국 자동차 콕 집어",
+      "summary": "도널드 트럼프 미국 대통령이 각국의 관세 정책에 대응해 미국 내에 공장을 짓지 않는 제품에 대해 최대 300%의 관세를 부과하겠다고 경고했다. 특히 한국의 자동차 등 대미 수출 주력 품목들을 콕 집어 거론하며 압박을 높였다.",
+      "why_it_matters": "미국의 고강도 보호무역주의가 국내 완성차 및 수출 제조업의 글로벌 공급망 전략에 중대한 타격을 줄 수 있습니다.",
+      "related": [
+        "현대차",
+        "기아"
+      ],
+      "sources": [
+        {
+          "name": "한겨레",
+          "title": "“미국에 공장 지어라” 트럼프, 300% 관세 또 경고…한국 콕 짚기도",
+          "link": "https://www.hani.co.kr/arti/international/america/1290660.html"
         },
         {
-          "name": "JTBC",
-          "title": "[오늘 한 컷] 학력이 아니라 신뢰의 문제",
-          "link": "https://news.jtbc.co.kr/article/NB12331420"
+          "name": "MBC",
+          "title": "트럼프 \"각국 관세에 미국 타격‥미국에 공장 안 지으면 300% 관세\"",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zVXVvSFVYZk1wenUwVHNvRXpJd0lCb0h1YUNaUVBVRnZTMmw5Ukl1TVU5bnk5VGtfNFBuQnRWZ1pnT3Z5ellCUWNOS3E0bzVKYlQ1cWpGVmtXeks2ZVp3aGdIQ1QzNV9BNlBkSjlKSDBGS0N00gF0QVVfeXFMT0hLUnZVYnBzNXhub2M4VTJaVU1YY0hRQ1pWYVFtU1BRMUVwQ3oyRTZQdGdMTHAwbVFnMGJYeUFWQVRjX01tX085RWJIempUaUtMWWRsUy1MdElSZm82NmtxZTBQUUFPSVh5NUxINEMtUzNlYTQ?oc=5"
         },
         {
-          "name": "JTBC",
-          "title": "[맞수토론] 한준호 '선택적 학력'에 과거 영상 파묘…\"학벌만능주의 보여\"",
-          "link": "https://news.jtbc.co.kr/article/NB12331423"
+          "name": "KBS",
+          "title": "트럼프 또 압박…“미국에 공장 안 지으면 300% 관세”",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Nd1R3NFA3M0ZfOXh4S2V2a1RTckcwNmFCeHRqTmFpT3UzWW9SSXp4bHhXOGoyQ1hOTk1JWjdoRFUxVS04QjRpYlhQOGs2cXNJRVN1SlFPY0lJXzg?oc=5"
+        }
+      ],
+      "llm_rank": 5,
+      "outlets": 3,
+      "score": 0.589
+    },
+    {
+      "rank": 6,
+      "category": "IT/과학",
+      "title": "양자 공포·AI 암호 해독 우려에 비트코인 5만달러선 붕괴",
+      "summary": "인공지능과 양자컴퓨터의 발전으로 기존 인터넷 암호 체계가 무력화될 수 있다는 공포가 확산하면서 비트코인 가격이 급락해 2년 4개월 만에 5만 달러선이 깨졌다. 전체 유통량의 절반 이상이 손실권에 진입하며 가상자산 시장이 얼어붙었다.",
+      "why_it_matters": "차세대 기술 위협이 디지털 자산 시장 전반의 구조적 신뢰를 흔들며 투자 심리를 급격히 위축시키고 있습니다.",
+      "related": [],
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "title": "오픈AI·앤트로픽 \"인터넷암호 약점발견…내년상반기 체계 전환\"",
+          "link": "https://www.yna.co.kr/view/AKR20261206005700091"
         },
         {
-          "name": "JTBC",
-          "title": "한준호 \"연대 편입연도 착오…IQ는 154\" 멘사 공문 공개",
-          "link": "https://news.jtbc.co.kr/article/NB12331403"
+          "name": "연합뉴스",
+          "title": "비트코인 4만달러선까지 급락…양자 공포에 한달만에 반토막",
+          "link": "https://www.yna.co.kr/view/AKR20261206002000091"
         },
         {
-          "name": "JTBC",
-          "title": "\"한준호는 천재\" 치켜세웠는데…민주 \"학력 누락 큰 문제 아냐\" vs 국힘 \"세무냥이 잇는 스펙냥이\"",
-          "link": "https://news.jtbc.co.kr/article/NB12331386"
+          "name": "연합뉴스",
+          "title": "비트코인 급락에 유통량 58% 손실권…보유 지갑 43%도 손실",
+          "link": "https://www.yna.co.kr/view/AKR20261204162200002"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "AI 암호위협에 비트코인 5만달러 깨졌다…2년 4개월만에 처음",
+          "link": "https://www.yna.co.kr/view/AKR20261205006700075"
         },
         {
           "name": "한겨레",
-          "title": "한준호 ‘대학 입학, 취업 경력’ 오락가락…“학력 기재 미흡” 사과",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wdXd1YmpPLWJxci1aRkNWb0JIeG5reFgwVGVPNHM5Um9rWHczY2QtSThwaUEtTHd5VGk5cUZ5VTlDNXd2VHdva3NBOE1KWlpWWkd3Nm54cEdmWlduNGpvSW5kZmNRWnRaNHB5V3RtcHQ5WWJy?oc=5"
+          "title": "비트코인, 6천만원 밑까지 추락…AI·양자컴의 가상자산 암호 해독 공포",
+          "link": "https://www.hani.co.kr/arti/economy/finance/1290663.html"
         }
       ],
-      "llm_rank": 6,
-      "outlets": 4,
-      "score": 0.626
+      "llm_rank": 4,
+      "outlets": 2,
+      "score": 0.551
     },
     {
-      "rank": 8,
-      "category": "산업/기업",
-      "title": "젠슨 황 엔비디아 CEO, 미 상원 청문회서 칩 밀반입 인정",
-      "summary": "젠슨 황 엔비디아 최고경영자가 미국 상원 은행위원회 청문회에 출석해 대중국 수출 통제에도 엔비디아 칩이 중국에 밀반입되고 있음을 시인했습니다. 또한 전직 고위 관계자와의 부적절한 관계 및 핵 기밀 취급 인가 박탈 논란 등에 대해 집중 추궁을 받았습니다. 미국 의회는 첨단 AI 반도체 유출이 국가 안보를 위협하고 있다며 철저한 통제를 압박했습니다.",
-      "why_it_matters": "글로벌 AI 반도체 선두 주자인 엔비디아의 경영 리스크와 미국의 추가 대중 규제 가능성이 국내외 반도체 공급망에 큰 변수가 되고 있습니다.",
+      "rank": 7,
+      "category": "증시/금융",
+      "title": "오늘부터 미국 나스닥 '23시간 거래' 개시…서학개미 편의성 확대",
+      "summary": "미국 주요 증권거래소가 야간거래를 전면 도입하면서 나스닥 등 미 주식시장의 거래 시간이 하루 23시간으로 확대됐다. 이에 따라 국내 서학개미들은 한국 시간 낮 시간대에도 미국 주식을 자유롭게 거래할 수 있게 됐다.",
+      "why_it_matters": "해외 주식 투자 접근성이 대폭 강화되면서 국내 투자자들의 미 자산 거래 비중과 야간 유동성 흐름에 변화가 예상됩니다.",
       "related": [
-        "엔비디아",
-        "반도체"
+        "TIGER 미국S&P500"
       ],
       "sources": [
         {
           "name": "연합뉴스",
-          "title": "엔비디아, 분기보고서 제출 마감시한 넘길듯…주가 7%대 급락",
-          "link": "https://www.yna.co.kr/view/AKR20261205005600091"
+          "title": "이번주부터 '나스닥 23시간 거래' 개시…서학개미 영향은",
+          "link": "https://www.yna.co.kr/view/AKR20261205032800008"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "美증시, 6일부터 야간거래 도입…하루 23시간 거래",
+          "link": "https://www.yna.co.kr/view/AKR20261205027400009"
+        },
+        {
+          "name": "한겨레",
+          "title": "낮에도 미국 주식 사고판다…나스닥 하루 23시간 열기로",
+          "link": "https://www.hani.co.kr/arti/economy/finance/1290674.html"
+        },
+        {
+          "name": "조선일보",
+          "title": "美 증시, 하루 23시간 거래…7일부터 한국 낮에도 나스닥 거래",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmJVUnVDVldwMi1za3hjUXRxVkJiVnF4bWdJTDdjM0lHeHhkNDliVm5VRTRXQ1UxUjdoM0V4NjNuNEloWkNCVUlRTXFkRjIyMEN1cURQa1ZsakdRbVpmWlVQV2d5QTgzMmdKUDNqMjhpLUdkeHhHZXdxTHV2Q3UyLVRhVjBWd2RkcmlMYnhB?oc=5"
+        }
+      ],
+      "llm_rank": 6,
+      "outlets": 3,
+      "score": 0.546
+    },
+    {
+      "rank": 8,
+      "category": "산업/기업",
+      "title": "11번가서도 외부 침입으로 판매자·고객 7천여 명 개인정보 유출",
+      "summary": "11번가에서 비정상적인 외부 시스템 접근이 확인되어 총 7,485명의 개인정보가 유출되는 사고가 발생했다. 피해자 대다수는 판매자로 이름과 연락처 등이 빠져나갔으며, 회사는 즉시 차단 조치 후 관계 기관에 신고했다.",
+      "why_it_matters": "잇따른 이커머스 업계의 보안 사고로 플랫폼 신뢰도가 타격을 입으며 기업들의 철저한 정보 보호 관리 요구가 커지고 있습니다.",
+      "related": [],
+      "sources": [
+        {
+          "name": "한겨레",
+          "title": "11번가 판매자·고객 7485명 개인정보 유출…“외부 침입”",
+          "link": "https://www.hani.co.kr/arti/economy/consumer/1290673.html"
+        },
+        {
+          "name": "경향신문",
+          "title": "11번가도 고객 정보 유출…판매자 7485명 번호·메일 털렸다",
+          "link": "https://www.khan.co.kr/article/202612051848001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
         },
         {
           "name": "동아일보",
-          "title": "젠슨 황 “엔비디아 칩 탑재 컴퓨터, 中 밀반입되고 있다 생각”",
-          "link": "https://www.donga.com/news/Inter/article/all/20261204/135147030/2"
-        },
-        {
-          "name": "동아일보",
-          "title": "“앨리스 황과 올해 초까지 성적 관계… 사랑하는 사이 아니었다”",
-          "link": "https://www.donga.com/news/Inter/article/all/20261204/135147187/2"
-        },
-        {
-          "name": "매일경제",
-          "title": "젠슨 황, 불륜 중에도 美 핵 ‘극비’ 접근 권한…최근 박탈",
-          "link": "https://www.mk.co.kr/news/world/12226739"
+          "title": "11번가, 판매자·고객 7485명 개인정보 유출…이름·연락처 등 피해",
+          "link": "https://www.donga.com/news/Economy/article/all/20261205/135148232/1"
         },
         {
           "name": "KBS",
-          "title": "“성관계·밀반입 인정”…젠슨황 ‘3시간 청문회’ 진땀 [현장영상]",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91VTR6cTJQdEoyaVhyVVVMcWsyaDd4N0ZhUU9tSXdPVEVfcHVoZFN2SmpYUTUtNFdYdzQ1U1ZORTJEWmlWZUJGWkhmM0g0eTFfVVZicldpbmg4VmV2UXNpMUpzU3ZIUQ?oc=5"
-        },
-        {
-          "name": "KBS",
-          "title": "젠슨 황, 미국 핵기밀 접근 최고수준 인가 수년간 유지…최근 박탈",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZcFcwVll6WlJWZFNuamlMblI4S1gtbHYtekxGeDNqY19BSVY4cnBvYjkzNkFOd0dITUFnMVZoWWxhZS0wZHdubG1qMWF5UG5jWS1DaXVvblFtLWM?oc=5"
+          "title": "11번가 “외부 시스템 침입으로 7천여 명 정보 유출…대부분 판매자”",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0czJsbl9CcUc2R1owcVNyUzFMZVczZ3c4RzB2VDNvZGlROGVBMEd0NmRORjJ2SzF0TWhSZmZ3VGlYNml6NjBtYjRjOTVfVWxncEJqbU1vRmtBVnc?oc=5"
         }
       ],
       "llm_rank": 8,
@@ -415,97 +307,59 @@
     },
     {
       "rank": 9,
-      "category": "국제/외교",
-      "title": "김정은 북한 국무위원장 첫 중국 국빈 방문 마치고 귀국",
-      "summary": "김정은 북한 국무위원장이 톈진 등 산업시설 시찰 일정을 포함한 중국 국빈 방문을 마치고 4일 전용열차로 귀국했습니다. 김 위원장은 중국 측 공장과 상점을 방문하며 북중 경제협력과 친선을 과시하는 행보를 보였습니다. 한편 미국 트럼프 대통령은 북중 정상과의 대화 가능성을 긍정적으로 시사했습니다.",
-      "why_it_matters": "북중 밀착에 따른 동북아 안보 지형 변화와 향후 한반도 평화 및 대미 외교 협상 구도에 중요한 분기점이 될 전망입니다.",
+      "category": "산업/기업",
+      "title": "웅진씽크빅, 해킹 공격으로 고객 자녀 등 개인정보 212건 유출",
+      "summary": "에듀테크 기업 웅진씽크빅의 내부 업무 시스템이 외부 해킹 공격을 받아 고객, 직원, 교사 등 총 212건의 개인정보가 유출됐다. 회사는 사고 인지 후 긴급 보안 조치를 시행하고 추가 피해 방지에 나섰다.",
+      "why_it_matters": "교육 및 아동 관련 플랫폼에서도 해킹으로 인한 민감한 개인정보 유출 사고가 발생해 학부모들의 불안감이 가중되고 있습니다.",
       "related": [],
       "sources": [
         {
           "name": "연합뉴스",
-          "title": "\"김정은 방중 때 고려항공 비정기 노선 평양-톈진 운항\"",
-          "link": "https://www.yna.co.kr/view/AKR20261205010500504"
+          "title": "웅진씽크빅, 해킹으로 고객 자녀 이름 등 개인정보 212건 유출",
+          "link": "https://www.yna.co.kr/view/AKR20261205049800030"
+        },
+        {
+          "name": "경향신문",
+          "title": "자녀 생년월일까지 털렸다…웅진씽크빅 개인정보 212건 유출",
+          "link": "https://www.khan.co.kr/article/202612052025001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
         },
         {
           "name": "동아일보",
-          "title": "톈진 산업시설 시찰 김정은 “中공산당 영도 아래 발전성과 체감”",
-          "link": "https://www.donga.com/news/Politics/article/all/20261204/135147177/2"
+          "title": "“자녀 이름도 새어나갔다”…웅진씽크빅 또 유출",
+          "link": "https://www.donga.com/news/Economy/article/all/20261205/135148157/1"
         },
         {
-          "name": "매일경제",
-          "title": "[속보] 트럼프, 中·北 정상과 회담 질문에 “만나게 될 것”",
-          "link": "https://www.mk.co.kr/news/world/12226652"
-        },
-        {
-          "name": "SBS",
-          "title": "중국서 요거트 떠먹은 김정은…담긴 메시지는",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878455"
-        },
-        {
-          "name": "JTBC",
-          "title": "강경화 \"곧 미 고위급과 북중회담 관련 분석 공유\"...한·미 정보공유 '진전'",
-          "link": "https://news.jtbc.co.kr/article/NB12331463"
-        },
-        {
-          "name": "JTBC",
-          "title": "[더in터뷰] 톈진 찾은 김정은 '파격 행보'…\"잘 기획된 내용\" 의도는",
-          "link": "https://news.jtbc.co.kr/article/NB12331421"
-        },
-        {
-          "name": "JTBC",
-          "title": "과자 쇼핑하고 '활짝'…중국 톈진 고문화거리 찾은 김정은",
-          "link": "https://news.jtbc.co.kr/article/NB12331390"
-        },
-        {
-          "name": "VOA 한국어 홈페이지",
-          "title": "김정은 방중 수행단 탔나…고려항공 비정기 노선 ‘톈진-평양’ 운항 포착",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NOEt5dmNQN3ZBMElZTHBvQzNpYThBY3pzYVFTZWc0dTgyNy13UzNsbVFhc3JJNlRxc2k1V0YxZ2w5eDBXSFhCVURSa0lmcmJi0gFTQVVfeXFMUGZGdEdocG03ajJKRVdhWmxOSG9zQ2N0WVM2NWZkZnVOS1VuRFdwZjZGQmNzcm40MFU1TVRTVWRfTm80Z3J0aWJfYlFBZ3hINUhIbE0?oc=5"
-        }
-      ],
-      "llm_rank": 11,
-      "outlets": 5,
-      "score": 0.491
-    },
-    {
-      "rank": 10,
-      "category": "증시/금융",
-      "title": "산업은행·NH투자증권 연쇄 해킹 정황…금융권 보안 비상",
-      "summary": "한국산업은행의 퇴직연금 및 뱅킹 시스템에서 비정상적인 외부 접근 정황이 발견돼 금융당국과 조사가 진행 중입니다. NH투자증권 역시 자체 보안 점검 중 고객 2천800여 명의 계좌 정보가 추가 유출된 사실을 확인하고 홈페이지를 일시 폐쇄했습니다. 연이은 금융기관 보안 사고로 전산망 보안 취약성에 대한 우려가 확산되고 있습니다.",
-      "why_it_matters": "핵심 금융기관들의 고객 데이터와 연금 자산에 대한 사이버 보안 리스크가 불거지며 금융권 시스템 전반의 신뢰성에 타격을 주고 있습니다.",
-      "related": [
-        "미래에셋증권",
-        "KB금융"
-      ],
-      "sources": [
-        {
-          "name": "연합뉴스",
-          "title": "산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사\"",
-          "link": "https://www.yna.co.kr/view/AKR20261204156900002"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "[속보] 산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사\"",
-          "link": "https://www.yna.co.kr/view/AKR20261204155900002"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "NH증권, 고객 2천800여명 계좌번호 등 추가 유출 확인",
-          "link": "https://www.yna.co.kr/view/AKR20261204134700008"
-        },
-        {
-          "name": "한겨레",
-          "title": "산업은행도 해킹…퇴직연금 가입정보 유출 가능성",
-          "link": "https://www.hani.co.kr/arti/economy/finance/1290615.html"
-        },
-        {
-          "name": "KBS",
-          "title": "NH투자증권, 고객 2천8백여 명 정보 ‘추가 유출’…홈페이지 일시 폐쇄",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JTk5nc2h3eGp4NXpWY051bUZtalkxS2NWWU9tX1kta1F6ekR5WjRVbzBfMGhQaEp3NE5xOE8tVjhDWXVlakMtZEFZekVfQnhPaUNodmJoZWxnc0U?oc=5"
+          "name": "연합뉴스TV",
+          "title": "\"우리 아이 이름도 털렸다\" 웅진씽크빅, 해킹으로 개인정보 유출",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyeFVwdFQyTV9DNzAwQjZwSmQxTnlXVTg4MEFaMEtQZURjN0RGd0dmQ01IRnkxUnN6dzJfMjlRSGo3S3BRWEhpUFQzRmFvcm5pR0JVbW9CTHZISHl5aWhJRmhJQXNFWEk?oc=5"
         }
       ],
       "llm_rank": 9,
-      "outlets": 3,
-      "score": 0.417
+      "outlets": 4,
+      "score": 0.497
+    },
+    {
+      "rank": 10,
+      "category": "경제/정책",
+      "title": "금융당국, 가상자산 거래소에 '100% 콜드월렛' 권고 등 입법 가속화",
+      "summary": "가상자산 거래소 해킹 사고가 잇따르자 금융당국이 입출금 거래가 적은 사업자에게 이용자 자산의 100%를 콜드월렛에 보관하도록 권고했다. 아울러 국회에서도 해킹 사고에 대한 금융사 책임을 강화하는 디지털자산법 입법 논의가 본격화하고 있다.",
+      "why_it_matters": "가상자산 시장의 보안 허점을 메우기 위한 규제와 제도적 장치가 더욱 조여질 것으로 전망됩니다.",
+      "related": [],
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "title": "국회 금융입법 본격화…해킹 과징금·ESG·디지털자산법 주목",
+          "link": "https://www.yna.co.kr/view/AKR20261205052700002"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "금융당국, 입출금 적은 코인업체에 '100% 콜드월렛' 권고",
+          "link": "https://www.yna.co.kr/view/AKR20261205049000002"
+        }
+      ],
+      "llm_rank": 10,
+      "outlets": 1,
+      "score": 0.214
     }
   ],
   "market": {
@@ -730,43 +584,43 @@
         "symbol": "KRW=X",
         "group": "환율",
         "decimals": 2,
-        "date": "2026-12-04",
-        "price": 1318.08,
-        "change": -7.5,
-        "change_pct": -0.57,
-        "y1_pct": -10.03,
-        "m1_pct": -1.85,
+        "date": "2026-12-05",
+        "price": 1322.7,
+        "change": 6.31,
+        "change_pct": 0.48,
+        "y1_pct": -10.17,
+        "m1_pct": -1.3,
         "quarters": [
           {
             "label": "26.1Q",
             "start": "2026-01-01",
             "since": "연초",
-            "pct": -8.33,
+            "pct": -8.01,
             "ongoing": false
           },
           {
             "label": "26.2Q",
             "start": "2026-04-01",
             "since": "4/1",
-            "pct": -12.32,
+            "pct": -12.02,
             "ongoing": false
           },
           {
             "label": "26.3Q",
             "start": "2026-07-01",
             "since": "7/1",
-            "pct": -14.89,
+            "pct": -14.59,
             "ongoing": false
           },
           {
             "label": "26.4Q",
             "start": "2026-10-01",
             "since": "10/1",
-            "pct": -2.86,
+            "pct": -2.52,
             "ongoing": true
           }
         ],
-        "ytd_pct": -8.33
+        "ytd_pct": -8.01
       },
       {
         "name": "원/엔(100엔)",
@@ -817,42 +671,42 @@
         "group": "원자재",
         "decimals": 2,
         "date": "2026-12-04",
-        "price": 83.07,
-        "change": -1.29,
-        "change_pct": -1.53,
-        "y1_pct": 39.22,
-        "m1_pct": -5.73,
+        "price": 83.15,
+        "change": -1.21,
+        "change_pct": -1.43,
+        "y1_pct": 39.35,
+        "m1_pct": -5.64,
         "quarters": [
           {
             "label": "26.1Q",
             "start": "2026-01-01",
             "since": "연초",
-            "pct": 44.67,
+            "pct": 44.81,
             "ongoing": false
           },
           {
             "label": "26.2Q",
             "start": "2026-04-01",
             "since": "4/1",
-            "pct": -17.03,
+            "pct": -16.95,
             "ongoing": false
           },
           {
             "label": "26.3Q",
             "start": "2026-07-01",
             "since": "7/1",
-            "pct": 21.13,
+            "pct": 21.25,
             "ongoing": false
           },
           {
             "label": "26.4Q",
             "start": "2026-10-01",
             "since": "10/1",
-            "pct": -10.55,
+            "pct": -10.47,
             "ongoing": true
           }
         ],
-        "ytd_pct": 44.67
+        "ytd_pct": 44.81
       }
     ],
     "groups": [
@@ -4472,27 +4326,27 @@
         "note": "평가손익·수익률·배당금은 비밀번호를 넣어야 보입니다 (이 기기의 브라우저 안에서만 풀림)."
       }
     ],
-    "closed": null,
+    "closed": "all",
     "kr_date": "2026-12-04"
   },
   "holdings_enc": {
     "v": 1,
     "iter": 200000,
-    "salt": "V2Qmzt6YfwugkwQB5gDtJg==",
-    "iv": "c436PO6VszpwivmU",
-    "ct": "2nswwfipX73QLAIDu/w9pcjc4yW1UauPrVkXFl2G5o2LKGfovyj2PEz4kh516FYEUDbBQWjtXuCuITWbNvh5mxSDqzNiAJTARajm9WJI46ZhAJM5/9xhUdw6STy2pUveRkdcuPmOH92aDayCqdyP+wkpG8eFZD4CW4U7u2iQaWBQpm28Ca2cuHYRSWYYQnOdYRkqXCZuDGG5gaALV1MM+fEXDxLW9Xto29R57naNL1lH2vMliUqD7a/BOeZH3G/+/iqkiUubz1nipCR30vSDOL0CNNZVfh+DGn7OEOZFwYEibSdg2OVcwCbuT6AwoNCytvKlfiloTj37o9DkTSe1dZWvMR23tW6hAxPRbZfe/2t4AYCvBKpgp3UJg3QPW7RbWAEsqOHZmI1NkRqnQegZeDvQmIQMPSxu38bIP9dxAWPK7HKYqyNSrfiijaRWsr2JVpLt6KttRZ/pv5zKb5SuwuKIGuytK2QcCrHUh/K5ARiLhJTVuNaNGZ/FBjWGPA1BnITUreOdIqBE64Awf24sQHgC+nFHnOy0GmHgEMQb0rtuEy4495/YJ6voksrYcueyJ60hko0217256TGilOirL34xrxRx/jF99sTSnzNLgoAFMSmxN4Mpg1gfW7HRqUbGgbLRb6WMJWakaCYy/t3rY9LxIVouIXPlh0SO0viuD3dwTr3ZcgElgoHijmgTyuqk092waywWIsQ/73M1V898ulz+fozAQP22aaj3jiH4vwE86iKwOrbs+vVzLqId5ysOCHz7pzHGU3MA981ujueJh8i4E0TFvnCaxAbNeoU3lfEsSk3DLNWpYXGkikmsH8TLdAu8u+oJttcOMIJkFR3QX9+Eut8j/AhWNvSDOQbYrJESc3hIwl20a5gHzbcIXmGOBeQi50lPXOl8YEy3lu28fj5IqBPuzB+v9/052dQsUxdwd/GvAiBgHosnsRBXMvON4ABDiolws1wFwiDiu8yB5pdHWsdpkZtNIn6+DwE1gjrh0EdsdiN0yA9JjLlmRZ73DCVvgVG9VPyX5kxa6axZnxazT9InjeQJTJd2zTS/2fxRaqpFBKd4Gn0KLKBpyXpOAYZJtDs/nX8MsP54rnaiz9z6+gxBhsyoUqdbIjFA3DZlGoy2mt3vDk6gMI+0zD+ThhCcx6NLyFPbep95REP6W54pLuT9hlAAaIhvrjQnZQ/6FhSoxW0m2yZNsO9jbLPT4YqSv9y/dP1OzJBlY6bFz9N0r6Jqs9Ah11QA2m4LQkBg8Euok8ufMZpJDqKPsP1Y+1iqTY1Yu6yraKH8o32Etz5/uEcAXHv88NbrZ6U6TIFnS9MmfG3Rm7uYivJkJ2d9RievZEUhvFzEp7wTDTQlxZZ9vfPcX2v7RH9VYPLaGgkPOARmKVrRzGImgBcKitAbApPKfmOEaCYlKxclcwWKvCOSLuKyCMh6sx7mfLKc+ada1zxJWZPoquojSL5XUj3/7ozgpeHtyzCJnEWnRroIWI2wY31Qmj2k4uoUGo6D9Gs+yGhTJwezkhIKnQp2XEFVsljcnXAKZPlRH0Yegji6nB1eYOGLaN6GAF35AAfxBm4VhAYDqZeynq4t4A5ACb3M6/dvAT9vmzkqAZd8RQRB7X2xdHG0Nv/gU5rOeTpC7CRcBJDr52KRzmXMeWI6H0ufMtqkBr5TGLEFKFuAMl3npNGnPARa4iCbi0ubWV99bjdKYgKLKDlVUevUEMy+YJ8iq8QdRznEq3JQFvpED3sXfpC2NCw/m006RoAfRXy86iW7LAOzWUCpAsB9Jw=="
+    "salt": "Jn+sviZXoEPNQ9u0EFP2tg==",
+    "iv": "EB2zhTfMKZDopcoo",
+    "ct": "x/ds59IieI3Ok48v+gzLiwfPDSpRm5S/a+YgoZSS+uO6zqbrAlLYLCNYPGHpvAOjuCVUGxJCXsjiW1Wo9hiMQdTqVuCnVxHTJeuta9/2wvmUPu+t7lfkE/gkYAd3BySkrtGRaRKw4HeS2MBcMNsx2/t8tl11OL74qlZ7aDioiSeCvIewosQxG3aHLsVMmEADAWXXYMQz4AaX0XBHaCvCqPSVqQT+mGFizqc1FT2L3Xq42DrrqLUmQdcsgIei0IbIITfX2ERAaPeh08xiEov9p1lxTFATn4qe7XI3eQmyNTBBka4kdhFXCbXi9QWIOu+ZNbX3APptWsowZSAX/ftnRNU8sCibRQwy674sHMKTRfq18rcl8fXH9ns7E35jVUpTM3gl3DWcF9NIuniS/SM1vpmAzRH6tfBWNutEglLUg9k3AzaNumEXbnlgobm+l/AtnqLr9ux15UPyx5L8gmwGO0N+w65kdafpUAcPCfjTfFPyUQzB6eg9xa9GxCJH6cUIUSG88WfSyD5peRlpKuLhlvkx7lqej1oCSSXb5WkwL2vxLUeF3qV0ZK1vwTwZdyGQVSEgJNC3IzxvxZ3cV+HQ/fqlCPydayTTMzE/M9loAuagaMD0PZkbwPfN1XQlzG9Toop5ETyLZoxLlCcuzwm/lNLjVXc8FRBzVIUrtlrgdpUZp1jyT6Df9NvEe8USDEm2RpMFXrBgDPCQV8cPcx5jbVbr7cEDq4uEtu/UDby2r5OnBT7styTepQBzTO1pFKaMy/h52bLxxcAaedV1G6F+DcUWolt/dfAA3A3uyCJby3DlQ6deysjOg58NlL/hyBzy2Hldd9QEjsiY2m3tlDgYWV4poSw5GTJS7CsFjw1tqQ20iP9wWDhxJ6cqC6UKmiYT3cvLlI48lkUJFkdW/ZA6i9pXwuRZHiIZPtk7LD5MWg/chU21akbXZWGlqZVIfFe++gtBE6UUixwnwMv7jBx3SNjMP+or6lYy16NX9OMPCToy2SY6HJP3LD9PnFPXUynTmE21p+bFnMviYajAw4RtVxk33K5dumfyx/is8y+A33xynBpBEqntjaHy6iQGFQOzTm+13FGgziOsPepdsMVQN7bbMOXiSSbrDiKgGi6z55rLiUZOVyrHTe0u0akXSDaRgADjOsRVAPO/ycCfPC56MvkxzZw8wtgNIzk29cdYHZGZi5zCCawlCEPzxpwz8b1y2oL3TyQXAyaMFn1lNkRU9v3we9KP47YVOrfK3+vIYECUB27qhuk20egBHtHCBk77WyzAviykTUe3yBpWmdkGcSfudLpRkKV9DHkfuNsUrcLkOGQhpgqpGFvSVZB1N8JjnyEtXiw/5xm6FNlUWliYsk4og+NKAgSN8cytNI/To11g2rHsq9umjFqXtU/k99xDmlQXP1v7gxH99+Z608bhBQtfI0AcmBrDynodZcIOw5KFaqbJjGHM27MAv5LtIURQpGwfqL2lwJW3LvnQgttZol30TWlHRyFvc+uC0laoFt+H4fAzuP6oUMZC1s5VxwQ5pix0Fj6J6Qo6pU3nkCyFrWUr2cmmOqeaDcFqy+R2WHRNKBIcyWT7S9x4zYA21DL5gOAlal3K07rzTn5GEQeXxLszAics6JrYyXCdrQ1hvGTX0CaFu0yzjfE4pCDKNxoXGVowlNxQmDelr1a0wfr7VdbG2klEW0um1/BvfmWXiIxdsEvID+R4ggRy9VrUFboFBUDgP6a1au4/wgA/Ac8FG0Hc7VyO9tXoUI9V70vJd+Ak9hx452mnVfjgSw=="
   },
   "digest": {
     "weekly": {
-      "news": "김정은 북한 국무위원장의 첫 중국 국빈 방문과 825조원 규모의 내년도 예산안 국회 통과가 이뤄졌으며, 사법부 독립을 둘러싼 여야 갈등과 금융권 및 공공기관의 연이은 보안 사고가 발생했다.",
-      "market": "코스피는 증안펀드 확대 기대감과 반도체주 강세로 한때 5,500선을 돌파했으나, 오픈아이 실적 부진 및 AI 암호 위협 등 글로벌 악재의 직격탄을 맞아 급락세로 돌아섰다.",
+      "news": "조희대 대법원장 탄핵 추진을 둘러싸고 여야 공방과 전국 법관 및 법원장들의 집단 반발이 이어진 가운데, 내년도 예산안은 825조 원 규모로 국회를 통과했습니다. 대외적으로는 김정은 북한 국무위원장의 첫 중국 국빈 방문이 성사됐고, 국내에서는 전직 대통령 항소심 선고와 공직 후보자 검증 공방이 이어졌습니다.",
+      "market": "코스피는 증안펀드 조성 기대감과 외국인 매수세에 힘입어 한때 5,500선을 회복했으나, 오픈AI 실적 부진과 글로벌 반도체주 약세 여파로 5,240선으로 급락했습니다. 대형 반도체주가 큰 변동성을 보인 가운데 원/달러 환율은 수출 기업의 네고 물량 유입 등으로 1,310~1,320원대까지 하락했습니다.",
       "days": 7
     },
     "monthly": {
-      "news": "이재명 정부의 자본시장대전환위원회 출범과 대규모 기금 신설을 둘러싼 여야 공방이 이어졌고, 김정은 위원장의 방중과 비상계엄 관련 재판 등 정치·외교적 현안이 맞물렸다.",
-      "market": "초호황을 맞은 반도체 수출과 대규모 정부 정책 펀드 기대감에 힘입어 코스피가 큰 폭의 등락을 거듭하며 급등락 장세를 연출했고, 원/달러 환율은 하락 압력을 받았다.",
-      "days": 9
+      "news": "정치권에서는 대법원장 탄핵 추진과 특별검사 임명, 예산안 처리를 둘러싼 여야 대치가 격화됐으며, 김정은 위원장의 방중 등 굵직한 외교 안보 이슈가 부각됐습니다. 한편 서울 아파트값이 140주 만에 하락 전환하고 가계부채가 역대 최대를 기록하는 등 부동산과 가계 경제의 부담도 지속됐습니다.",
+      "market": "증시는 증시안정펀드 출자 논의와 반도체 대형주 중심의 저가 매수로 4,900선에서 5,500선까지 강하게 반등했으나, 글로벌 AI 성장성 둔화 우려에 직면하며 5,200선으로 조정을 받았습니다. 원/달러 환율은 외국인 자금 유입과 반도체 수출 호조에 힘입어 1,330원대에서 1,310~1,320원 선으로 하향 안정세를 나타냈습니다.",
+      "days": 10
     }
   },
-  "date": "2026-12-05"
+  "date": "2026-12-06"
 }
