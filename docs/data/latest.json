@@ -1,697 +1,172 @@
 {
-  "headline_of_day": "한미 정상이 마러라고에서 대좌해 안보와 무역적자 해소 등을 논의한 가운데, 한국은행 지방 이전 추진을 둘러싼 정면 충돌과 조희대 대법원장 탄핵 후폭풍이 확산되고 있습니다.",
-  "market_headline": "코스피가 5,150.48(-0.06%)로 약보합 마감한 가운데, S&P 500은 1.46% 상승했고 현대모비스(+5.64%)와 조선주가 강세를 보였습니다.",
-  "market_comment": "18일 코스피는 전일 대비 0.06% 소폭 하락한 5,150.48로 장을 마감하며 보합권 등락에 그쳤으나, 1개월 기준으로는 1.64% 상승세를 유지했습니다. 미국 증시에서 S&P 500이 1.46% 상승하고 일본 닛케이225가 1.20% 오른 반면, 마이크론의 실적 발표 후 급락 여파로 국내 반도체 대형주는 삼성전자가 0.50% 하락하고 SK하이닉스는 0.08% 강보합에 머무는 등 혼조세를 보였습니다. 종목별로는 미국의 중국차 규제 법안 통과 영향 속에 현대차(+2.83%), 기아(+1.16%), 현대모비스(+5.64%) 등 자동차 업종과 HD현대중공업(+6.18%) 등 조선주가 뚜렷한 상승세를 나타냈습니다.",
+  "headline_of_day": "한미 정상회담에서 트럼프 대통령이 무역적자 해소를 압박하며 주한미군 철수 가능성을 거론한 가운데, 국내에서는 조희대 대법원장 탄핵 심판과 대학가의 반발 여론이 격화했습니다.",
+  "market_headline": "주말·휴일로 새 거래가 없습니다. 시장 숫자는 12/18 종가 기준입니다.",
+  "market_comment": [],
   "stories": [
     {
       "rank": 1,
       "category": "국제/외교",
-      "title": "한미 정상 마러라고서 회담…트럼프, 무역적자·주한미군 거론",
-      "summary": "이재명 대통령과 도널드 트럼프 미국 대통령이 미국 플로리다주 마러라고 리조트에서 네 번째 정상회담을 열었습니다. 트럼프 대통령은 한국과의 무역적자 해소와 주한미군 방위비 분담 및 철수 가능성, 북미 대화 등을 논의 의제로 제기했고, 이 대통령은 경제·안보 협력과 미국의 리더십을 강조했습니다.",
-      "why_it_matters": "대미 무역수지와 방위비 분담금 재협상, 대북 정책 기조 변화는 국내 수출 기업 실적과 한반도 안보 지형에 직접적인 영향을 미칩니다.",
+      "title": "한미정상회담서 핵잠·원자력 협의 당부…내년 북미대화 언급",
+      "summary": "이재명 대통령은 정상회담에서 핵추진 잠수함 연료 및 원자력 분야의 협의 가속화를 당부했으며, 트럼프 대통령은 내년 중 김정은 북한 국무위원장과 만날 수 있다고 언급했습니다. 다만 미국 측은 핵잠수함 도입 등에 대해 즉답을 피하고 모호한 태도를 보였습니다.",
+      "why_it_matters": "한반도 안보 지형과 대북 관계의 중대 전환점이 될 수 있으나 구체적인 실무 합의는 과제로 남았습니다.",
       "related": [
-        "방위산업",
-        "조선"
+        "두산에너빌리티",
+        "한화오션"
       ],
       "sources": [
         {
-          "name": "연합뉴스",
-          "title": "[속보] 李대통령 \"국방비 증액 중…우리 스스로 대한민국 방어\"",
-          "link": "https://www.yna.co.kr/view/AKR20261219013200001"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "[속보] 트럼프, 무역적자 불만 표하며 주한미군 철수 가능성 거론",
-          "link": "https://www.yna.co.kr/view/AKR20261219013300071"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "[속보] 트럼프 \"미국, 한국서 무역적자…좋지만 불공정한 관계\"",
-          "link": "https://www.yna.co.kr/view/AKR20261219012800071"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "트럼프 \"김정은과 매우 좋은 관계…내년 중 회동 일정 잡힐수도\"",
-          "link": "https://www.yna.co.kr/view/AKR20261219012400071"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "李대통령 \"美협조에 韓 경제·안보 안정…트럼프 위대한 리더십\"",
-          "link": "https://www.yna.co.kr/view/AKR20261219012200001"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "트럼프 \"李대통령과는 친구…美무역적자 해소 논의할 것\"",
-          "link": "https://www.yna.co.kr/view/AKR20261219012100071"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "[속보] 트럼프, 주한미군 장기 주둔 여부에 \"그 문제 논의할 것\"",
-          "link": "https://www.yna.co.kr/view/AKR20261219011800071"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "[속보] 트럼프, 韓 핵잠 질문에 \"우린 많은 일 해내고 있어\"",
-          "link": "https://www.yna.co.kr/view/AKR20261219011600071"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "[속보] 트럼프 \"남북이 대화할 수 있으면 좋겠다\"",
-          "link": "https://www.yna.co.kr/view/AKR20261219011400071"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "[속보] 李대통령 \"미국 협조 덕에 韓 안보·경제 상황 매우 안정\"",
-          "link": "https://www.yna.co.kr/view/AKR20261219010600001"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "[속보] 트럼프 \"김정은과 내년 만날 수도\"",
-          "link": "https://www.yna.co.kr/view/AKR20261219010700071"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "[속보] 李대통령 \"경제·안보분야 우리가 할 수있는 역할 논의\"",
-          "link": "https://www.yna.co.kr/view/AKR20261219010100001"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "[속보] 李대통령 \"최근 美성장률, 트럼프 위대한 리더십에 경제살아나\"",
-          "link": "https://www.yna.co.kr/view/AKR20261219009900001"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "[속보] 트럼프 \"한국과 훌륭한 관계…李대통령과는 친구\"",
-          "link": "https://www.yna.co.kr/view/AKR20261219010200071"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "美마러라고서 한미정상회담 시작…李대통령-트럼프 네번째 대좌",
-          "link": "https://www.yna.co.kr/view/AKR20261219005800001"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "[속보] 트럼프 \"이재명 대통령과 아주 생산적 대화할 것\"",
-          "link": "https://www.yna.co.kr/view/AKR20261219009500071"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "[속보] 韓美정상회담 시작…李대통령-트럼프 네 번째 대좌",
-          "link": "https://www.yna.co.kr/view/AKR20261219005600001"
-        },
-        {
           "name": "한겨레",
-          "title": "[속보] 네번째 한미 정상회담 시작…트럼프 “내년 김정은과 회담 잡힐 듯”",
-          "link": "https://www.hani.co.kr/arti/international/america/1292707.html"
-        },
-        {
-          "name": "한겨레",
-          "title": "백악관, 한미 정상회담 30분 앞두고 “한국, 알래스카 LNG에 500억달러 이상 투자”",
-          "link": "https://www.hani.co.kr/arti/international/america/1292706.html"
-        },
-        {
-          "name": "경향신문",
-          "title": "[속보] 이 대통령 “경제·안보 역할 같이 논의”…트럼프 “무역적자 논의”",
-          "link": "https://www.khan.co.kr/article/202612190639001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-        },
-        {
-          "name": "경향신문",
-          "title": "[속보] 트럼프 “이 대통령과 골프보다 비즈니스에 대해 얘기할 게 많아”",
-          "link": "https://www.khan.co.kr/article/202612190625001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-        },
-        {
-          "name": "동아일보",
-          "title": "[속보]트럼프 “美 무역적자 논의할 것”…李 “경제-안보 협력”",
-          "link": "https://www.donga.com/news/Politics/article/all/20261219/135229322/1"
-        },
-        {
-          "name": "동아일보",
-          "title": "[속보]트럼프 “李-영부인, 골프 잘 친다고 알아…오늘은 비즈니스 이야기”",
-          "link": "https://www.donga.com/news/Politics/article/all/20261219/135229315/1"
-        },
-        {
-          "name": "동아일보",
-          "title": "[속보]트럼프, 李 만나 “김정은과 좋은 관계…韓에도 좋은 일”",
-          "link": "https://www.donga.com/news/Politics/article/all/20261219/135229309/1"
-        },
-        {
-          "name": "조선일보",
-          "title": "[속보] 트럼프 “미군 4만5000명 있는데 얻는 것 없어… 대가 지불해야\"",
-          "link": "https://www.chosun.com/international/us/2026/12/19/QLGVBTUXGFCQLHLO7XK5AAHEHE/"
-        },
-        {
-          "name": "조선일보",
-          "title": "[속보] 트럼프 “내가 김정은·시진핑과 잘 지내면 한국에도 좋은 것“",
-          "link": "https://www.chosun.com/international/us/2026/12/19/LNUSLR4YBBDYPGMFWSEPI6ZEHI/"
-        },
-        {
-          "name": "조선일보",
-          "title": "李대통령 만난 트럼프, ‘골프회동’ 질문에 “잘 모르겠다...무역적자 논의할것”",
-          "link": "https://www.chosun.com/politics/politics_general/2026/12/19/DY7A5D2VGJAOFN446KR67DB6AY/"
-        },
-        {
-          "name": "조선일보",
-          "title": "[속보] 韓美정상회담 시작…李·트럼프 네 번째 대좌",
-          "link": "https://www.chosun.com/economy/economy_general/2026/12/19/GQ3DEMLDGU3GMNZSGI3TKNZRME/"
-        },
-        {
-          "name": "조선일보",
-          "title": "백악관, 회담 직전 투자 유치 성과 부각… “李대통령 만나 계속 성과 창출”",
-          "link": "https://www.chosun.com/international/us/2026/12/19/YE7I2UUNUVBXBJA65HFZOJZIIY/"
-        },
-        {
-          "name": "매일경제",
-          "title": "[속보] 트럼프, 주한미군 장기 주둔 여부에 “그 문제 논의할 것”",
-          "link": "https://www.mk.co.kr/news/politics/12238248"
-        },
-        {
-          "name": "매일경제",
-          "title": "[속보] 트럼프 “김정은과 내년 만날 수도”",
-          "link": "https://www.mk.co.kr/news/politics/12238242"
-        },
-        {
-          "name": "매일경제",
-          "title": "[속보] 트럼프 “한국과 훌륭한 관계…李대통령과는 친구”",
-          "link": "https://www.mk.co.kr/news/politics/12238241"
-        },
-        {
-          "name": "매일경제",
-          "title": "[속보] 트럼프 “이재명 대통령과 아주 생산적 대화할 것”",
-          "link": "https://www.mk.co.kr/news/politics/12238240"
-        },
-        {
-          "name": "매일경제",
-          "title": "[속보] 韓美정상회담 시작…李대통령-트럼프 네 번째 대좌",
-          "link": "https://www.mk.co.kr/news/politics/12238238"
-        },
-        {
-          "name": "매일경제",
-          "title": "[속보] 트럼프 “김정은과의 관계 매우 좋다…한국에도 좋은 일”",
-          "link": "https://www.mk.co.kr/news/politics/12238235"
-        },
-        {
-          "name": "매일경제",
-          "title": "‘남부 백악관’ 마러라고는 어떤 곳…트럼프의 개인별장이자 특별한 외교무대",
-          "link": "https://www.mk.co.kr/news/politics/12238219"
-        },
-        {
-          "name": "매일경제",
-          "title": "한미 정상 골프 회동설에 청와대 “계획된 일정 없어”",
-          "link": "https://www.mk.co.kr/news/politics/12238115"
+          "title": "이 대통령, 트럼프에 ‘핵잠·원자력 협정’ 협의 가속 당부",
+          "link": "https://www.hani.co.kr/arti/politics/bluehouse/1292735.html"
         },
         {
           "name": "SBS",
-          "title": "이 대통령 \"미 협조에 한국 경제·안보 안정…트럼프 위대한 리더십\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900400"
+          "title": "이 대통령, 한미정상회담 뒤 \"핵잠 연료·농축·재처리 진전 당부\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900768"
         },
         {
           "name": "SBS",
-          "title": "내일 한미 정상회담…핵잠·원자력·전작권 논의",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900143"
+          "title": "[속보] 이 대통령, 트럼프에 북미대화 당부…트럼프, 북과 대화의지 확인",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900707"
         },
         {
           "name": "SBS",
-          "title": "이 대통령, 다시 미국 도착…마러라고서 트럼프와 4번째 회담",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900199"
-        },
-        {
-          "name": "SBS",
-          "title": "페루 방문 마친 이 대통령, 마러라고행…내일 새벽 한미 정상회담",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899540"
+          "title": "트럼프 \"내년 김정은과 회담할 수도…남북도 대화하길\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900647"
         },
         {
           "name": "JTBC",
-          "title": "트럼프, 이 대통령 직접 영접…'골프 회동' 질문에 [현장영상]",
-          "link": "https://news.jtbc.co.kr/article/NB12333791"
+          "title": "이 대통령, 트럼프에 북미대화 당부…트럼프, 북과 대화의지 확인",
+          "link": "https://news.jtbc.co.kr/article/NB12333820"
         },
         {
           "name": "JTBC",
-          "title": "백악관 아닌 '마러라고 회담'…계획 없이 '돌발' 가능성",
-          "link": "https://news.jtbc.co.kr/article/NB12333792"
-        },
-        {
-          "name": "JTBC",
-          "title": "청와대 \"한미 정상 골프 회동, 계획된 일정 없어\"",
-          "link": "https://news.jtbc.co.kr/article/NB12333785"
-        },
-        {
-          "name": "JTBC",
-          "title": "침실만 58개 초호화…트럼프 안방서 \"국민 체감 성과\" 노린다",
-          "link": "https://news.jtbc.co.kr/article/NB12333737"
-        },
-        {
-          "name": "JTBC",
-          "title": "트럼프 '사저'로…이 대통령, 페루 찍고 마러라고 담판",
-          "link": "https://news.jtbc.co.kr/article/NB12333769"
-        },
-        {
-          "name": "JTBC",
-          "title": "[뉴스룸 오프닝] 회담 앞두고 송금 결정 / \"이렇게 죽을 쑤고…\" / 피해자 몰래 피해 소송",
-          "link": "https://news.jtbc.co.kr/article/NB12333761"
-        },
-        {
-          "name": "연합인포맥스",
-          "title": "트럼프, 李대통령에 무역적자 문제 제기…李 \"경제·안보 협력 논의\"(종합)",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpRWcydDVGQllrNlpDX0JaTVFOX1FlX0xsQ2JsU1E5OHoyQ0k1SW55c3JOOTRNa1BYZlVsMW1oYS1ybklqWHA2bVpQWWpWZlc1Y24teE40RFNhTTVPeGRwRjhIU2FJQ3MwcWRRd0hJRTg?oc=5"
-        },
-        {
-          "name": "동아일보",
-          "title": "한미, ‘핵잠-마스가’ 구체화 주목… “트럼프 확실한 답변이 관건”",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YMndiUjhfZDBCTkNDc3Bzdm9fQ1kxdXB1OHM1VVludTNvNkFRblBiSUd5MXZTTGJPQzd3Wldya2VqbEh0b3RERUpQWThmb2N3M2N2MEoyT0tORmt6VDJRVFU2dkxkN2pDamNzR1U1RW94RTROZjE00gFmQVVfeXFMTlN1ZFR4QTh5MFNlM3dHczJfX2JpMFVZMnpvWTdlLUd5c0NpZ0tJRHBpWHVCRURGdXBqZDJKbEtSRnVUV3hIeEhXSjJqNjU2bktZa2RILTFpZElCVXB6MjlfWkNQODNn?oc=5"
-        }
-      ],
-      "llm_rank": 1,
-      "outlets": 8,
-      "score": 1.0
-    },
-    {
-      "rank": 2,
-      "category": "경제/정책",
-      "title": "이 대통령 \"한은 지방이전 협조하라\"…직원 집회 등 갈등 고조",
-      "summary": "이재명 대통령은 미국 방문 중 SNS를 통해 2차 공공기관 이전을 앞두고 한국은행의 정책 독립성이 지방 이전 제외 근거가 될 수 없다며 정책 협조를 요구했습니다. 반면 한은 내부에서는 신현송 총재에 이어 간부 및 일반 직원들이 29년 만에 장외 집회를 여는 등 금융허브 경쟁력 약화와 독립성 훼손을 이유로 강하게 반발하고 있습니다.",
-      "why_it_matters": "중앙은행의 이전 여부는 서울 금융 중심지 경쟁력뿐 아니라 통화정책 독립성에 대한 시장의 신뢰도와 직결되는 사안입니다.",
-      "related": [
-        "은행",
-        "금융"
-      ],
-      "sources": [
-        {
-          "name": "연합뉴스",
-          "title": "李대통령,한은에 \"지방이전 협조해야…정책독립, 예외근거 아냐\"",
-          "link": "https://www.yna.co.kr/view/AKR20261219005200001"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "\"한은·금융 공공기관 이전, 서울 금융허브 경쟁력 약화 우려\"",
-          "link": "https://www.yna.co.kr/view/AKR20261218176200002"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "\"한은 독립성, 서울있으면 지켜지고 세종 있다고 무너지는 것 아냐\"(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261218150751063"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "\"한은 독립성, 서울있으면 지켜지고 세종 있다고 무너지는 것 아냐\"",
-          "link": "https://www.yna.co.kr/view/AKR20261218150700063"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "[영상] 한은 지방 이전 반발 확산…직원 절반 이상 거리로 나왔다",
-          "link": "https://www.yna.co.kr/view/AKR20261218138500704"
-        },
-        {
-          "name": "한겨레",
-          "title": "이전 반대하는 한은에 세종시장 “세종 와도 대외신인도 안 무너져”",
-          "link": "https://www.hani.co.kr/arti/area/chungcheong/1292685.html"
-        },
-        {
-          "name": "경향신문",
-          "title": "[사설]한은의 지방 이전 집단 반발, 국가 균형발전 고민도 필요하다",
-          "link": "https://www.khan.co.kr/article/202612181800011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-        },
-        {
-          "name": "경향신문",
-          "title": "‘한은 지방 이전’ 두고 여권·한은 정면 충돌…재경부·국토부 차관 “한은 과해”, 한은 29년 만의 장외 집회",
-          "link": "https://www.khan.co.kr/article/202612181723001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-        },
-        {
-          "name": "경향신문",
-          "title": "‘이전 논란’ 한국은행···세종시장 “한국은행 본점도 세종으로”",
-          "link": "https://www.khan.co.kr/article/202612181719001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-        },
-        {
-          "name": "동아일보",
-          "title": "李, 한은 겨냥 “독립성 보장이 이전 예외 근거는 아냐…협조하라”",
-          "link": "https://www.donga.com/news/Politics/article/all/20261219/135229303/1"
-        },
-        {
-          "name": "매일경제",
-          "title": "李대통령 “한은 지방이전, 균형발전 위해 불가피…정책독립 예외 안 돼”",
-          "link": "https://www.mk.co.kr/news/economy/12238243"
-        },
-        {
-          "name": "SBS",
-          "title": "이 대통령, '지방 이전 반대' 한은에 \"불편하겠지만 국가 정책 협조하길\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900378"
-        },
-        {
-          "name": "SBS",
-          "title": "국민의힘, 한국은행 지방 이전설에 \"독립성 훼손·금융 안정 위협\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899515"
-        },
-        {
-          "name": "JTBC",
-          "title": "이 대통령, 한은 집단 반발에 \"지방 이전 불가피… 불편해도 협조해달라\"",
-          "link": "https://news.jtbc.co.kr/article/NB12333796"
+          "title": "트럼프 \"내년에 김정은과 회동 일정 잡힐 듯\"…남북대화도 촉구",
+          "link": "https://news.jtbc.co.kr/article/NB12333809"
         }
       ],
       "llm_rank": 2,
-      "outlets": 7,
-      "score": 0.957
+      "outlets": 3,
+      "score": 0.717
+    },
+    {
+      "rank": 2,
+      "category": "국제/외교",
+      "title": "트럼프 “무역적자 해결 안 되면 주한미군 철수” 압박",
+      "summary": "도널드 트럼프 미국 대통령은 한미정상회담에서 미국이 한국에 막대한 무역적자를 보고 있다며, 이 문제가 해결되지 않으면 주한미군을 철수할 수도 있다고 거론했습니다. 이에 이재명 대통령은 한국이 국방비를 늘려가며 스스로 방어할 수 있도록 하겠다고 답했습니다.",
+      "why_it_matters": "한미동맹의 안보 펀더멘털과 통상 압박이 동시에 흔들릴 수 있어 향후 외교 및 경제 전반에 중대한 불확실성으로 작용합니다.",
+      "related": [
+        "한화에어로스페이스",
+        "현대위아"
+      ],
+      "sources": [
+        {
+          "name": "SBS",
+          "title": "\"한국, 돈 많이 벌어\"…더 큰 청구서 내민 트럼프",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900903"
+        },
+        {
+          "name": "SBS",
+          "title": "트럼프 \"무역적자 해결 안 되면 주한미군 철수\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900902"
+        },
+        {
+          "name": "SBS",
+          "title": "트럼프 \"주한미군 철수할 수도\"…이 대통령 \"국방비 증액\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900683"
+        },
+        {
+          "name": "SBS",
+          "title": "트럼프 \"한국, 공짜 군 지원 받고 적자 안겨\"…주한미군 철수 거론",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900401"
+        },
+        {
+          "name": "JTBC",
+          "title": "트럼프 \"돈 안 내면 계속 못 해\"…주한미군까지 꺼내 압박",
+          "link": "https://news.jtbc.co.kr/article/NB12333834"
+        },
+        {
+          "name": "JTBC",
+          "title": "트럼프 \"한국에 군사적으로 퍼주기…시정되지 않으면 미군 떠날 수도\"",
+          "link": "https://news.jtbc.co.kr/article/NB12333801"
+        }
+      ],
+      "llm_rank": 1,
+      "outlets": 2,
+      "score": 0.68
     },
     {
       "rank": 3,
       "category": "정치",
-      "title": "조희대 대법원장 탄핵 후폭풍…대학가·법원 집단 반발 확산",
-      "summary": "조희대 대법원장에 대한 국회 탄핵소추안 가결 이후 고려대 학생총회가 규탄 결의안을 채택한 데 이어 서울대와 연세대 등 주요 대학가로 총회 소집과 반대 서명이 번지고 있습니다. 서울북부지법과 서울남부지법 등 일선 법원 판사들도 잇달아 판사회의를 열어 재판 독립 침해에 대한 깊은 유감을 표명했습니다.",
-      "why_it_matters": "사법부 수장 탄핵을 둘러싼 정국 갈등과 헌정사 초유의 사법 파동은 입법·사법 갈등을 격화시키고 정국 불안정을 심화시키고 있습니다.",
+      "title": "조희대 대법원장 탄핵 후폭풍…대학가 반발과 장외 여론전 격화",
+      "summary": "국회의 조희대 대법원장 탄핵소추안 가결 이후 고려대와 연세대 등 대학가에서 학생총회와 규탄 움직임이 본격화하고 있습니다. 여야는 각각 호남 민심 다잡기와 국토대장정 등 장외 여론전에 총력을 기울이고 있습니다.",
+      "why_it_matters": "사법부 독립과 삼권분립을 둘러싼 정치권과 학내 갈등이 국가적 갈등 양상으로 확산하는 분수령입니다.",
       "related": [],
       "sources": [
         {
-          "name": "한겨레",
-          "title": "서울대, ‘조희대 탄핵 규탄’ 학생총회 초읽기…소집 위한 인원 기준 충족",
-          "link": "https://www.hani.co.kr/arti/society/society_general/1292698.html"
-        },
-        {
-          "name": "한겨레",
-          "title": "서울 법원 2곳 판사회의…“조희대 탄핵 유감” 입장 잇달아 내놔",
-          "link": "https://www.hani.co.kr/arti/society/society_general/1292692.html"
-        },
-        {
-          "name": "한겨레",
-          "title": "[사설] 판사회의, ‘조희대 탄핵’ 헌재에 맡기고 차분히 지켜봐야",
-          "link": "https://www.hani.co.kr/arti/opinion/editorial/1292687.html"
-        },
-        {
-          "name": "경향신문",
-          "title": "고려대 이어 서울대·연세대도 학생총회 추진…‘조희대 탄핵’ 대학가 집단 대응 확산",
-          "link": "https://www.khan.co.kr/article/202612182117001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-        },
-        {
-          "name": "경향신문",
-          "title": "[속보]서울북부지법 판사들 “특정 재판 계기의 대법원장 탄핵소추 깊은 유감”",
-          "link": "https://www.khan.co.kr/article/202612181813011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-        },
-        {
-          "name": "경향신문",
-          "title": "[속보]서울남부지법 판사들 “대법원장 탄핵소추에 깊은 유감”",
-          "link": "https://www.khan.co.kr/article/202612181723011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-        },
-        {
           "name": "동아일보",
-          "title": "새벽 광장 지킨 고대생 2000여명 “曺탄핵 규탄”",
-          "link": "https://www.donga.com/news/Society/article/all/20261219/135229048/2"
-        },
-        {
-          "name": "매일경제",
-          "title": "고려대·서울대 이어 연세대도…대학가 ‘대법원장 탄핵 규탄’ 확산",
-          "link": "https://www.mk.co.kr/news/society/12238251"
-        },
-        {
-          "name": "매일경제",
-          "title": "조희대 탄핵에 법원 ‘술렁’…판사들 입장 수위·사직 규모 주목",
-          "link": "https://www.mk.co.kr/news/society/12238250"
-        },
-        {
-          "name": "매일경제",
-          "title": "고려대 ‘曺 탄핵 규탄 시위’ 간식에 비아냥댄 민주당…정민철 “민주주의 매수?”",
-          "link": "https://www.mk.co.kr/news/society/12238155"
+          "title": "시국선언 넘어 광장으로 나오는 학생들…與 우려가 현실로",
+          "link": "https://www.donga.com/news/Politics/article/all/20261219/135230355/2"
         },
         {
           "name": "SBS",
-          "title": "'저항의 상징' 대자보…SNS 시대 '소통 창구'로",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900138"
+          "title": "국힘, 장외 여론전 고삐…민주, 호남 민심 다잡기",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900907"
         },
         {
           "name": "SBS",
-          "title": "\"진짜 '복붙'은 탄핵 반복\", 대학생들 질타",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900126"
-        },
-        {
-          "name": "SBS",
-          "title": "[자막뉴스] 밤샘 학생총회에 햄버거 줬다고…\"고무신 선거\" 빗댄 민주당 시의원",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899846"
-        },
-        {
-          "name": "SBS",
-          "title": "국민의힘 \"이 대통령, 조희대 탄핵에 침묵하는 건 비겁한 짓\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899934"
-        },
-        {
-          "name": "SBS",
-          "title": "[여담야담] \"탄핵 규탄\" 결의한 고려대 학생들…여권 반응은?",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899653"
-        },
-        {
-          "name": "SBS",
-          "title": "민주당 만난 대학생들 \"조희대 탄핵 기각되면 어떤 책임질 건가\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899524"
-        },
-        {
-          "name": "SBS",
-          "title": "야권, 고려대 '조희대 탄핵 규탄 결의'에 \"경의…4·19와 다름없는 역사\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899513"
-        },
-        {
-          "name": "SBS",
-          "title": "정점식 \"이 대통령, 대법원장 탄핵에 철저 함구는 비겁\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899434"
-        },
-        {
-          "name": "SBS",
-          "title": "김민석 \"헌재 윽박지른 국힘 강력 규탄…내란과의 전쟁 미완성\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899414"
+          "title": "국힘, '탄핵 규탄' 국토대장정 돌입…\"국회까지 360km\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900754"
         },
         {
           "name": "JTBC",
-          "title": "고려대 이어 서울대도 학생총회 열린다…서울대 로스쿨도 탄핵 규탄 성명",
-          "link": "https://news.jtbc.co.kr/article/NB12333777"
+          "title": "[지금이뉴스] 김태규 \"대통령 두 번 잡아먹은 헌재\"…사법독립 외치며 \"압박하라\"는 국힘",
+          "link": "https://news.jtbc.co.kr/article/NB12333863"
         },
         {
           "name": "JTBC",
-          "title": "민주당 향해 \"배후가 궁금하십니까?\"…대학생 내놓은 답",
-          "link": "https://news.jtbc.co.kr/article/NB12333741"
-        },
-        {
-          "name": "JTBC",
-          "title": "[오늘 한 컷] \"저, 좌파입니다\" 새벽의 외침",
-          "link": "https://news.jtbc.co.kr/article/NB12333713"
-        },
-        {
-          "name": "JTBC",
-          "title": "[맞수토론] '역사는 반복' 기시감 드는 상황…\"탄핵 철회할 방법 찾아야\"",
-          "link": "https://news.jtbc.co.kr/article/NB12333717"
-        },
-        {
-          "name": "JTBC",
-          "title": "42%→54%…늘어가는 조희대 탄핵 반대, 중도·2030 '확 돌아섰다'",
-          "link": "https://news.jtbc.co.kr/article/NB12333698"
-        },
-        {
-          "name": "경향신문",
-          "title": "‘조희대 탄핵’ 공론장 연 이화여대, “탄핵소추 규탄” 직행한 고려대",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5MnpPeUM0NGpuSW1HREd0cTlLYm1tUExIWHUtWnFNQWhReVZDRzFnYzFsVmpEWGlSX1VaR1JpUF92N3FrSWJBY0t0VGVjSXFSUnpGLVhPWXVKQdIBX0FVX3lxTE5rUGhoU1o5cXY2STg0SHJlQ2FpSGJUQUtlaFpWWV9vclhqWkt4RlZHc25OSjlZazAzYXJYWTJIMjY3ZlRsbDhzc1p1cHNfYnJuMzVIM0IwNm5SNTNuOE00?oc=5"
+          "title": "'탄핵 강경파' 향한 당내 쓴소리…호남 민심은 \"단합해야\"",
+          "link": "https://news.jtbc.co.kr/article/NB12333848"
         }
       ],
       "llm_rank": 3,
-      "outlets": 6,
-      "score": 0.914
+      "outlets": 3,
+      "score": 0.674
     },
     {
       "rank": 4,
       "category": "정치",
-      "title": "대통령 국정 지지율 31%로 최저치…여야 지지율 역전",
-      "summary": "한국갤럽 등 여론조사에서 이재명 대통령의 국정 지지율이 취임 후 최저치인 31%로 급락한 것으로 집계되었습니다. 정당 지지율에서도 국민의힘(33%)이 더불어민주당(32%)을 앞서며 현 정부 출범 후 처음으로 역전 현상이 나타났습니다.",
-      "why_it_matters": "국정 지지율 하락과 여야 지지율 역전은 정부의 주요 개혁 입법과 경제 정책 추진 동력을 약화시키는 변수로 작용합니다.",
+      "title": "야당 반대 속 강금실·홍익표 임명안 재가…청와대-야권 대립",
+      "summary": "미국을 방문 중인 이재명 대통령이 야당의 반대로 인사청문보고서 채택이 불발된 강금실 국가정보원장과 홍익표 통일부 장관의 임명안을 재가했습니다. 야권은 이를 두고 독단적인 인사 운영이라며 강하게 비판했습니다.",
+      "why_it_matters": "정국 경색이 심화되는 가운데 내년도 국정 운영과 입법 동력에 부담으로 작용할 수 있습니다.",
       "related": [],
       "sources": [
         {
-          "name": "한겨레",
-          "title": "[사설] 20%대 코앞 지지율, 대통령·여당 이대로는 무너진다",
-          "link": "https://www.hani.co.kr/arti/opinion/editorial/1292693.html"
-        },
-        {
           "name": "SBS",
-          "title": "\"예산 자랑하러 왔나, 사과하라\" 면전 쓴소리",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900125"
-        },
-        {
-          "name": "SBS",
-          "title": "또 최저치 지지율 31%…호남도 40대도 하락",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900124"
-        },
-        {
-          "name": "SBS",
-          "title": "[정치사냥꾼] 대통령 지지율 또 '최저'…인사 · 탄핵 역풍",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900121"
-        },
-        {
-          "name": "SBS",
-          "title": "[민심어때] '31% 지지율' 이 대통령 취임 후 최저, \"호남·40대도 등 들려\"…정부 견제론 54% '빨간불'",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899756"
+          "title": "이 대통령, 강금실 국정원장·홍익표 통일장관 임명안 재가",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900685"
         },
         {
           "name": "JTBC",
-          "title": "[비하인드 뉴스] 직접 띄운 '국민배당' 쓴소리…오히려 \"좋다\"는 김민석?",
-          "link": "https://news.jtbc.co.kr/article/NB12333739"
+          "title": "야당 반대에 청문보고서 불발…이 대통령, 두 장관 임명 강행",
+          "link": "https://news.jtbc.co.kr/article/NB12333850"
         },
         {
           "name": "JTBC",
-          "title": "김민석 면전서 \"이러면 안 되죠!\"…박지원 '분노의 샤우팅'",
-          "link": "https://news.jtbc.co.kr/article/NB12333748"
-        },
-        {
-          "name": "JTBC",
-          "title": "지지율로 본 '민심 현주소'…청와대 \"엄중히 받아들여\"",
-          "link": "https://news.jtbc.co.kr/article/NB12333749"
-        },
-        {
-          "name": "JTBC",
-          "title": "'대통령 지지율 31%' 또 최저치…3주간 10%p 빠졌다",
-          "link": "https://news.jtbc.co.kr/article/NB12333747"
-        },
-        {
-          "name": "JTBC",
-          "title": "[맞수토론] '2주 사이' 지지율 또또또 최저…민심 싸늘해진 이유",
-          "link": "https://news.jtbc.co.kr/article/NB12333715"
-        },
-        {
-          "name": "JTBC",
-          "title": "박지원 \"사과라도 해야지!\" 김민석 면전서 비판…정청래 발언에 \"정신나간 사람\"",
-          "link": "https://news.jtbc.co.kr/article/NB12333706"
-        },
-        {
-          "name": "조선일보",
-          "title": "李 지지율 취임 후 최저 31%…국힘 33% 민주 32% ‘첫 역전’ [한국갤럽]",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLWFMZTdGYnM5MklrQ2RISjFqNTdkX1RRUDAxenRSd0sxcHVfRC00bEVGU1RGcW91dlRBUGlmR3N5RExaUHNCYXJVLUQyem55S0ItWTYwWTF5M3VZb2lUSDhSNWhvX3JEaFRoN2c0SmFGQ1RsdjYxSGg4ZzJHSm9DZmVPeEtNdw?oc=5"
-        },
-        {
-          "name": "조선일보",
-          "title": "\"다음 총선 지지\" 與 31% 野 54%",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVGxpdWlDY3lfLWx3YjdrRUt3cUFHOFBDN1ZXdjBNNGFQQ2MtdVF0VFNFOVBvRlJrbTRJcDZscHlBQkVGc1ZlMEVoeUl5UmM1OFJ3UWROa0R2Und5bm5jOEJPUTh0LVRWYVNhVVMySmxsckdUTDduMXRpVFZfaThzRWVyZE1UZw?oc=5"
-        }
-      ],
-      "llm_rank": 4,
-      "outlets": 4,
-      "score": 0.711
-    },
-    {
-      "rank": 5,
-      "category": "부동산",
-      "title": "정부, 수도권 토지거래허가구역 6개월 연장…전세 불안 우려",
-      "summary": "정부가 서울 전역과 경기 12개 시·구에 대한 토지거래허가구역 지정을 6개월 연장하기로 결정했습니다. 부동산 시장에서는 실거주 의무로 인해 전월세 매물 공급이 줄어들어 전셋값과 월세 상승을 자극할 수 있다는 우려가 제기되고 있습니다.",
-      "why_it_matters": "수도권 주요 주택 거래 규제 지속은 갭투자 차단 효과와 함께 임대차 시장 내 공급 부족 및 월세화 가속을 유발할 수 있습니다.",
-      "related": [
-        "건설",
-        "부동산"
-      ],
-      "sources": [
-        {
-          "name": "연합뉴스",
-          "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
-          "link": "https://www.yna.co.kr/view/AKR20261218152300011"
-        },
-        {
-          "name": "조선일보",
-          "title": "土地取引許可制6カ月延長、チョンセ価格上昇で住宅価格下落に歯止めも",
-          "link": "https://www.chosun.com/jp/economy-jp/2026/12/19/RC5XWXNK4NBXFHJSIWMGXAPNK4/"
-        },
-        {
-          "name": "조선일보",
-          "title": "토허제 6개월 연장에… “전셋값 올라 집값 하락 제동 걸릴 수도”",
-          "link": "https://www.chosun.com/economy/real_estate/2026/12/19/GMYDKMZYGU2DCMZXMQYDSZJXGI/"
-        },
-        {
-          "name": "한국경제",
-          "title": "토허구역 6개월 연장…전셋값 96주째 오르는데 ‘실거주 2년’ 그대로",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4SDJwX2JmMGNuOFlRTGptY3J5ZGJNUnFYbmpZaWMxcnRyT2UzRFJHN1JHcWgtUjR5ODFLTXgwY1hLVUl1bl9SNmdBbnBqN0h2WDM3ZlF2djZVQQ?oc=5"
-        },
-        {
-          "name": "뉴스1",
-          "title": "전국 아파트 월세 100만원 시대…서울은 170만원 넘었다",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42R3d6bkZJMDlMZ0pOV3VjVUJDNWhfMUk0cjVQS0c4YmtSU2ZkWk9EMnRpZWZNUWpOYkhLaUVtbnZueTVkRlRra3JMYUFBWjZsbG9HdEEtdnlyblk?oc=5"
-        }
-      ],
-      "llm_rank": 6,
-      "outlets": 4,
-      "score": 0.626
-    },
-    {
-      "rank": 6,
-      "category": "증시/금융",
-      "title": "일본은행 기준금리 1.5%로 전격 인상…37년 만에 연 3회 올려",
-      "summary": "일본은행이 금융정책결정회의를 열고 기준금리를 기존 1.25%에서 1.50%로 0.25%포인트 전격 인상했습니다. 일본은행이 한 해에 기준금리를 세 차례 인상한 것은 37년 만의 일로, 31년 만에 최고 수준에 도달했습니다.",
-      "why_it_matters": "일본의 지속적인 금리 인상은 글로벌 엔캐리 트레이드 청산 압력을 자극하고 아시아 외환 및 채권 시장의 변동성을 키울 수 있습니다.",
-      "related": [
-        "신한지주",
-        "KB금융"
-      ],
-      "sources": [
-        {
-          "name": "연합뉴스",
-          "title": "일본은행, 기준금리 1.5%로 다시 올렸다…37년만에 年3회 인상(종합2보)",
-          "link": "https://www.yna.co.kr/view/AKR20261218084753073"
-        },
-        {
-          "name": "경향신문",
-          "title": "[경제뭔데]엔저도 고마운데 세금까지 깎아줘?···내년 일본 여행 더 싸질까",
-          "link": "https://www.khan.co.kr/article/202612181813001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-        },
-        {
-          "name": "머니투데이",
-          "title": "[속보]일본은행 금리 0.25%p 인상…연 1.5%",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VUUlnRDRsdXllTDMyTzVBUllwQlVBa0dnSkxqdUZtSWhYSmNkc19nZGU5RldaNXlkT3RsbGl0MVBndzlwZVJFYTM5MF9OU253M1lRRldzdEIwMEJSeTNEamZBeGtYLTky0gFuQVVfeXFMTk4teHZHVThKVnhlQlQyVHljbndha3ZEODRLOWJlT2ZqQWNTWEdXLXZzTnFVQUQ0WTc0Z2RGR0NOU3p6cy0wX3FNc1NfM29Dd0l6aFJNcmh6M2J5LTUzaFVobmJ4dUI0aER1OGU3dlE?oc=5"
+          "title": "이 대통령, 강금실 국정원장·홍익표 통일부 장관 임명안 재가",
+          "link": "https://news.jtbc.co.kr/article/NB12333812"
         }
       ],
       "llm_rank": 5,
-      "outlets": 3,
-      "score": 0.589
+      "outlets": 2,
+      "score": 0.509
     },
     {
-      "rank": 7,
-      "category": "국제/외교",
-      "title": "日 개정 안보문서에 독도 영유권 명시…정부, 외교·국방 초치",
-      "summary": "일본 정부가 각의를 통해 개정한 3대 국가안보전략 문서에서 독도를 '일본 고유의 영토'로 거듭 명시했습니다. 이에 한국 정부는 외교부와 국방부를 통해 주한 일본 총괄공사와 방위주재관을 즉각 초치하고 강력한 항의와 철회를 촉구했습니다.",
-      "why_it_matters": "한일 안보 협력 기조 속에서 불거진 영유권 갈등과 일본의 국방비 지출 확대는 한일 외교 관계 및 동북아 정세에 마찰 요인으로 작용합니다.",
-      "related": [],
-      "sources": [
-        {
-          "name": "한겨레",
-          "title": "국방부, 일 ‘독도 영유권’ 주장에 주한 방위주재관 초치",
-          "link": "https://www.hani.co.kr/arti/politics/defense/1292691.html"
-        },
-        {
-          "name": "한겨레",
-          "title": "“독도 일본 땅” 일, 안보전략서 또 주장…정부 “즉각 철회 촉구”",
-          "link": "https://www.hani.co.kr/arti/politics/politics_general/1292690.html"
-        },
-        {
-          "name": "경향신문",
-          "title": "정부, 일본 총괄공사·방위주재관 초치···안보문서 ‘독도, 일본 고유 영토’ 표기 항의",
-          "link": "https://www.khan.co.kr/article/202612181848001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-        },
-        {
-          "name": "경향신문",
-          "title": "[속보]일본, 개정 3대 안보문서에서 또 “독도는 일본 땅” 억지 주장",
-          "link": "https://www.khan.co.kr/article/202612181724001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-        },
-        {
-          "name": "SBS",
-          "title": "일 '독도는 일본 땅' 또 억지 주장…정부, 일 공사·무관 초치",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900197"
-        },
-        {
-          "name": "SBS",
-          "title": "[속보] 국방부, 일 '독도 영유권' 주장에 주한 방위주재관 초치",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900099"
-        },
-        {
-          "name": "MBC",
-          "title": "국방부, 日 방위주재관 전격 초치‥'독도 영유권' 억지 주장에 강력 항의",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FWndJTU9fOVhiYk95ZllWX1hFOXQzQTlNdlFISHM5eFF1M2VtOHYzS24zNlJ4aUh2QThULThjUzZNUW1mQ3NsdWMxRHdtVlc3VkxHQkE5ZjdNbkRZWHZHdGdfTTVqY0JXM3JfWlVOWnpRRGRvU2xOQ0Z30gF6QVVfeXFMUE5GTzA1NXdyYzNWZGs4aDZhekwzSWJwcDU5OVhBczJadUdITlUxSFdMWHNrSXhqRTE0YURxQ2hLcEVJSnJwdmJFbXY5bnNWVTR3VEZTRmlvYjZxVmlBQXhoRkRPT0FyZWtqTlFzSUxIdFpWSE90ZjV1R3c?oc=5"
-        }
-      ],
-      "llm_rank": 10,
-      "outlets": 4,
-      "score": 0.454
-    },
-    {
-      "rank": 8,
-      "category": "IT/과학",
-      "title": "마이크론 실적 호조에도 급락…AI 메모리 지속성 논란 재점화",
-      "summary": "미국 마이크론 테크놀로지가 사상 최대 분기 실적을 기록했음에도 불구하고 데이터센터 규제 우려와 소비자 시장 부진 경고로 장중 주가가 급락했습니다. 증권가에서는 AI발 HBM 수요 지속 여부와 공급 과잉 가능성을 둘러싸고 삼성전자와 SK하이닉스 목표주가에 대한 엇갈린 전망이 팽팽히 맞서고 있습니다.",
-      "why_it_matters": "글로벌 메모리 반도체 업황 피크아웃 논란은 국내 증시 시가총액의 상당 부분을 차지하는 대형 반도체 종목들의 향방을 좌우합니다.",
+      "rank": 5,
+      "category": "증시/금융",
+      "title": "마이크론 호실적에도 AI 수요 정점 우려…반도체주 약세",
+      "summary": "미국 마이크론이 사상 최대 분기 실적을 발표했음에도 데이터센터 규제와 소비자 시장 부진 경고가 부각되면서 주가가 급락했습니다. 이 여파로 국내 증시에서도 대형 반도체주와 관련 소부장 종목들이 약세를 면치 못했습니다.",
+      "why_it_matters": "글로벌 메모리 반도체 사이클의 정점론과 AI 투자 지속성에 대한 시장의 의구심을 키우고 있습니다.",
       "related": [
         "삼성전자",
         "SK하이닉스",
@@ -700,58 +175,149 @@
       "sources": [
         {
           "name": "연합뉴스",
+          "title": "AI 투자붐 지속이 '돈줄죄기' 근거…딜레마 직면한 증시",
+          "link": "https://www.yna.co.kr/view/AKR20261219049000008"
+        },
+        {
+          "name": "연합뉴스",
           "title": "마이크론, 사상 최대 실적에도 장중 11%↓…메모리주 약세",
           "link": "https://www.yna.co.kr/view/AKR20261219010300009"
         },
         {
-          "name": "연합뉴스",
-          "title": "뉴욕증시, 마이크론 가이던스 실망감에도 상승 출발",
-          "link": "https://www.yna.co.kr/view/AKR20261219000200009"
-        },
-        {
-          "name": "매일경제",
-          "title": "삼전 60만원 vs 23만원·하닉 380만원 vs 105만원…극과 극 목표주가, 왜?",
-          "link": "https://www.mk.co.kr/news/stock/12238221"
-        },
-        {
-          "name": "머니투데이",
-          "title": "마이크론 실적, 시장 예상 상회…장중 7% 급등 뒤 시간외 5%대 하락",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DQkQ3SWt2UnUwRXhpUUx2bDZaQUdUT09LaXByMkY0MzhKTlM1RlpiMEFTR3ZycjROU21VWm1LZjVQVEdBT2xMRmVhUkVNN290LXk3UVJKQ1lHVkF5a2RaTVlFLXNoTy1f0gFuQVVfeXFMTl9pM2ZFU0VVcHNCXzNvRkY1Z0Npb3pSMlZ3Y0ZXSV9GYXN5eWhmM3JCSHN3eGt6cTlQUGRhd0ZZZ2FKLTQzajNJaXVkU3NfdHVHZXRyVXVCZTVnSy1RS0pTdnRxRzR4Rm9xeGw3T1E?oc=5"
+          "name": "네이버페이 머니스토리",
+          "title": "마이크론, 역대 최대 실적에도 주가 8% 하락한 이유는?",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtbk0wNkgyaTdiYlh4Q0RDUm5oMzBMbG9xMlJHd2cxVVhxMGc2MUk3VTNLMXZsd21ENWNON3FZWTRtUnRiOGxWRHNJMXZmTUEtUlVhM0JyYWQ?oc=5"
         }
       ],
-      "llm_rank": 9,
-      "outlets": 3,
-      "score": 0.417
+      "llm_rank": 4,
+      "outlets": 1,
+      "score": 0.471
     },
     {
-      "rank": 9,
-      "category": "산업/기업",
-      "title": "농기계 1위 대동 기업회생 신청…차입금 상환 부담 직격탄",
-      "summary": "'농슬라'로 불리던 국내 1위 농기계 제조기업 대동이 1년 내 만기가 도래하는 대규모 단기 차입금 부담과 자금 조달 여건 악화를 버티지 못하고 법원에 기업회생 절차를 신청했습니다. 이에 따라 채권단과의 자율구조조정 지원(ARS) 프로그램 추진과 계열사 사채 기한이익상실 등이 잇따르고 있습니다.",
-      "why_it_matters": "중견 제조업 대표 기업의 유동성 위기와 법정관리 신청은 회사채 시장 및 제조업 전반의 신용 위험 우려를 키울 수 있습니다.",
+      "rank": 6,
+      "category": "사회",
+      "title": "한국은행 본점 지방 이전 논란 가열…노조 반발 및 BIS 우려",
+      "summary": "정부·여당의 한국은행 본점 지방 이전 추진 움직임에 한은 노조가 기습 발표 중단을 촉구하며 집단 반발에 나섰습니다. 국제결제은행(BIS)도 중앙은행의 독립성이 통화정책을 보호하는 핵심이라고 지적하며 우려를 표했습니다.",
+      "why_it_matters": "중앙은행의 독립성과 통화정책 신뢰도에 직결되는 사안으로 금융시장의 촉각이 곤두서 있습니다.",
+      "related": [
+        "KB금융",
+        "신한지주"
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "title": "한은 노조, 정부·여당에 \"지방 이전 공개 토론 촉구\"",
+          "link": "https://www.yna.co.kr/view/AKR20261219050600002"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "BIS, 한은 이전 논란에 \"중앙은행 독립성이 통화정책 보호\"",
+          "link": "https://www.yna.co.kr/view/AKR20261219044600002"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "한은 간부 \"지방 이전 안 된다는 게 아냐…일 잘할 곳이 서울\"",
+          "link": "https://www.yna.co.kr/view/AKR20261218171800002"
+        },
+        {
+          "name": "경향신문",
+          "title": "한은 노조 “지방 이전 기습 발표하려 했나···정부·여당, 공개 토론하자”",
+          "link": "https://www.khan.co.kr/article/202612191635001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+        },
+        {
+          "name": "경향신문",
+          "title": "‘세계의 중앙은행’ BIS, 한은 이전 논란에 “개별 지역 논평 않지만···독립성이 통화정책 보호”",
+          "link": "https://www.khan.co.kr/article/202612191521001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+        }
+      ],
+      "llm_rank": 6,
+      "outlets": 2,
+      "score": 0.466
+    },
+    {
+      "rank": 7,
+      "category": "IT/과학",
+      "title": "바이낸스 8.5조원 해킹 배후에 북한 위장회사…사이버보안 비상",
+      "summary": "가상화폐 거래소 바이낸스에서 발생한 85억 달러(약 8조 5천억원) 규모의 해킹 사건 배후에 북한이 가짜 블록체인 스타트업 등 유령회사를 동원한 것으로 드러났습니다. 국내 대기업과 공공기관의 사이버 침해 신고도 급증하고 있습니다.",
+      "why_it_matters": "가상자산 시장의 보안 취약성과 국가 배후 해킹 조직의 위협이 고조되면서 사이버 보안 강화의 시급성이 커졌습니다.",
       "related": [],
       "sources": [
         {
-          "name": "매일경제",
-          "title": "“알짜 중 알짜로 소문난 기업이었는데”...‘농슬라’ 대동, 회생절차 신청",
-          "link": "https://www.mk.co.kr/news/business/12238107"
+          "name": "연합뉴스",
+          "title": "대기업도 속수무책…12월 첫 보름간 해킹사고 작년의 10배",
+          "link": "https://www.yna.co.kr/view/AKR20261218135200017"
         },
         {
-          "name": "조선일보",
-          "title": "국내 농기계 1위 대동, 회생절차 신청",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Yb3ZDMDYyZjZJSXhnSlVnc3EzekxxRGlGc0FGcmhnVGstT3ltV3VSSk1ZQWdxdk9GeTF1SmVjaFNnUnktUnlUMF9hWlE2Ymg0OF9pMkt4WC1HV21ncHR3WXNBQzBSOWdpSzNoYjB4SF9jNENOdVdQcg?oc=5"
+          "name": "연합뉴스",
+          "title": "바이낸스 8.5조원 해킹 뒤엔 北위장회사…가짜 블록체인스타트업",
+          "link": "https://www.yna.co.kr/view/AKR20261219017200091"
+        },
+        {
+          "name": "JTBC",
+          "title": "‘유령 회사’로 위장해 접근…바이낸스 노린 북한 해킹 조직",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yWUVjcjRhLUowYnVLWXJtRXBvRzRUc19zVnI1c0VyLVFyWWRIY0ZlUEFUSm96aUNTNnJlSlFMcVlZaElzWElNRDlEcmRFNWFHZllzdQ?oc=5"
+        }
+      ],
+      "llm_rank": 7,
+      "outlets": 2,
+      "score": 0.423
+    },
+    {
+      "rank": 8,
+      "category": "부동산",
+      "title": "서울 전역·경기 12곳 토허구역 6개월 연장…전월세 불안 우려",
+      "summary": "정부가 서울 전역과 경기 12개 지역의 토지거래허가구역 지정을 내년 6월 말까지 6개월 더 연장했습니다. 규제 장기화로 인해 전셋집 구하기가 더욱 어려워지고 월세 부담이 가중될 것이라는 우려가 나오고 있습니다.",
+      "why_it_matters": "부동산 시장의 거래 침체 속에서도 임대차 시장의 가격 불안과 매물 잠김 현상이 심화될 가능성이 큽니다.",
+      "related": [],
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "title": "토허구역 6개월 더…전셋집 귀해지고 월세 부담 커질까",
+          "link": "https://www.yna.co.kr/view/AKR20261219059500003"
+        },
+        {
+          "name": "자본시장뉴스",
+          "title": "[초점] 서울 토허구역 6개월 연장…전세 매물 감소 우려",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrblJrVUVqWjNCS1E1OTFoNEh6eWplY2FSSGhlTUZQTTNLNTVKcW1IOWVmQXp2UUktREFPa0dCdWx0T1dpTnZzdlNNOXFWTERnQjhubHhrVUxNdGI2dXMzaFJMZUlQejh3?oc=5"
         }
       ],
       "llm_rank": 8,
-      "outlets": 2,
-      "score": 0.38
+      "outlets": 1,
+      "score": 0.3
+    },
+    {
+      "rank": 9,
+      "category": "경제/정책",
+      "title": "새해 은행 가계대출 한도 새로 설정…규제 속 실수요자 숨통",
+      "summary": "금융당국이 가계부채 관리 기조를 내년에도 유지할 방침이지만, 연초가 되면서 은행별 가계대출 한도가 새로 재설정됩니다. 이에 따라 부동산 매수 및 실수요자들의 대출 숨통이 일부 트일 것으로 예상됩니다.",
+      "why_it_matters": "자금 조달 환경 변화에 따라 주택 시장의 거래량과 가계부채 흐름에 직접적인 영향을 미칩니다.",
+      "related": [
+        "KB금융",
+        "신한지주",
+        "우리금융지주"
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "title": "새해 은행 대출 숨통 트일 듯…규제 유지에도 한도 재설정",
+          "link": "https://www.yna.co.kr/view/AKR20261219058200002"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "집값 내리고 성장전망 밝은데…내년 대출규제 어떻게",
+          "link": "https://www.yna.co.kr/view/AKR20261219034500002"
+        }
+      ],
+      "llm_rank": 9,
+      "outlets": 1,
+      "score": 0.257
     },
     {
       "rank": 10,
       "category": "산업/기업",
-      "title": "美 의회 중국차 금지법 가결…국내 완성차 반사이익 기대와 긴장",
-      "summary": "미국 상원에 이어 하원에서도 중국산 자동차의 진입을 원천 봉쇄하는 금지 법안이 통과되면서 트럼프 대통령의 서명 여부가 주목받고 있습니다. 이 여파로 미국 시장 내 반사이익 기대감이 형성되며 현대차와 현대모비스 등 국내 자동차 주가가 일제히 강세를 나타냈습니다.",
-      "why_it_matters": "미국의 대중 자동차 공급망 배제 정책은 글로벌 완성차 시장 판도를 바꾸며 한국 완성차 및 부품사들의 미국 내 시장 점유율에 직접적인 변수가 됩니다.",
+      "title": "현대차·기아, 현지 생산공장도 중국산 공세에 판매 급감",
+      "summary": "중국 자동차 업체들이 해외 시장 공략에 속도를 내면서 현대차와 기아가 현지에서 직접 공장을 지어 판매하던 지역에서도 판매량이 급감하는 타격을 입고 있습니다. 글로벌 완성차 시장의 경쟁이 한층 치열해지고 있습니다.",
+      "why_it_matters": "주요 해외 거점에서의 시장 점유율 하락은 완성차 업체의 수익성과 장기 성장성에 부정적 요인입니다.",
       "related": [
         "현대차",
         "기아",
@@ -759,14 +325,14 @@
       ],
       "sources": [
         {
-          "name": "한국무역협회-KITA.NET",
-          "title": "美상원 이어 하원도 중국車금지법 가결…트럼프 서명 여부 주목",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOVQ5ZFdBeG5XVUVaMVIwalJudnBQaFhnZWtpekFnWDRHNkY3VGQ0bkFSbnIyVDFvS1FoOU1qbENGMXQ5SWJfSlppT19Da2pGVEtqalBCY0gtSDh5eXZfSTc4ZlNNYXEzMGZLUE4zLTFYNTlUVFN4bUxvS0hIektJWjZMNXhUUTJCdGtqY3E5UVBvWENKaGpOSXJJRXA0RXV1Y1hTazZKaFRKMFh2eGtGa3EwWWFfNWp1a3RkUF9aQU1aMXFqZUFjT1FQUG80akNoenJvNEl3?oc=5"
+          "name": "연합뉴스",
+          "title": "현대차·기아, 공장 지은 나라서도 판매 급감…중국차가 잠식",
+          "link": "https://www.yna.co.kr/view/AKR20261219050500003"
         }
       ],
-      "llm_rank": 7,
-      "outlets": 0,
-      "score": 0.343
+      "llm_rank": 10,
+      "outlets": 1,
+      "score": 0.214
     }
   ],
   "market": {
@@ -991,43 +557,43 @@
         "symbol": "KRW=X",
         "group": "환율",
         "decimals": 2,
-        "date": "2026-12-18",
-        "price": 1341.89,
-        "change": -11.31,
-        "change_pct": -0.84,
-        "y1_pct": -8.96,
-        "m1_pct": 0.67,
+        "date": "2026-12-19",
+        "price": 1347.0,
+        "change": 8.2,
+        "change_pct": 0.61,
+        "y1_pct": -8.64,
+        "m1_pct": 1.25,
         "quarters": [
           {
             "label": "26.1Q",
             "start": "2026-01-01",
             "since": "연초",
-            "pct": -6.68,
+            "pct": -6.32,
             "ongoing": false
           },
           {
             "label": "26.2Q",
             "start": "2026-04-01",
             "since": "4/1",
-            "pct": -10.74,
+            "pct": -10.4,
             "ongoing": false
           },
           {
             "label": "26.3Q",
             "start": "2026-07-01",
             "since": "7/1",
-            "pct": -13.35,
+            "pct": -13.02,
             "ongoing": false
           },
           {
             "label": "26.4Q",
             "start": "2026-10-01",
             "since": "10/1",
-            "pct": -1.1,
+            "pct": -0.73,
             "ongoing": true
           }
         ],
-        "ytd_pct": -6.68
+        "ytd_pct": -6.32
       },
       {
         "name": "원/엔(100엔)",
@@ -1035,42 +601,42 @@
         "group": "환율",
         "decimals": 2,
         "date": "2026-12-18",
-        "price": 827.7,
-        "change": -6.69,
-        "change_pct": -0.8,
-        "y1_pct": -12.69,
-        "m1_pct": -0.95,
+        "price": 828.5,
+        "change": -5.89,
+        "change_pct": -0.71,
+        "y1_pct": -12.6,
+        "m1_pct": -0.86,
         "quarters": [
           {
             "label": "26.1Q",
             "start": "2026-01-01",
             "since": "연초",
-            "pct": -9.97,
+            "pct": -9.88,
             "ongoing": false
           },
           {
             "label": "26.2Q",
             "start": "2026-04-01",
             "since": "4/1",
-            "pct": -12.69,
+            "pct": -12.61,
             "ongoing": false
           },
           {
             "label": "26.3Q",
             "start": "2026-07-01",
             "since": "7/1",
-            "pct": -13.07,
+            "pct": -12.99,
             "ongoing": false
           },
           {
             "label": "26.4Q",
             "start": "2026-10-01",
             "since": "10/1",
-            "pct": -3.88,
+            "pct": -3.79,
             "ongoing": true
           }
         ],
-        "ytd_pct": -9.97
+        "ytd_pct": -9.88
       },
       {
         "name": "WTI 유가",
@@ -1078,42 +644,42 @@
         "group": "원자재",
         "decimals": 2,
         "date": "2026-12-18",
-        "price": 81.03,
-        "change": -0.48,
-        "change_pct": -0.59,
-        "y1_pct": 44.31,
-        "m1_pct": -2.68,
+        "price": 80.69,
+        "change": -0.82,
+        "change_pct": -1.01,
+        "y1_pct": 43.7,
+        "m1_pct": -3.09,
         "quarters": [
           {
             "label": "26.1Q",
             "start": "2026-01-01",
             "since": "연초",
-            "pct": 41.12,
+            "pct": 40.53,
             "ongoing": false
           },
           {
             "label": "26.2Q",
             "start": "2026-04-01",
             "since": "4/1",
-            "pct": -19.07,
+            "pct": -19.41,
             "ongoing": false
           },
           {
             "label": "26.3Q",
             "start": "2026-07-01",
             "since": "7/1",
-            "pct": 18.15,
+            "pct": 17.66,
             "ongoing": false
           },
           {
             "label": "26.4Q",
             "start": "2026-10-01",
             "since": "10/1",
-            "pct": -12.75,
+            "pct": -13.12,
             "ongoing": true
           }
         ],
-        "ytd_pct": 41.12
+        "ytd_pct": 40.53
       }
     ],
     "groups": [
@@ -4598,20 +4164,40 @@
         ]
       }
     ],
-    "closed": null,
+    "closed": "all",
     "kr_date": "2026-12-18"
   },
   "digest": {
     "weekly": {
-      "news": "조희대 대법원장 탄핵소추에 따른 사법부와 대학가의 거센 반발과 한준호 행정안전부 장관 임명 강행 여파로 대통령 국정 지지율이 최저치로 하락하며 정국 경색이 극심해졌습니다. 한편 이재명 대통령은 G20 참석 및 한미 정상회담을 통해 통상과 안보 현안을 논의했으며, 정부의 한국은행 지방 이전 방침에 한은 노조와 직원이 강력히 반발했습니다.",
-      "market": "코스피는 미국의 추가 긴축 우려와 글로벌 AI 인프라 수익성 회의론 속에 5,000선 붕괴 위기를 겪은 뒤 반도체주 저가 매수세에 힘입어 5,150선으로 마감했습니다. 원/달러 환율이 한때 1,355원대까지 치솟으며 외환시장 불안이 이어진 가운데, 대형 반도체주가 큰 변동성을 보이고 미국의 중국차 규제 등에 힘입어 자동차와 조선주가 상대적 강세를 나타냈습니다.",
+      "news": [
+        "대법원장 탄핵: 야권 주도로 헌정사상 첫 탄핵소추안 가결",
+        "한은 지방이전: 정부 추진에 노조 반발 및 BIS 우려 제기",
+        "한미 정상회담: 마러라고 회담서 방위비·무역적자 압박",
+        "장관 임명 강행: 한준호·강금실·홍익표 임명으로 정국 경색"
+      ],
+      "market": [
+        "반도체 랠리: 마이크론 실적 호조 및 뉴욕증시 반등에 동반 상승",
+        "환율 급등: 글로벌 달러 강세 여파로 1,350원선 돌파",
+        "해킹 사태: 시중은행·가상자산 거래소 연쇄 보안 사고 발생",
+        "자동차 선방: 미국의 중국차 규제 법안에 완성차 강세"
+      ],
       "days": 7
     },
     "monthly": {
-      "news": "825조 원 규모의 내년도 예산안이 국회를 통과했으나, 헌정사상 초유의 대법원장 탄핵소추안 가결과 장관 인사 논란으로 사법부와 대학가의 집단 반발이 일며 정국 갈등이 심화되었습니다. 아울러 북·중 정상회담, 한미 정상회담 등 숨 가쁜 외교 일정과 한국은행 지방 이전 갈등이 겹치며 정부 국정 지지율이 최저 수준으로 떨어졌습니다.",
-      "market": "코스피는 증권시장안정펀드 조성 기대감으로 5,500선을 일시 회복했으나, 미 연준의 금리 인상과 글로벌 AI 거품 논란 및 반도체주 급락 여파로 5,000선을 간신히 지지하는 등 롤러코스터 장세를 보였습니다. 원/달러 환율은 1,310원대에서 1,350원대로 급등락을 거듭했고, 삼성전자와 SK하이닉스 등 대형 기술주가 지수 등락을 주도한 가운데 2차전지·보안·자동차 업종이 개별 이슈에 따라 출렁였습니다.",
-      "days": 23
+      "news": [
+        "사법부 갈등: 조희대 대법원장 탄핵 추진 및 법원장·판사들 반발",
+        "행안부 장관 논란: 학력 누락 등 자질 논란 속 한준호 임명 강행",
+        "북중 정상회담: 김정은 집권 후 첫 중국 국빈 방문 및 회담",
+        "지지율 하락: 헌정 갈등과 인사 여파로 대통령 지지율 최저치 기록"
+      ],
+      "market": [
+        "코스피 변동성: AI 반도체 훈풍과 거품 우려 속 5,000선 등락",
+        "증안펀드 가동: 증시 급변동에 대응해 10조~20조원 규모 확대 추진",
+        "외국인 이탈: 지정학 리스크와 미 긴축 우려로 대규모 순매도 지속",
+        "빅딜 출범: 대한항공·아시아나 통합 메가 캐리어 공식 출범"
+      ],
+      "days": 24
     }
   },
-  "date": "2026-12-19"
+  "date": "2026-12-20"
 }
