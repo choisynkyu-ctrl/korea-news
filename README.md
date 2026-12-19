@@ -26,8 +26,6 @@ GitHub Actions (06:20 KST, 간밤 미국 장 마감 후)
    그래프에 마우스를 올리거나 누르면 그 날짜 값과 '분기 시작 → 현재' 등락률
 3. **업종별 TOP 10** (버튼): 시가총액 상위 · 반도체 · 2차전지 · 바이오·제약 · 자동차 · 금융 · 인터넷·게임 · 조선·방산·전력
    — 네이버 증권 시가총액 순
-   — 보유 종목 손익은 대시보드에 표시하지 않고 카톡 메시지에 한 줄로만 붙습니다. 수량·평단가는 저장소에 두지 않고
-     GitHub Secret `HOLDINGS_JSON`에, 결과는 `HOLDINGS_PASSWORD`로 암호화해 저장합니다.
 4. **주요 뉴스 TOP 10**: 일간 한 줄 + 주간 · 월간 핵심 Comment → 분야 필터 → 카드
 5. 주말·휴일에는 "새 거래 없음"으로 표시하고 시황 코멘트를 생략. 실행이 실패하면 카톡으로 실패 알림
 
@@ -39,9 +37,7 @@ GitHub Actions (06:20 KST, 간밤 미국 장 마감 후)
    powershell -ExecutionPolicy Bypass -File scripts\setup_secrets.ps1
    ```
 4. 카카오 앱 → 플랫폼 → Web 사이트 도메인에 `https://<GitHub아이디>.github.io` 가 있는지 확인
-5. (선택) 보유 수익: `scripts\holdings.local.json`(저장소에 안 올라감)에 수량·평단가를 적고
-   `powershell -ExecutionPolicy Bypass -File scripts\set_holdings_password.ps1`
-6. Actions → **Daily Korea Briefing** → Run workflow 로 첫 실행
+5. Actions → **Daily Korea Briefing** → Run workflow 로 첫 실행
 
 ## 로컬 미리보기 (API 키 없이)
 실제 시세와 RSS 헤드라인으로 화면만 그려 봅니다 (Gemini 요약 자리는 안내 문구):
@@ -50,7 +46,7 @@ python -m src.main preview preview
 ```
 
 ## 수정 포인트 (`src/config.py`)
-- 업종별 후보 종목: `STOCK_GROUPS` (종목코드만, 코스피/코스닥은 자동) · 보유 종목(카톡 손익): `HOLDINGS`
+- 업종별 후보 종목: `STOCK_GROUPS` (종목코드만, 코스피/코스닥은 자동)
 - 지수·환율: `INDICES`
 - 뉴스 소스: `FEEDS`, 보도량에 세는 언론사: `TRUSTED_OUTLETS`
 - 분야: `CATEGORIES` (색은 `src/render.py`의 `CAT_COLORS`)

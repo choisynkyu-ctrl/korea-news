@@ -19,7 +19,6 @@ def today_kst() -> date:
 
 def cmd_build() -> None:
     from .collect import collect
-    from . import holdings
     from .curate import curate
     from .digest import digest
     from .market import fetch_market, mark_closed, market_text
@@ -39,13 +38,6 @@ def cmd_build() -> None:
         data["market_comment"] = []
         data["market_headline"] = f"주말·휴일로 새 거래가 없습니다. 시장 숫자는 {int(kr[5:7])}/{int(kr[8:])} 종가 기준입니다." if kr else ""
     data["market"] = market
-    try:
-        enc = holdings.build(market, d)
-        if enc:
-            data["holdings_enc"] = enc
-    except Exception as e:                       # 보유 수익 계산이 실패해도 브리핑은 계속
-        print(f"[holdings] 실패: {e}")
-    market.pop("held", None)
     data["digest"] = digest(data, d)
     save_and_render(data, d)
 
@@ -95,7 +87,6 @@ def cmd_preview() -> None:
     }
     from .market import mark_closed
     mark_closed(data["market"], d)
-    data["market"].pop("held", None)
     (out / "preview.json").write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
     (out / "index.html").write_text(render_page(data, d), encoding="utf-8")
     print(f"[preview] {out / 'index.html'}")

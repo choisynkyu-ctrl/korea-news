@@ -8,7 +8,7 @@ from datetime import date, datetime, timedelta, timezone
 
 import requests
 
-from .config import ALL_GROUP, CHART_RANGE, HOLDINGS, INDICES, PERIOD_RETURNS, QUARTERS, SCALE, STOCK_GROUPS, TOP_N
+from .config import ALL_GROUP, CHART_RANGE, INDICES, PERIOD_RETURNS, QUARTERS, SCALE, STOCK_GROUPS, TOP_N
 
 CHART = "https://query1.finance.yahoo.com/v8/finance/chart/{symbol}"
 NAVER = "https://m.stock.naver.com/api/stock/{code}/{kind}"
@@ -163,7 +163,7 @@ def _stock(name: str, code: str) -> dict | None:
 def fetch_market() -> dict:
     with ThreadPoolExecutor(max_workers=8) as pool:
         indices = [q for q in pool.map(lambda a: _index(*a), INDICES) if q]
-        codes = {it[1]: it[0] for items in [*STOCK_GROUPS.values(), HOLDINGS] for it in items}
+        codes = {it[1]: it[0] for items in STOCK_GROUPS.values() for it in items}
         quotes = dict(zip(codes, pool.map(lambda c: _stock(codes[c], c), codes)))
     stock_codes = [it[1] for items in STOCK_GROUPS.values() for it in items]
     groups = []
@@ -173,9 +173,8 @@ def fetch_market() -> dict:
         qs = [quotes[it[1]] for it in items if quotes.get(it[1])]
         qs.sort(key=lambda q: -(q["cap"] or 0))   # 시가총액 큰 순 (시총을 못 받은 종목은 config 순서대로 뒤에)
         groups.append({"name": gname, "stocks": qs[:TOP_N]})
-    held = [quotes[c] for _, c in HOLDINGS if quotes.get(c)]
     print(f"[market] 지수 {len(indices)}개, 종목 {sum(1 for q in quotes.values() if q)}/{len(codes)}개")
-    return {"indices": indices, "groups": groups, "held": held}   # held는 카톡 손익 계산용 (페이지에는 안 나옴)
+    return {"indices": indices, "groups": groups}
 
 
 def _fmt_pct(v) -> str:
