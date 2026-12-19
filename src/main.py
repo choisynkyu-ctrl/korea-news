@@ -1,6 +1,8 @@
 """사용법:
   python -m src.main build     # 뉴스 수집 + 시세 → Gemini 선정/요약 → docs/ 대시보드 생성
   python -m src.main notify    # docs/data/latest.json 날짜 확인 후 카카오톡 전송
+  python -m src.main portfolio # 연금 포트폴리오 (전날 종가) → docs/portfolio/
+  python -m src.main notify-all # 세계 뉴스 + 국내 뉴스 + 연금 포트폴리오를 카톡 하나로
   python -m src.main render    # 저장된 JSON으로 HTML만 다시 생성 (API 호출 없음)
   python -m src.main preview <폴더>  # Gemini 없이 실제 시세 + RSS 헤드라인으로 화면 미리보기 (docs/는 건드리지 않음)
 """
@@ -57,6 +59,18 @@ def cmd_notify_fail() -> None:
     notify_failure(today_kst(), os.environ.get("RUN_URL") or os.environ["DASHBOARD_URL"])
 
 
+def cmd_portfolio() -> None:
+    """연금 포트폴리오: 전날 종가로 계산 → docs/portfolio/ (비중 %만) + 카톡용 비공개 파일."""
+    from .portfolio import build, save_and_render
+    save_and_render(build(today_kst()))
+
+
+def cmd_notify_all() -> None:
+    """세계 뉴스 · 국내 뉴스 · 연금 포트폴리오를 카톡 메시지 하나로."""
+    from .brief import notify_all
+    notify_all(today_kst())
+
+
 def cmd_render() -> None:
     from .render import render_all
     render_all()
@@ -95,4 +109,5 @@ def cmd_preview() -> None:
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "build"
     {"build": cmd_build, "notify": cmd_notify, "notify-fail": cmd_notify_fail,
-     "render": cmd_render, "preview": cmd_preview}[cmd]()
+     "render": cmd_render, "preview": cmd_preview,
+     "portfolio": cmd_portfolio, "notify-all": cmd_notify_all}[cmd]()

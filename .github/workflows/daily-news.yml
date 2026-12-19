@@ -15,11 +15,13 @@ concurrency:
 
 env:
   DASHBOARD_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+  # 세계 뉴스 대시보드 주소 (저장소 변수). 비어 있으면 세계 뉴스 칸은 국내 대시보드로 연결
+  WORLD_DASHBOARD_URL: ${{ vars.WORLD_DASHBOARD_URL }}
 
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     outputs:
       notify: ${{ steps.notify.outcome }}
     steps:
@@ -30,12 +32,21 @@ jobs:
           python-version: "3.12"
           cache: pip
 
-      - run: pip install -r requirements.txt
+      - run: pip install -r requirements.txt -r requirements-portfolio.txt
 
       - name: 뉴스·시세 수집 · 선정 · 대시보드 생성
+        id: news
+        continue-on-error: true   # 실패해도 포트폴리오·세계 뉴스는 보낸다 (맨 끝에서 실행을 실패로 표시)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python -m src.main build
+
+      - name: 연금 포트폴리오 (전날 종가, 공개 페이지는 비중 %만)
+        id: portfolio
+        continue-on-error: true
+        env:
+          PORTFOLIO_XLSX_B64: ${{ secrets.PORTFOLIO_XLSX_B64 }}
+        run: python -m src.main portfolio
 
       - name: 대시보드 커밋 (GitHub Pages 반영)
         run: |
@@ -48,7 +59,7 @@ jobs:
       - name: Pages 반영 대기
         run: sleep 90
 
-      - name: 카카오톡 전송
+      - name: 카카오톡 전송 (세계 · 국내 · 연금 한 메시지)
         id: notify
         continue-on-error: true   # 실패하면 아래 notify-retry 작업이 다른 서버에서 다시 보냄
         env:
@@ -56,18 +67,7 @@ jobs:
           KAKAO_CLIENT_SECRET: ${{ secrets.KAKAO_CLIENT_SECRET }}
           KAKAO_REFRESH_TOKEN: ${{ secrets.KAKAO_REFRESH_TOKEN }}
           NEW_REFRESH_TOKEN_FILE: ${{ runner.temp }}/kakao_refresh_token
-        run: python -m src.main notify
-
-      - name: 실패 알림 (카카오톡)
-        if: failure()
-        continue-on-error: true
-        env:
-          KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
-          KAKAO_CLIENT_SECRET: ${{ secrets.KAKAO_CLIENT_SECRET }}
-          KAKAO_REFRESH_TOKEN: ${{ secrets.KAKAO_REFRESH_TOKEN }}
-          NEW_REFRESH_TOKEN_FILE: ${{ runner.temp }}/kakao_refresh_token
-          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-        run: python -m src.main notify-fail
+        run: python -m src.main notify-all
 
       - name: 카카오 refresh token 자동 갱신
         if: always()
@@ -85,12 +85,18 @@ jobs:
             rm -f "$F"
           fi
 
+      - name: 실행 결과 표시
+        if: steps.news.outcome == 'failure' || steps.portfolio.outcome == 'failure'
+        run: |
+          echo "::error::뉴스(${{ steps.news.outcome }}) / 포트폴리오(${{ steps.portfolio.outcome }}) 중 실패한 단계가 있습니다. 로그를 확인하세요."
+          exit 1
+
   # 카카오 접속이 막힌 서버에 걸렸을 때: 새 서버(다른 IP)에서 전송만 다시 한다
   notify-retry:
     needs: run
-    if: needs.run.outputs.notify == 'failure'
+    if: always() && needs.run.outputs.notify == 'failure'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v5
         with:
@@ -101,7 +107,13 @@ jobs:
           python-version: "3.12"
           cache: pip
 
-      - run: pip install -r requirements.txt
+      - run: pip install -r requirements.txt -r requirements-portfolio.txt
+
+      - name: 매수 수량 다시 계산 (비공개, 커밋 안 함)
+        continue-on-error: true
+        env:
+          PORTFOLIO_XLSX_B64: ${{ secrets.PORTFOLIO_XLSX_B64 }}
+        run: python -m src.main portfolio && git checkout -- docs
 
       - name: 카카오톡 다시 전송
         env:
@@ -109,7 +121,8 @@ jobs:
           KAKAO_CLIENT_SECRET: ${{ secrets.KAKAO_CLIENT_SECRET }}
           KAKAO_REFRESH_TOKEN: ${{ secrets.KAKAO_REFRESH_TOKEN }}
           NEW_REFRESH_TOKEN_FILE: ${{ runner.temp }}/kakao_refresh_token
-        run: python -m src.main notify
+          WORLD_WAIT_MIN: "2"
+        run: python -m src.main notify-all
 
       - name: 카카오 refresh token 자동 갱신
         if: always()

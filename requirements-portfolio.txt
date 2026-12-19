@@ -1,0 +1,5 @@
+# 연금 포트폴리오 계산용 (pension/ 은 PC 리밸런싱 프로그램과 같은 코드)
+pandas>=2.0,<4
+openpyxl>=3.1,<4
+yfinance>=0.2.40,<2
+numpy
