@@ -1,6 +1,7 @@
 """카카오톡 '나에게 보내기'로 브리핑 링크를 보낸다."""
 import json
 import os
+import time
 from datetime import date
 
 import requests
@@ -8,6 +9,26 @@ import requests
 TOKEN_URL = "https://kauth.kakao.com/oauth/token"
 MEMO_URL = "https://kapi.kakao.com/v2/api/talk/memo/default/send"
 TEXT_LIMIT = 200  # 텍스트 템플릿 최대 글자 수
+
+
+RETRY_WAITS = [15, 30, 60, 120]   # 카카오 접속 실패 시 다시 시도하기 전 대기 시간(초)
+
+
+def _post(url: str, resend_ok: bool, **kw) -> requests.Response:
+    """POST. 해외(GitHub) 서버에서 카카오 접속이 가끔 막혀서 몇 분에 걸쳐 다시 시도한다.
+    resend_ok=False(메시지 전송)면 접속 자체가 안 된 경우만 재시도한다. 이미 전달됐을 수 있는 요청을 다시 보내면 같은 메시지가 두 번 온다."""
+    for wait in [*RETRY_WAITS, None]:
+        try:
+            resp = requests.post(url, timeout=20, **kw)
+            if resp.status_code < 500 or not resend_ok or wait is None:
+                return resp
+            reason = f"HTTP {resp.status_code}"
+        except (requests.ConnectionError, requests.Timeout) as e:
+            if wait is None or not (resend_ok or isinstance(e, requests.ConnectTimeout)):
+                raise
+            reason = type(e).__name__
+        print(f"[kakao] 접속 실패({reason}), {wait}초 후 다시 시도", flush=True)
+        time.sleep(wait)
 
 
 def refresh_access_token() -> str:
@@ -20,7 +41,7 @@ def refresh_access_token() -> str:
     }
     if os.environ.get("KAKAO_CLIENT_SECRET"):
         payload["client_secret"] = os.environ["KAKAO_CLIENT_SECRET"]
-    resp = requests.post(TOKEN_URL, data=payload, timeout=20)
+    resp = _post(TOKEN_URL, resend_ok=True, data=payload)
     if resp.status_code != 200:
         raise RuntimeError(f"카카오 토큰 갱신 실패 {resp.status_code}: {resp.text}")
     tok = resp.json()
@@ -35,11 +56,11 @@ def refresh_access_token() -> str:
 
 
 def _send(access_token: str, template: dict) -> None:
-    resp = requests.post(
+    resp = _post(
         MEMO_URL,
+        resend_ok=False,
         headers={"Authorization": f"Bearer {access_token}"},
         data={"template_object": json.dumps(template, ensure_ascii=False)},
-        timeout=20,
     )
     if resp.status_code != 200 or resp.json().get("result_code") != 0:
         raise RuntimeError(f"카카오 메시지 전송 실패 {resp.status_code}: {resp.text}")
