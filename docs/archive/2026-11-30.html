@@ -22,12 +22,11 @@ h1{font-size:30px;line-height:1.25;margin:6px 0 10px;letter-spacing:-.02em}
 .digest p{margin:0;font-size:15px}
 .digest .lines{display:grid;gap:4px}
 .digest .kind{display:inline-block;font-size:11px;font-weight:700;color:var(--muted);border:1px solid var(--line);border-radius:5px;padding:0 6px;margin-right:8px;vertical-align:2px}
-.digest .row:first-child p{font-size:16px;font-weight:600}
-.digest .span{font-size:12px;color:var(--muted);margin-left:6px;white-space:nowrap}
+.digest .row.day p{font-size:16px;font-weight:600}
+.points{margin:0;padding-left:18px;font-size:15px;display:grid;gap:3px}
+.points li::marker{color:var(--muted)}
+.digest .span{display:block;font-size:12px;color:var(--muted);margin-top:2px}
 .digest.news{margin:0 0 16px}
-nav.days{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
-nav.days a{font-size:13px;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 12px}
-nav.days a:hover{color:var(--text);border-color:var(--muted)}
 h2.sec{font-size:20px;margin:36px 0 12px;letter-spacing:-.01em;display:flex;align-items:baseline;gap:10px}
 h2.sec small{font-size:12px;font-weight:500;color:var(--muted)}
 .tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
@@ -66,8 +65,6 @@ th:first-child,td:first-child{position:sticky;left:0;background:var(--card);z-in
 .tabs button{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;padding:6px 14px;cursor:pointer}
 .tabs button[aria-pressed=true]{background:var(--accent);color:var(--bg);border-color:var(--accent)}
 .empty{color:var(--muted);font-size:14px}
-.mine{display:inline-block;margin-left:6px;font-size:11px;font-weight:700;color:var(--accent);border:1px solid var(--accent);border-radius:5px;padding:0 5px;vertical-align:1px}
-tr.pin td{background:var(--chip)}
 .group .note{margin:8px 2px 0;font-size:12px;color:var(--muted)}
 td.sp{width:150px;padding-top:4px;padding-bottom:4px}
 td.sp .spark{margin:0}td.sp .spark svg{height:28px}td.sp .tip{display:none!important}
@@ -91,37 +88,6 @@ h3{font-size:18px;line-height:1.4;margin:0;letter-spacing:-.01em}
 .sources{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
 .sources a{font-size:12px;color:var(--muted);background:var(--chip);border-radius:6px;padding:3px 8px;text-decoration:none}
 .sources a:hover{color:var(--text)}
-/* 보유 수익 (비밀번호로 풀림) */
-.pf{margin:12px 0 0}
-.pf-lock{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
-.pf [hidden]{display:none!important}
-.pf-lock .t{font-weight:700;font-size:15px}.pf-lock .t small{font-weight:500;color:var(--muted);font-size:12px;margin-left:6px}
-.pf-lock .f{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-left:auto}
-.pf-lock input[type=password]{font:inherit;font-size:14px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text);width:150px}
-.pf-lock label{font-size:12px;color:var(--muted);display:flex;gap:4px;align-items:center}
-.pf button{font:inherit;font-size:13px;border:1px solid var(--accent);background:var(--accent);color:var(--bg);border-radius:999px;padding:6px 14px;cursor:pointer}
-.pf button.ghost{background:transparent;color:var(--muted);border-color:var(--line);padding:3px 10px;font-size:12px}
-.pf-lock .err{flex-basis:100%;font-size:12px;color:var(--up)}.pf-lock .err:empty{display:none}
-.pf-sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:2px;min-width:0}
-.kpi .k,.pf-item .k{font-size:12px;font-weight:600;color:var(--muted)}
-.kpi .v{font-size:28px;font-weight:800;letter-spacing:-.02em;line-height:1.25;font-variant-numeric:tabular-nums;white-space:nowrap}
-.kpi .s{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
-.kpi .s b{font-weight:600}
-.pf-items{display:grid;gap:10px;margin-top:12px}
-.pf-item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
-.pf-item .hd{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
-.pf-item .hd b{font-size:15px}.pf-item .hd .code{font-size:11px;color:var(--muted)}
-.pf-item .hd .q{font-size:12px;color:var(--muted);margin-left:auto;font-variant-numeric:tabular-nums}
-.pf-item .nums{display:grid;grid-template-columns:1.2fr .8fr 1.4fr;gap:10px;margin-top:8px}
-.pf-item .nums>div{display:flex;flex-direction:column;min-width:0}
-.pf-item .v{font-size:20px;font-weight:800;letter-spacing:-.01em;font-variant-numeric:tabular-nums;white-space:nowrap}
-.pf-item .s{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
-.pf-bar{position:relative;height:6px;border-radius:3px;background:var(--chip);margin-top:10px}
-.pf-bar i{position:absolute;top:0;bottom:0;border-radius:3px}
-.pf-bar::after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--muted);opacity:.5}
-.pf-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px;font-size:12px;color:var(--muted)}
-@media (max-width:640px){.pf-sum{grid-template-columns:1fr;gap:8px}.kpi .v{font-size:24px}.pf-item .nums{grid-template-columns:1fr 1fr}.pf-item .nums>div:last-child{grid-column:1/-1}.pf-lock .f{margin-left:0}.pf-item .hd .q{margin-left:0;flex-basis:100%}}
 footer{margin-top:40px;font-size:12px;color:var(--muted)}
 @media (max-width:520px){h1{font-size:24px}.grid{grid-template-columns:1fr}.card.top h3{font-size:20px}
 .digest .row,.comment{grid-template-columns:1fr;gap:4px}.digest .lbl,.comment .lbl{justify-self:start;padding:2px 8px}
@@ -134,8 +100,7 @@ td.sp{width:96px}th,td{padding:9px 10px}}
 <header>
   <div class="eyebrow">Korea Briefing · 2026년 11월 30일 (월)</div>
   <h1>오늘의 국내 뉴스 · 증시</h1>
-  <section class="digest market" aria-label="증시 흐름 요약"><div class="row"><span class="lbl">일간</span><p>주말·휴일로 새 거래가 없습니다. 시장 숫자는 11/27 종가 기준입니다.</p></div><div class="row"><span class="lbl">주간</span><p>코스피와 코스닥은 외국인 저가 매수세와 반도체주 강세에 힘입어 반등하며 지수 회복세를 보였습니다. 금융권은 최근의 증시 변동성에 대응하기 위해 10조 원에서 최대 40조 원 규모로 증시안정펀드 조성을 확대하는 방안을 본격적으로 논의했습니다.<span class="span">최근 7일 중 4일치</span></p></div></section>
-  <nav class="days"><a href="../index.html">최신</a><a href="../archive/2026-12-19.html">12/19</a><a href="../archive/2026-12-18.html">12/18</a><a href="../archive/2026-12-17.html">12/17</a><a href="../archive/2026-12-16.html">12/16</a><a href="../archive/2026-12-15.html">12/15</a><a href="../archive/2026-12-14.html">12/14</a><a href="../archive/2026-12-13.html">12/13</a><a href="../archive/2026-12-12.html">12/12</a><a href="../archive/2026-12-11.html">12/11</a><a href="../archive/2026-12-10.html">12/10</a><a href="../archive/2026-12-09.html">12/9</a><a href="../archive/2026-12-08.html">12/8</a><a href="../archive/2026-12-07.html">12/7</a><a href="../archive/2026-12-06.html">12/6</a></nav>
+  <section class="digest market" aria-label="증시 핵심 Comment"><div class="row"><span class="lbl">주간</span><div><ul class="points"><li>코스피와 코스닥은 외국인 저가 매수세와 반도체주 강세에 힘입어 반등하며 지수 회복세를 보였습니다.</li><li>금융권은 최근의 증시 변동성에 대응하기 위해 10조 원에서 최대 40조 원 규모로 증시안정펀드 조성을 확대하는 방안을 본격적으로 논의했습니다.</li></ul><span class="span">최근 7일 중 4일치</span></div></div></section>
 </header>
 <h2 class="sec">시장<small>주말·휴일로 새 거래 없음 · 11/27 종가 기준 · 그래프는 최근 1년, 점선은 분기 경계 · 그래프에 마우스를 올리거나 누르면 분기 시작 대비 등락률</small></h2>
 
@@ -224,7 +189,7 @@ td.sp{width:96px}th,td{padding:9px 10px}}
 <thead><tr><th data-k="rank">종목</th><th data-k="price">종가(원)</th><th data-k="chg">전일 대비</th><th data-k="m1">1개월</th><th data-k="ytd">연초 대비</th><th data-k="cap">시가총액</th><th>1년 추이</th></tr></thead>
 <tbody><tr data-rank="1" data-name="한화에어로스페이스" data-price="663000.0" data-chg="5.74" data-m1="-15.76" data-ytd="-29.54" data-cap="340834"><td><span class="no">1</span>한화에어로스페이스<span class="code">012450</span></td><td>663,000</td><td class="up">▲ 5.74%</td><td><span class="down">-15.76%</span></td><td><span class="down">-29.54%</span></td><td>34.1조</td><td class="sp"></td></tr><tr data-rank="2" data-name="두산에너빌리티" data-price="43900.0" data-chg="8.4" data-m1="-28.5" data-ytd="-41.7" data-cap="282487"><td><span class="no">2</span>두산에너빌리티<span class="code">034020</span></td><td>43,900</td><td class="up">▲ 8.40%</td><td><span class="down">-28.50%</span></td><td><span class="down">-41.70%</span></td><td>28.2조</td><td class="sp"></td></tr><tr data-rank="3" data-name="HD현대중공업" data-price="250500.0" data-chg="5.03" data-m1="-12.26" data-ytd="-50.79" data-cap="262403"><td><span class="no">3</span>HD현대중공업<span class="code">329180</span></td><td>250,500</td><td class="up">▲ 5.03%</td><td><span class="down">-12.26%</span></td><td><span class="down">-50.79%</span></td><td>26.2조</td><td class="sp"></td></tr><tr data-rank="4" data-name="LS ELECTRIC" data-price="121700.0" data-chg="7.32" data-m1="-26.06" data-ytd="32.28" data-cap="182250"><td><span class="no">4</span>LS ELECTRIC<span class="code">010120</span></td><td>121,700</td><td class="up">▲ 7.32%</td><td><span class="down">-26.06%</span></td><td><span class="up">+32.28%</span></td><td>18.2조</td><td class="sp"></td></tr><tr data-rank="5" data-name="HD한국조선해양" data-price="230500.0" data-chg="3.36" data-m1="-4.55" data-ytd="-43.37" data-cap="163486"><td><span class="no">5</span>HD한국조선해양<span class="code">009540</span></td><td>230,500</td><td class="up">▲ 3.36%</td><td><span class="down">-4.55%</span></td><td><span class="down">-43.37%</span></td><td>16.3조</td><td class="sp"></td></tr><tr data-rank="6" data-name="효성중공업" data-price="1724000.0" data-chg="6.88" data-m1="-13.71" data-ytd="-3.2" data-cap="159450"><td><span class="no">6</span>효성중공업<span class="code">298040</span></td><td>1,724,000</td><td class="up">▲ 6.88%</td><td><span class="down">-13.71%</span></td><td><span class="down">-3.20%</span></td><td>15.9조</td><td class="sp"></td></tr><tr data-rank="7" data-name="HD현대일렉트릭" data-price="418500.0" data-chg="8.0" data-m1="-9.51" data-ytd="-45.93" data-cap="150677"><td><span class="no">7</span>HD현대일렉트릭<span class="code">267260</span></td><td>418,500</td><td class="up">▲ 8.00%</td><td><span class="down">-9.51%</span></td><td><span class="down">-45.93%</span></td><td>15.1조</td><td class="sp"></td></tr><tr data-rank="8" data-name="한화오션" data-price="44650.0" data-chg="7.85" data-m1="-14.95" data-ytd="-60.7" data-cap="135894"><td><span class="no">8</span>한화오션<span class="code">042660</span></td><td>44,650</td><td class="up">▲ 7.85%</td><td><span class="down">-14.95%</span></td><td><span class="down">-60.70%</span></td><td>13.6조</td><td class="sp"></td></tr><tr data-rank="9" data-name="삼성중공업" data-price="14650.0" data-chg="5.4" data-m1="-11.27" data-ytd="-39.21" data-cap="128656"><td><span class="no">9</span>삼성중공업<span class="code">010140</span></td><td>14,650</td><td class="up">▲ 5.40%</td><td><span class="down">-11.27%</span></td><td><span class="down">-39.21%</span></td><td>12.9조</td><td class="sp"></td></tr><tr data-rank="10" data-name="한화시스템" data-price="55800.0" data-chg="13.76" data-m1="-15.71" data-ytd="2.57" data-cap="105039"><td><span class="no">10</span>한화시스템<span class="code">272210</span></td><td>55,800</td><td class="up">▲ 13.76%</td><td><span class="down">-15.71%</span></td><td><span class="up">+2.57%</span></td><td>10.5조</td><td class="sp"></td></tr></tbody></table></div></div>
 <h2 class="sec">주요 뉴스 TOP 10</h2>
-<section class="digest news" aria-label="뉴스 흐름 요약"><div class="row"><span class="lbl">일간</span><p>이재명 대통령이 핵심지 집값 급락에 공공 매입 검토를 지시한 가운데, 10조원대 증안펀드 가동과 자본시장 대전환 추진이 본격화되었습니다.</p></div><div class="row"><span class="lbl">주간</span><p>여야는 예산안 법정 처리 시한을 앞두고 162조 원 규모의 미래대응기금 신설 등을 둘러싸고 거센 공방을 벌였습니다. 또한 더불어민주당 내 최민희 최고위원 중징계와 국민의힘 내부 갈등으로 정치권 전반에 계파 갈등과 파행이 이어졌습니다.<span class="span">최근 7일 중 4일치</span></p></div></section>
+<section class="digest news" aria-label="뉴스 핵심 Comment"><div class="row day"><span class="lbl">일간</span><p>이재명 대통령이 핵심지 집값 급락에 공공 매입 검토를 지시한 가운데, 10조원대 증안펀드 가동과 자본시장 대전환 추진이 본격화되었습니다.</p></div><div class="row"><span class="lbl">주간</span><div><ul class="points"><li>여야는 예산안 법정 처리 시한을 앞두고 162조 원 규모의 미래대응기금 신설 등을 둘러싸고 거센 공방을 벌였습니다.</li><li>또한 더불어민주당 내 최민희 최고위원 중징계와 국민의힘 내부 갈등으로 정치권 전반에 계파 갈등과 파행이 이어졌습니다.</li></ul><span class="span">최근 7일 중 4일치</span></div></div></section>
 <div class="filters"><button data-cat="all" aria-pressed="true">전체<span class="n">10</span></button><button data-cat="정치" aria-pressed="false">정치<span class="n">4</span></button><button data-cat="경제/정책" aria-pressed="false">경제/정책<span class="n">2</span></button><button data-cat="증시/금융" aria-pressed="false">증시/금융<span class="n">2</span></button><button data-cat="산업/기업" aria-pressed="false">산업/기업<span class="n">1</span></button><button data-cat="부동산" aria-pressed="false">부동산<span class="n">1</span></button></div>
 <main class="grid">
 <article class="card top" data-cat="정치">
@@ -339,49 +304,8 @@ const tabs=document.querySelectorAll('.tabs button');
 function showGroup(g){tabs.forEach(x=>x.setAttribute('aria-pressed',x.dataset.g===g));document.querySelectorAll('.group').forEach(p=>{p.hidden=p.dataset.g!==g});}
 tabs.forEach(b=>b.addEventListener('click',()=>{showGroup(b.dataset.g);try{localStorage.setItem('kb-group',b.textContent)}catch(e){}}));
 try{const saved=localStorage.getItem('kb-group');const t=[...tabs].find(x=>x.textContent===saved);if(t)showGroup(t.dataset.g)}catch(e){}
-// 보유 수익: 암호문을 비밀번호로 풀어 이 브라우저 안에서만 그린다 (PBKDF2-SHA256 → AES-GCM)
-document.querySelectorAll('.pf').forEach(pf=>{
-  const enc=JSON.parse(pf.dataset.enc),form=pf.querySelector('form'),body=pf.querySelector('.pf-body'),err=pf.querySelector('.err'),KEY='kb-pf';
-  const b64=t=>Uint8Array.from(atob(t),c=>c.charCodeAt(0));
-  const won=v=>Math.round(v).toLocaleString('ko-KR')+'원';
-  const sgn=v=>v>0?'up':v<0?'down':'flat',arr=v=>v>0?'▲ ':v<0?'▼ ':'';
-  const pct=v=>(v>0?'+':'')+v.toFixed(2)+'%';
-  const md=d=>+d.slice(5,7)+'/'+(+d.slice(8));
-  const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-  const freq=n=>n>=10?'월 지급':n>=3?'분기 지급':n?'연 '+n+'회':'';
-  async function open(pw){
-    const k=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']);
-    const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b64(enc.salt),iterations:enc.iter,hash:'SHA-256'},k,{name:'AES-GCM',length:256},false,['decrypt']);
-    return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(enc.iv)},key,b64(enc.ct))));
-  }
-  function draw(p){
-    const t=p.total,mx=Math.max(...p.rows.map(r=>Math.abs(r.ret)),1);
-    let h='<div class="pf-sum">'
-      +'<div class="kpi"><span class="k">평가손익</span><span class="v '+sgn(t.pnl)+'">'+arr(t.pnl)+won(Math.abs(t.pnl))+'</span><span class="s">평가 <b>'+won(t.value)+'</b> · 매수 '+won(t.cost)+'</span></div>'
-      +'<div class="kpi"><span class="k">수익률</span><span class="v '+sgn(t.ret)+'">'+pct(t.ret)+'</span><span class="s">오늘 <b class="'+sgn(t.day)+'">'+arr(t.day)+won(Math.abs(t.day))+' ('+pct(t.day_pct)+')</b></span></div>'
-      +'<div class="kpi"><span class="k">배당금 (연간)</span><span class="v">'+won(t.div_year)+'</span><span class="s">세후 약 <b>'+won(t.div_after_tax)+'</b> · 월 평균 '+won(t.div_after_tax/12)+'</span></div>'
-      +'</div><div class="pf-items">';
-    p.rows.forEach(r=>{
-      const w=Math.abs(r.ret)/mx*50,dl=r.div_last;
-      h+='<div class="pf-item"><div class="hd"><b>'+esc(r.name)+'</b><span class="code">'+esc(r.code)+'</span><span class="q">'+r.qty.toLocaleString('ko-KR')+'주 · 평단 '+won(r.avg)+' → 현재 '+won(r.price)+'</span></div>'
-        +'<div class="nums"><div><span class="k">평가손익</span><span class="v '+sgn(r.pnl)+'">'+arr(r.pnl)+won(Math.abs(r.pnl))+'</span><span class="s">평가 '+won(r.value)+'</span></div>'
-        +'<div><span class="k">수익률</span><span class="v '+sgn(r.ret)+'">'+pct(r.ret)+'</span><span class="s">오늘 <span class="'+sgn(r.day)+'">'+pct(r.day_pct)+'</span></span></div>'
-        +'<div><span class="k">배당금 (연간)</span><span class="v">'+(r.div_year?won(r.div_year):'없음')+'</span><span class="s">'
-        +(dl?freq(r.div_count)+' · 최근 '+md(dl.date)+' 주당 '+won(dl.amount)+' → '+won(dl.total)+' · 매수가 대비 연 '+r.div_yoc.toFixed(1)+'%':'최근 1년 분배금 없음')+'</span></div></div>'
-        +'<div class="pf-bar" role="img" aria-label="수익률 '+pct(r.ret)+'"><i style="background:var(--'+sgn(r.ret)+');'+(r.ret>=0?'left:50%':'right:50%')+';width:'+w.toFixed(1)+'%"></i></div></div>';
-    });
-    h+='</div><div class="pf-foot"><span>'+md(p.date)+' 종가 기준 · 배당금은 최근 12개월 분배금 × 보유 수량 (세전, 세후는 15.4% 제외)</span><button type="button" class="ghost">잠그기</button></div>';
-    body.innerHTML=h;body.hidden=false;form.hidden=true;
-    body.querySelector('.ghost').addEventListener('click',()=>{try{localStorage.removeItem(KEY)}catch(e){}body.hidden=true;body.innerHTML='';form.hidden=false;form.querySelector('input[type=password]').value=''});
-  }
-  form.addEventListener('submit',async e=>{
-    e.preventDefault();const pw=form.querySelector('input[type=password]').value;err.textContent='';
-    try{const p=await open(pw);draw(p);if(form.querySelector('input[type=checkbox]').checked)try{localStorage.setItem(KEY,pw)}catch(e){}}
-    catch(x){err.textContent=window.crypto&&crypto.subtle?'비밀번호가 맞지 않습니다.':'이 브라우저에서는 열 수 없습니다 (https 주소로 열어 주세요).'}
-  });
-  let saved=null;try{saved=localStorage.getItem(KEY)}catch(e){}
-  if(saved)open(saved).then(draw).catch(()=>{try{localStorage.removeItem(KEY)}catch(e){}});
-});
+// 예전 '내 보유' 탭이 이 브라우저에 기억해 둔 비밀번호 정리
+try{localStorage.removeItem('kb-pf')}catch(e){}
 // 종목 표 정렬
 document.querySelectorAll('table.sortable').forEach(t=>{
   t.querySelectorAll('th[data-k]').forEach((th,ci)=>th.addEventListener('click',()=>{

@@ -29,10 +29,10 @@ PROMPT = """당신은 경제에 밝은 국내 뉴스 에디터입니다.
 - related: 이 뉴스와 직접 관련된 업종이나 상장 종목 이름 0~3개 (예: ["반도체", "삼성전자"]). 관련이 뚜렷하지 않으면 빈 배열.
 - headline_of_day: 오늘 국내 뉴스(정치·경제·사회 전반) 흐름을 한 문장으로 요약. 증시 이야기는 되도록 빼고 market_headline에 씁니다.
 - market_headline: 오늘 증시 흐름을 한 문장으로 요약 (코스피·해외 증시·환율, 눈에 띄는 국내 업종·종목). 숫자는 아래 시세에 있는 것만 씁니다.
-- market_comment: 아래 시세 숫자와 기사 후보를 바탕으로 한 시황 2~3문장. 전일 움직임을 중심으로, 필요하면 1개월·분기 흐름과 해외 증시를 곁들입니다. 숫자는 아래 시세에 있는 것만 쓰고, 원인은 기사에 근거가 있을 때만 언급합니다. 투자 권유 표현은 쓰지 않습니다.
+- market_comment: 아래 시세 숫자와 기사 후보를 바탕으로 한 시황 핵심 코멘트 3~4개의 배열. 각 항목은 "핵심어: 내용" 꼴로 45자 안팎, 문장 대신 명사형으로 짧게 끝냅니다 (형식 예: "국내 증시: ○○ 우려로 약보합, 자동차·조선은 강세"). 항목마다 다른 내용을 담고, 숫자 나열보다 무엇이 왜 움직였는지를 씁니다. 전일 움직임을 중심으로, 필요하면 1개월·분기 흐름과 해외 증시를 곁들입니다. 숫자는 아래 시세에 있는 것만 쓰고, 원인은 기사에 근거가 있을 때만 언급합니다. 투자 권유 표현은 쓰지 않습니다.
 
 아래 형식의 JSON만 출력하세요:
-{{"headline_of_day": "...", "market_headline": "...", "market_comment": "...", "stories": [{{"rank": 1, "category": "...", "title": "...", "summary": "...", "why_it_matters": "...", "related": ["..."], "source_ids": [0, 5]}}]}}
+{{"headline_of_day": "...", "market_headline": "...", "market_comment": ["핵심어: 내용", "..."], "stories": [{{"rank": 1, "category": "...", "title": "...", "summary": "...", "why_it_matters": "...", "related": ["..."], "source_ids": [0, 5]}}]}}
 
 오늘 날짜(KST): {date}
 
@@ -101,7 +101,15 @@ def _call(model: str, prompt: str) -> dict:
     raise RuntimeError(f"오류 {r.status_code}: {r.text[:300]}")
 
 
+def is_points(v) -> bool:
+    """핵심 Comment 형식(비어 있지 않은 문자열 배열)인지."""
+    return isinstance(v, list) and bool(v) and all(isinstance(x, str) and x.strip() for x in v)
+
+
 def _validate(data: dict) -> None:
+    if not is_points(data.get("market_comment")):      # 시황 형식이 어긋나도 뉴스는 살린다
+        text = data.get("market_comment")
+        data["market_comment"] = text if isinstance(text, str) else []
     stories = data.get("stories")
     if not isinstance(stories, list) or len(stories) < 5:
         raise ValueError(f"stories가 부족합니다: {stories!r:.200}")
@@ -163,6 +171,6 @@ def curate(items: list[dict], date_label: str, market: str) -> dict:
     return {
         "headline_of_day": data.get("headline_of_day", ""),
         "market_headline": data.get("market_headline", ""),
-        "market_comment": data.get("market_comment", ""),
+        "market_comment": data.get("market_comment") or [],
         "stories": stories,
     }

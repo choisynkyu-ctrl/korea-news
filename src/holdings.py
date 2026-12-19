@@ -3,7 +3,7 @@
 대시보드와 저장소가 공개라 수량·평단가는 저장소에 두지 않는다.
 - 입력: GitHub Secret HOLDINGS_JSON  예) [{"code":"종목코드","qty":10,"avg":10000}, ...]
 - 계산 결과는 HOLDINGS_PASSWORD로 암호화(PBKDF2-SHA256 → AES-256-GCM)해 JSON에 넣고,
-  페이지에서 비밀번호를 넣어야 브라우저 안에서 풀린다 (서버·저장소에는 평문이 남지 않음).
+  카톡 전송 단계에서만 풀어 손익 한 줄을 만든다 (대시보드에는 표시하지 않고, 저장소에는 평문이 남지 않음).
 두 Secret 중 하나라도 없으면 이 기능은 조용히 빠진다.
 """
 import base64
@@ -47,6 +47,7 @@ def _dividends(code: str, market: str) -> list[tuple[str, float]]:
 
 def compute(holdings: list[dict], market: dict, today: date) -> dict | None:
     quotes = {q["code"]: q for g in market.get("groups", []) for q in g["stocks"]}
+    quotes.update({q["code"]: q for q in market.get("held", [])})
     rows = []
     for h in holdings:
         q = quotes.get(h["code"])

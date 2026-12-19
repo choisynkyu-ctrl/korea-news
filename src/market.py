@@ -8,7 +8,7 @@ from datetime import date, datetime, timedelta, timezone
 
 import requests
 
-from .config import ALL_GROUP, CHART_RANGE, HOLDINGS, HOLDINGS_GROUP, INDICES, PERIOD_RETURNS, QUARTERS, SCALE, STOCK_GROUPS, TOP_N
+from .config import ALL_GROUP, CHART_RANGE, HOLDINGS, INDICES, PERIOD_RETURNS, QUARTERS, SCALE, STOCK_GROUPS, TOP_N
 
 CHART = "https://query1.finance.yahoo.com/v8/finance/chart/{symbol}"
 NAVER = "https://m.stock.naver.com/api/stock/{code}/{kind}"
@@ -174,11 +174,8 @@ def fetch_market() -> dict:
         qs.sort(key=lambda q: -(q["cap"] or 0))   # 시가총액 큰 순 (시총을 못 받은 종목은 config 순서대로 뒤에)
         groups.append({"name": gname, "stocks": qs[:TOP_N]})
     held = [quotes[c] for _, c in HOLDINGS if quotes.get(c)]
-    if held:
-        groups.append({"name": HOLDINGS_GROUP, "stocks": held,
-                       "note": "평가손익·수익률·배당금은 비밀번호를 넣어야 보입니다 (이 기기의 브라우저 안에서만 풀림)."})
     print(f"[market] 지수 {len(indices)}개, 종목 {sum(1 for q in quotes.values() if q)}/{len(codes)}개")
-    return {"indices": indices, "groups": groups}
+    return {"indices": indices, "groups": groups, "held": held}   # held는 카톡 손익 계산용 (페이지에는 안 나옴)
 
 
 def _fmt_pct(v) -> str:
