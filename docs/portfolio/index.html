@@ -1,0 +1,417 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>연금 포트폴리오</title><meta name="robots" content="noindex">
+<style>:root{--color-fg:#16201c;--color-fg-muted:#6b7a75;--color-bg:#f5f7f6;--color-panel:#ffffff;--color-border-line:#e1e7e4;
+--color-ok:#1e8a5a;--color-bad:#d1453b;--color-warn:#b7791f;
+--font-anthropic-sans:"Pretendard","Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;--font-anthropic-serif:"Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;
+--cds-font-size-caption:12.5px;--cds-font-size-body:15px;--cds-font-size-heading:18px;--cds-font-size-title:28px;--cds-font-weight-medium:600;
+--cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:14px;--cds-gap-lg:18px;--cds-gap-xl:22px;--cds-pad-sm:6px;--cds-pad-md:10px;--cds-pad-lg:20px;--cds-radius:14px;
+--cds-surface-popover:#fff;--cds-border:#d6dedb;--cds-shadow-popover:0 6px 20px rgba(0,0,0,.12);--cds-text-secondary:#66756f;
+--cds-chart-grid:#eef2f0;--cds-chart-axis:#c3ccc8;--cds-chart-reference:#8f9c97;--cds-chart-muted:#c9d2ce;
+--s1:#2f62c9;--s2:#7aa5f0;--s3:#e0893a;--s4:#9b7ad8;--s5:#20a08a;--s6:#d4a72c;--s7:#9aa6a1}
+@media (prefers-color-scheme:dark){:root{--color-fg:#e6eeeb;--color-fg-muted:#9aaba6;--color-bg:#0e1513;--color-panel:#151f1c;--color-border-line:#26332f;
+--color-ok:#4cc38a;--color-bad:#ff7b6b;--cds-surface-popover:#1c2925;--cds-border:#34443f;--cds-shadow-popover:0 6px 20px rgba(0,0,0,.5);
+--cds-text-secondary:#9aaba6;--cds-chart-grid:#1f2b28;--cds-chart-axis:#3d4d48;--cds-chart-reference:#7d8c87;--cds-chart-muted:#3a4945;
+--s1:#6c9cff;--s2:#a8c4f7;--s3:#f0a35e;--s4:#b79cf0;--s5:#3fc4ab;--s6:#e8c25a;--s7:#7d8a85;color-scheme:dark}}
+body{margin:0;background:var(--color-bg);color:var(--color-fg)}
+#dash-root{max-width:1120px;margin:0 auto;padding:28px 16px 56px}
+.pf-asof{font-size:12px;color:var(--color-fg-muted);margin-top:24px}
+
+  .pf { display: flex; flex-direction: column; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+  .pf h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; letter-spacing: -0.01em; }
+  .pf h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
+  .pf h3 { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: 0; }
+  .pf-meta { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: 6px 0 0; }
+  .pf-sub { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: 4px 0 0; line-height: 1.55; }
+  .pf-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
+  .pf-head { display: flex; justify-content: space-between; align-items: baseline; gap: var(--cds-gap-sm); flex-wrap: wrap; margin-bottom: var(--cds-gap-md); }
+  .pf-lab { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .pf-box { position: relative; }
+
+  .pf-hero { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--cds-gap-lg); margin-top: var(--cds-gap-lg); }
+  .pf-hero-num { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: 44px; line-height: 1.05; font-variant-numeric: tabular-nums; white-space: nowrap; margin-top: 4px; }
+  .pf-hero-num small { font-size: 22px; }
+  .pf-hero-sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: 4px; font-variant-numeric: tabular-nums; }
+  .pf-gap-bad { color: var(--color-bad); font-weight: var(--cds-font-weight-medium); }
+  .pf-gap-ok { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+
+  .pf-overview { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: var(--cds-gap-md); }
+  .pf-big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; white-space: nowrap; line-height: 1.15; }
+  .pf-neg { color: var(--color-bad); }
+  .pf-c-safe { color: var(--color-fg-muted); }
+  .pf-dl { display: flex; flex-direction: column; gap: 4px; font-size: var(--cds-font-size-caption); margin-top: 6px; font-variant-numeric: tabular-nums; }
+  .pf-dl > div { display: flex; align-items: center; gap: 6px; }
+  .pf-dl > div > span:nth-child(2) { color: var(--color-fg-muted); flex: 1; }
+  .pf-dl > div > b { font-weight: var(--cds-font-weight-medium); }
+
+  .pf-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: var(--cds-gap-sm); }
+  .pf-sw { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
+  .pf-tk { display: inline-block; width: 2px; height: 12px; margin: 0 6px 0 4px; vertical-align: -2px; background: var(--color-fg); }
+  .pf-bd { display: inline-block; width: 18px; height: 10px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; background: var(--cds-chart-grid); outline: 1px solid var(--color-border-line); }
+  .pf-ln { display: inline-block; width: 16px; height: 0; border-top: 2px dashed var(--color-fg-muted); margin-right: 5px; vertical-align: 3px; }
+
+  .pf-rule { background: var(--color-bg); border-radius: 10px; padding: 10px 14px; font-size: var(--cds-font-size-caption); line-height: 1.7; color: var(--color-fg-muted); margin: var(--cds-gap-sm) 0 var(--cds-gap-md); }
+  .pf-rule b { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+  .pf-rule ol { margin: 2px 0 0; padding-left: 1.3em; }
+
+  .pf-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: 8px; padding: 8px 11px; font-size: var(--cds-font-size-caption); line-height: 1.6; font-variant-numeric: tabular-nums; z-index: 5; white-space: nowrap; }
+  .pf-tip b { font-weight: var(--cds-font-weight-medium); display: block; margin-bottom: 2px; }
+  .pf-tip .pf-tr { display: flex; justify-content: space-between; gap: 16px; }
+  .pf-tip .pf-tr span:first-child { color: var(--cds-text-secondary); }
+
+  .pf svg text { font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-caption); fill: var(--cds-text-secondary); }
+  .pf svg .pf-strong { fill: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+  .pf svg .pf-hit { fill: transparent; cursor: default; }
+  .pf svg .pf-hit:hover { fill: var(--color-fg); fill-opacity: 0.04; }
+  .pf .tick line { stroke: var(--cds-chart-grid); }
+  .pf .domain { display: none; }
+
+  .pf-wrap { overflow-x: auto; margin-top: var(--cds-gap-md); }
+  .pf table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+  .pf th { text-align: left; font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); padding: 7px 8px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+  .pf td { padding: 7px 8px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+  .pf th.n, .pf td.n { text-align: right; }
+  .pf tr.pf-sum td { font-weight: var(--cds-font-weight-medium); border-bottom: 0; }
+
+  .pf-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: var(--cds-gap-sm); margin: var(--cds-gap-md) 0; }
+  .pf-stat { border: 1px solid var(--color-border-line); border-radius: 8px; padding: 8px 10px; }
+  .pf-stat .v { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; margin-top: 2px; }
+  .pf-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--cds-gap-lg); margin-top: var(--cds-gap-md); }
+  .pf-mile { font-size: var(--cds-font-size-body) !important; }
+  .pf-mile th { font-size: var(--cds-font-size-caption); }
+  .pf-mile td { padding: 11px 6px !important; vertical-align: middle; }
+  .pf-mile th { padding: 7px 6px !important; }
+  .pf-mile .pf-tag { display: none; }
+  .pf-mile td b { font-weight: var(--cds-font-weight-medium); }
+  .pf-mile .pf-age { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+  .pf-mile .pf-val { font-weight: var(--cds-font-weight-medium); font-size: 16px; }
+  .pf-mile tr.pf-goal td { background: var(--color-bg); }
+  .pf-mile .pf-tag { margin-left: 6px; font-size: 11px; padding: 1px 6px; border-radius: 999px; border: 1px solid var(--color-border-line); color: var(--color-fg-muted); white-space: nowrap; }
+  .pf-two-glide { grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); margin-top: var(--cds-gap-xl); }
+  @media (max-width: 520px) { .pf-two-glide { grid-template-columns: 1fr; } }
+  .pf-mbar { display: inline-flex; width: 72px; height: 10px; border-radius: 5px; overflow: hidden; vertical-align: middle; gap: 2px; }
+  .pf-mbar i { display: block; height: 100%; }
+  .pf-mtxt { margin-left: 8px; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+  @media (max-width: 520px) { .pf-mbar, .pf-mile .pf-tag { display: none; } .pf-mtxt { margin-left: 0; } .pf-mile td, .pf-mile th { padding: 10px 5px !important; } .pf-mile .pf-val { font-size: var(--cds-font-size-body); } .pf-mile .pf-age { display: block; } .pf-mile th { white-space: normal; } }
+  .pf-foot { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); line-height: 1.6; }
+  .pf-foot summary { cursor: pointer; }
+
+  .pf-alert { border: 1px solid var(--color-bad); color: var(--color-bad); background: var(--color-panel); border-radius: 10px; padding: 10px 14px; font-size: var(--cds-font-size-caption); font-weight: 600; line-height: 1.7; }
+  .pf-retbig { display: flex; align-items: baseline; gap: 12px; margin: 10px 0 8px; }
+  .pf-retbig .pf-big { font-size: 34px; }
+  .pf-mile .pf-range { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+</style>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script></head><body>
+<div id="dash-root"><div class="pf">
+  <header>
+    <h1>연금 포트폴리오</h1>
+    <p class="pf-meta" id="meta">—</p>
+  </header>
+  <div class="pf-alert" id="alert" hidden></div>
+  <section class="pf-overview">
+    <div class="pf-card"><h3>위험 : 안전 비중</h3><p class="pf-sub">안쪽 = 현재 · 바깥 얇은 링 = 목표 · 커서를 올리면 상세 값</p><div class="pf-box" id="c_mix"></div></div>
+    <div class="pf-card"><h3>수익률</h3><p class="pf-sub">매수원금 + 대기현금 대비 평가금액 · 계좌별 수익률</p><div class="pf-box" id="c_ret"></div></div>
+    <div class="pf-card"><h3>계좌별 비중</h3><p class="pf-sub">네 계좌 합산 대비 각 계좌 비중 · 커서를 올리면 위험자산 비율</p><div class="pf-box" id="c_acct"></div></div>
+  </section>
+  <section class="pf-card">
+    <div class="pf-head"><h2>1. 섹터별 수익률</h2><span class="pf-lab">계좌 구분 없이 합산 · 평가금액 ÷ 매수금액 − 1 · 분배금 제외</span></div>
+    <div class="pf-box" id="c_sret"></div>
+  </section>
+  <section class="pf-card">
+    <div class="pf-head"><h2>2. 섹터별 자산 비중 — 현재 vs 목표</h2><span class="pf-lab">네 계좌 합산 평가금액 기준</span></div>
+    <div class="pf-rule"><b>리밸런싱 기준</b><ol id="rules"></ol></div>
+    <h3>현재 구성과 목표 구성</h3>
+    <p class="pf-sub">막대 전체 = 100% · 칸 사이 연결선으로 섹터별 차이를 비교</p>
+    <div class="pf-box" id="c_stack" style="margin-top:8px"></div>
+    <h3 style="margin-top:var(--cds-gap-lg)">목표 대비 차이 (%p)</h3>
+    <p class="pf-sub">빨강(오른쪽) = 부족, 채워야 할 비중 · 파랑(왼쪽) = 초과 · 회색 = 분할매수 대기 현금</p>
+    <div class="pf-box" id="c_gap" style="margin-top:8px"></div>
+  </section>
+  <section class="pf-card">
+    <div class="pf-head"><h2>3. 글라이드패스 — 나이에 따른 위험 : 안전 비중 조정</h2><span class="pf-lab" id="g_lab"></span></div>
+    <div class="pf-hero" id="g_hero"></div>
+    <p class="pf-sub" style="margin-top:var(--cds-gap-lg)">A안을 2000-11~2026-11에 그대로 운용했다면 (매년 목표 비중으로 리밸런싱):</p>
+    <div class="pf-stats" id="g_stats"></div>
+    <h3>예상 자산 — 누적 원금 대비 배수</h3>
+    <div class="pf-legend"><span><i class="pf-sw" style="background:var(--s1);opacity:.18"></i>예상 범위 (하위 10% ~ 상위 10%)</span><span><i class="pf-sw" style="background:var(--s1)"></i>예상값</span><span><i class="pf-ln"></i>원금 (×1)</span></div>
+    <div class="pf-box" id="c_proj"></div>
+    <div class="pf-two pf-two-glide">
+      <div><h3>연도별 위험 : 안전 비중</h3>
+        <div class="pf-legend"><span><i class="pf-sw" style="background:var(--s1)"></i>위험자산</span><span><i class="pf-sw" style="background:var(--color-fg-muted)"></i>안전자산</span><span>커서를 올리면 섹터별 비중</span></div>
+        <div class="pf-box" id="c_weight"></div></div>
+      <div><h3>주요 연도별 계획</h3>
+        <div class="pf-wrap" style="margin-top:8px"><table class="pf-mile"><thead><tr><th>연도 (나이)</th><th>위험 : 안전</th><th class="n">원금 대비 예상</th><th class="n">범위</th></tr></thead><tbody id="t_mile"></tbody></table></div></div>
+    </div>
+  </section>
+  <details class="pf-foot"><summary>계산 방법과 가정</summary>
+    <p>이 페이지는 공개 주소라 금액·수량을 싣지 않고 비중(%)과 수익률(%)만 보여 줍니다. 보유 수량·평단·예수금은 GitHub Secret에만 있고, 전날 종가(Yahoo Finance)로 매일 아침 다시 계산합니다. 대기현금(예수금·MMF)은 안전자산으로 셉니다. CMA 비상금은 제외합니다.</p>
+    <p>예상 자산 배수: 매월 적립을 계속하고 글라이드패스대로 비중을 맞춘다고 가정해, 2000-11~2026-11 실제 월간 수익률에서 임의의 12개월 구간을 뽑아 쓰는 시뮬레이션을 5,000번 돌린 결과입니다. 예상값은 중간값입니다. 세금·수수료·물가는 반영하지 않았습니다. 투자 권유가 아닙니다.</p>
+  </details>
+</div></div>
+
+<script>window.PF_DATA = {"date": "2026-12-20", "asof": "2026-12-18", "risk_now": 63.4, "safe_now": 36.6, "risk_goal": 70.0, "risk_target_plan": 70.0, "band": [25.0, 35.0], "out_band": true, "status": "범위 안", "risk_after": 71.9, "ret_total": 10.5, "ret_day": 0.8, "sp500_1m": -0.3, "crash": false, "crash_limit": 15.0, "check_month": true, "next_check": "12월", "buy_date": "2026-12-22", "glide": {"start": 2040, "step": 2.5, "final": 50.0, "pension": 2052}, "sectors": [{"sector": "미국 대형주", "group": "위험", "now": 45.8, "target": 41, "gap": 4.8, "ret": 33.3}, {"sector": "미국 배당주", "group": "위험", "now": 5.8, "target": 12, "gap": -6.2, "ret": -2.5}, {"sector": "국내 고배당주", "group": "위험", "now": 10.4, "target": 13, "gap": -2.6, "ret": -15.0}, {"sector": "리츠·인프라", "group": "위험", "now": 1.4, "target": 4, "gap": -2.6, "ret": -1.5}, {"sector": "국내 채권", "group": "안전", "now": 17.6, "target": 25, "gap": -7.4, "ret": 0.6}, {"sector": "금", "group": "안전", "now": 1.4, "target": 5, "gap": -3.6, "ret": -1.2}, {"sector": "대기현금", "group": "안전", "now": 17.5, "target": 0, "gap": 17.5, "ret": null}], "accounts": [{"name": "ISA", "share": 10.4, "risk_in": 100.0, "ret": -15.0}, {"name": "연금저축①", "share": 45.8, "risk_in": 100.0, "ret": 33.3}, {"name": "연금저축②", "share": 43.4, "risk_in": 16.3, "ret": -0.3}, {"name": "IRP", "share": 0.3, "risk_in": 36.2, "ret": -0.8}], "projection": [{"year": 2027, "age": 40, "risk": 70.0, "w": {"w_sp500": 41.0, "w_usdiv": 12.0, "w_krdiv": 13.0, "w_reits": 4.0, "w_bond": 25.0, "w_gold": 5.0}, "x10": 0.99, "x50": 1.08, "x90": 1.19}, {"year": 2028, "age": 41, "risk": 70.0, "w": {"w_sp500": 41.0, "w_usdiv": 12.0, "w_krdiv": 13.0, "w_reits": 4.0, "w_bond": 25.0, "w_gold": 5.0}, "x10": 1.02, "x50": 1.17, "x90": 1.32}, {"year": 2029, "age": 42, "risk": 70.0, "w": {"w_sp500": 41.0, "w_usdiv": 12.0, "w_krdiv": 13.0, "w_reits": 4.0, "w_bond": 25.0, "w_gold": 5.0}, "x10": 1.06, "x50": 1.25, "x90": 1.45}, {"year": 2030, "age": 43, "risk": 70.0, "w": {"w_sp500": 41.0, "w_usdiv": 12.0, "w_krdiv": 13.0, "w_reits": 4.0, "w_bond": 25.0, "w_gold": 5.0}, "x10": 1.11, "x50": 1.33, "x90": 1.57}, {"year": 2031, "age": 44, "risk": 70.0, "w": {"w_sp500": 41.0, "w_usdiv": 12.0, "w_krdiv": 13.0, "w_reits": 4.0, "w_bond": 25.0, "w_gold": 5.0}, "x10": 1.16, "x50": 1.42, "x90": 1.71}, {"year": 2032, "age": 45, "risk": 70.0, "w": {"w_sp500": 41.0, "w_usdiv": 12.0, "w_krdiv": 13.0, "w_reits": 4.0, "w_bond": 25.0, "w_gold": 5.0}, "x10": 1.22, "x50": 1.5, "x90": 1.84}, {"year": 2033, "age": 46, "risk": 70.0, "w": {"w_sp500": 41.0, "w_usdiv": 12.0, "w_krdiv": 13.0, "w_reits": 4.0, "w_bond": 25.0, "w_gold": 5.0}, "x10": 1.27, "x50": 1.6, "x90": 1.98}, {"year": 2034, "age": 47, "risk": 70.0, "w": {"w_sp500": 41.0, "w_usdiv": 12.0, "w_krdiv": 13.0, "w_reits": 4.0, "w_bond": 25.0, "w_gold": 5.0}, "x10": 1.34, "x50": 1.7, "x90": 2.11}, {"year": 2035, "age": 48, "risk": 70.0, "w": {"w_sp500": 41.0, "w_usdiv": 12.0, "w_krdiv": 13.0, "w_reits": 4.0, "w_bond": 25.0, "w_gold": 5.0}, "x10": 1.4, "x50": 1.79, "x90": 2.28}, {"year": 2036, "age": 49, "risk": 70.0, "w": {"w_sp500": 41.0, "w_usdiv": 12.0, "w_krdiv": 13.0, "w_reits": 4.0, "w_bond": 25.0, "w_gold": 5.0}, "x10": 1.47, "x50": 1.9, "x90": 2.45}, {"year": 2037, "age": 50, "risk": 70.0, "w": {"w_sp500": 41.0, "w_usdiv": 12.0, "w_krdiv": 13.0, "w_reits": 4.0, "w_bond": 25.0, "w_gold": 5.0}, "x10": 1.54, "x50": 2.02, "x90": 2.62}, {"year": 2038, "age": 51, "risk": 70.0, "w": {"w_sp500": 41.0, "w_usdiv": 12.0, "w_krdiv": 13.0, "w_reits": 4.0, "w_bond": 25.0, "w_gold": 5.0}, "x10": 1.62, "x50": 2.14, "x90": 2.81}, {"year": 2039, "age": 52, "risk": 70.0, "w": {"w_sp500": 41.0, "w_usdiv": 12.0, "w_krdiv": 13.0, "w_reits": 4.0, "w_bond": 25.0, "w_gold": 5.0}, "x10": 1.69, "x50": 2.27, "x90": 3.02}, {"year": 2040, "age": 53, "risk": 67.5, "w": {"w_sp500": 39.5, "w_usdiv": 11.6, "w_krdiv": 12.5, "w_reits": 3.9, "w_bond": 27.1, "w_gold": 5.4}, "x10": 1.78, "x50": 2.41, "x90": 3.23}, {"year": 2041, "age": 54, "risk": 65.0, "w": {"w_sp500": 38.1, "w_usdiv": 11.1, "w_krdiv": 12.1, "w_reits": 3.7, "w_bond": 29.2, "w_gold": 5.8}, "x10": 1.86, "x50": 2.54, "x90": 3.46}, {"year": 2042, "age": 55, "risk": 62.5, "w": {"w_sp500": 36.6, "w_usdiv": 10.7, "w_krdiv": 11.6, "w_reits": 3.6, "w_bond": 31.2, "w_gold": 6.2}, "x10": 1.96, "x50": 2.69, "x90": 3.68}, {"year": 2043, "age": 56, "risk": 60.0, "w": {"w_sp500": 35.1, "w_usdiv": 10.3, "w_krdiv": 11.1, "w_reits": 3.4, "w_bond": 33.3, "w_gold": 6.7}, "x10": 2.07, "x50": 2.84, "x90": 3.93}, {"year": 2044, "age": 57, "risk": 57.5, "w": {"w_sp500": 33.7, "w_usdiv": 9.9, "w_krdiv": 10.7, "w_reits": 3.3, "w_bond": 35.4, "w_gold": 7.1}, "x10": 2.17, "x50": 3.01, "x90": 4.16}, {"year": 2045, "age": 58, "risk": 55.0, "w": {"w_sp500": 32.2, "w_usdiv": 9.4, "w_krdiv": 10.2, "w_reits": 3.1, "w_bond": 37.5, "w_gold": 7.5}, "x10": 2.28, "x50": 3.18, "x90": 4.44}, {"year": 2046, "age": 59, "risk": 52.5, "w": {"w_sp500": 30.7, "w_usdiv": 9.0, "w_krdiv": 9.7, "w_reits": 3.0, "w_bond": 39.6, "w_gold": 7.9}, "x10": 2.4, "x50": 3.37, "x90": 4.69}, {"year": 2047, "age": 60, "risk": 50.0, "w": {"w_sp500": 29.3, "w_usdiv": 8.6, "w_krdiv": 9.3, "w_reits": 2.9, "w_bond": 41.7, "w_gold": 8.3}, "x10": 2.52, "x50": 3.54, "x90": 5.0}, {"year": 2048, "age": 61, "risk": 50.0, "w": {"w_sp500": 29.3, "w_usdiv": 8.6, "w_krdiv": 9.3, "w_reits": 2.9, "w_bond": 41.7, "w_gold": 8.3}, "x10": 2.65, "x50": 3.74, "x90": 5.32}, {"year": 2049, "age": 62, "risk": 50.0, "w": {"w_sp500": 29.3, "w_usdiv": 8.6, "w_krdiv": 9.3, "w_reits": 2.9, "w_bond": 41.7, "w_gold": 8.3}, "x10": 2.79, "x50": 3.93, "x90": 5.62}, {"year": 2050, "age": 63, "risk": 50.0, "w": {"w_sp500": 29.3, "w_usdiv": 8.6, "w_krdiv": 9.3, "w_reits": 2.9, "w_bond": 41.7, "w_gold": 8.3}, "x10": 2.92, "x50": 4.15, "x90": 5.94}, {"year": 2051, "age": 64, "risk": 50.0, "w": {"w_sp500": 29.3, "w_usdiv": 8.6, "w_krdiv": 9.3, "w_reits": 2.9, "w_bond": 41.7, "w_gold": 8.3}, "x10": 3.07, "x50": 4.38, "x90": 6.36}, {"year": 2052, "age": 65, "risk": 50.0, "w": {"w_sp500": 29.3, "w_usdiv": 8.6, "w_krdiv": 9.3, "w_reits": 2.9, "w_bond": 41.7, "w_gold": 8.3}, "x10": 3.23, "x50": 4.65, "x90": 6.76}], "backtest": {"cagr": 8.85, "vol": 8.9, "mdd": -19.5, "worst": -12.5, "best": 28.0, "loss_years": 4}};</script>
+<script>(() => {
+const D = window.PF_DATA;
+const C = (i) => `var(--s${(i % 7) + 1})`;
+const RISK = C(0), SAFE = 'var(--color-fg-muted)', MUTED = 'var(--cds-chart-muted)', NEG = 'var(--color-bad)', POS = C(0);
+const SEC = { '미국 대형주': 0, '미국 배당주': 4, '국내 고배당주': 3, '리츠·인프라': 2, '국내 채권': 6, '금': 5 };
+const ACCT = { '연금저축①': 0, '연금저축②': 4, 'ISA': 3, 'IRP': 2 };
+const SHORT = { '미국 대형주': 'S&P500', '미국 배당주': '미국배당', '국내 고배당주': '국내배당', '리츠·인프라': '리츠', '국내 채권': '국고채', '금': '금', '대기현금': '현금' };
+const r1 = (v) => Math.round(v * 10) / 10;
+const sg = (v) => (v > 0 ? '+' : '') + v;
+const $ = (id) => document.getElementById(id);
+const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+const svgIn = (box, w, h, label) => d3.select(box).append('svg').attr('width', w).attr('height', h).attr('viewBox', `0 0 ${w} ${h}`)
+  .attr('role', 'img').attr('aria-label', label).style('display', 'block').style('overflow', 'visible');
+function tip(box) {
+  const t = el('div', 'pf-tip'); t.hidden = true; box.append(t);
+  return {
+    show(e, head, pairs) {
+      const bb = box.getBoundingClientRect(), x = e.clientX - bb.left, y = e.clientY - bb.top;
+      t.replaceChildren(el('b', null, head), ...pairs.map(([k, v]) => { const d = el('div', 'pf-tr'); d.append(el('span', null, k), el('span', null, v)); return d; }));
+      t.hidden = false;
+      t.style.left = Math.max(0, Math.min(box.clientWidth - t.offsetWidth, x + 14)) + 'px';
+      t.style.top = Math.max(-8, y - t.offsetHeight - 12) + 'px';
+    },
+    hide() { t.hidden = true; }
+  };
+}
+const hover = (sel, tp, head, pairs) => sel.on('pointermove', (e, d) => tp.show(e, typeof head === 'function' ? head(d) : head, typeof pairs === 'function' ? pairs(d) : pairs)).on('pointerleave', () => tp.hide());
+function ring(box, label, size) {
+  const W = box.clientWidth || 280, Dm = Math.min(size || 176, W), H = Dm + 6;
+  box.replaceChildren();
+  const svg = svgIn(box, W, H, label);
+  const g = svg.append('g').attr('transform', `translate(${W / 2},${H / 2})`);
+  const list = el('div', 'pf-dl'); box.append(list);
+  return { g, R: Dm / 2, list, tp: tip(box) };
+}
+function li(list, color, k, v, vColor) {
+  const d = el('div'); const s = el('i', 'pf-sw'); s.style.background = color;
+  const b = el('b', null, v); if (vColor) b.style.color = vColor;
+  d.append(s, el('span', null, k), b); list.append(d);
+}
+function center(g, big, small, smallColor, bigColor) {
+  g.append('text').attr('text-anchor', 'middle').attr('dy', '-0.1em').attr('class', 'pf-strong').style('font-size', '18px').style('fill', bigColor || null).text(big);
+  g.append('text').attr('text-anchor', 'middle').attr('dy', '1.5em').style('fill', smallColor || null).style('font-weight', smallColor ? 600 : null).text(small);
+}
+const lo = D.band[0], hi = D.band[1];
+const goalSafe = r1(100 - D.risk_goal);
+
+// 머리말
+$('meta').textContent = `연금저축①·②, ISA, IRP 합산 · ${D.asof} 종가 기준 · A안 올해 목표 위험 ${D.risk_goal} : 안전 ${goalSafe} · 비중(%)만 표시`;
+const al = [];
+if (D.crash) al.push(`S&P500이 한 달 ${D.sp500_1m}% 하락 → 급락 기준(−${D.crash_limit}%) 도달, 바로 점검하세요.`);
+if (D.out_band) al.push(`지금 안전자산 ${D.safe_now}%로 허용 범위 ${lo}~${hi}% 밖입니다. ${D.buy_date.slice(5).replace('-', '/')} 매수 후 예상 안전 ${r1(100 - D.risk_after)}% → ${D.status}${D.check_month ? ' (이번 달 분기 점검)' : `, 다음 점검 ${D.next_check}`}.`);
+if (al.length) { $('alert').hidden = false; $('alert').replaceChildren(...al.map((t) => el('div', null, t))); }
+
+const draws = [];
+const draw = (f) => { draws.push(f); };
+
+// 헤더 ①
+draw(() => {
+  const { g, R, list, tp } = ring($('c_mix'), `위험 ${D.risk_now}%, 안전 ${D.safe_now}%`);
+  const pie = d3.pie().sort(null).value((d) => d.v);
+  const segs = [{ k: '위험자산', v: D.risk_now, t: D.risk_goal, c: RISK, band: `${100 - hi}~${100 - lo}%` },
+                { k: '안전자산', v: D.safe_now, t: goalSafe, c: SAFE, band: `${lo}~${hi}%` }];
+  const pairs = (d) => [['현재', `${d.v}%`], ['목표', `${d.t}%`], ['차이', `${sg(r1(d.v - d.t))}%p`], ['허용 범위', `${d.band} (${D.out_band ? '벗어남' : '안'})`]];
+  hover(g.selectAll('path.c').data(pie(segs)).join('path').attr('class', 'c').attr('d', d3.arc().innerRadius(R * 0.62).outerRadius(R * 0.86).padAngle(0.02).cornerRadius(3)).style('fill', (d) => d.data.c), tp, (d) => d.data.k, (d) => pairs(d.data));
+  hover(g.selectAll('path.t').data(pie(segs.map((s) => ({ ...s, cur: s.v, v: s.t })))).join('path').attr('class', 't').attr('d', d3.arc().innerRadius(R * 0.92).outerRadius(R).padAngle(0.02)).style('fill', (d) => d.data.c).style('opacity', 0.4), tp, (d) => '목표 ' + d.data.k, (d) => pairs({ ...d.data, v: d.data.cur }));
+  center(g, `${D.risk_now} : ${D.safe_now}`, D.out_band ? '범위 벗어남' : `목표 ${D.risk_goal} : ${goalSafe}`, D.out_band ? NEG : null);
+  li(list, RISK, `위험자산 · 목표 ${D.risk_goal}%`, `${D.risk_now}%`);
+  li(list, SAFE, `안전자산 · 목표 ${goalSafe}% (허용 ${lo}~${hi})`, `${D.safe_now}%`);
+});
+// 헤더 ② 수익률
+draw(() => {
+  const box = $('c_ret'); box.replaceChildren();
+  const top = el('div', 'pf-retbig');
+  const big = el('div', 'pf-big', `${sg(D.ret_total)}%`); big.style.color = D.ret_total >= 0 ? POS : NEG;
+  const day = el('div', 'pf-sub', `전일 대비 ${sg(D.ret_day)}%`); day.style.fontWeight = 600; day.style.color = D.ret_day >= 0 ? POS : NEG;
+  top.append(big, day); box.append(top);
+  const rows = D.accounts.filter((a) => a.ret != null);
+  const W = box.clientWidth || 280, rowH = 30, L = 78, Rm = 56, H = rows.length * rowH + 6;
+  const m = Math.max(1, d3.max(rows, (r) => Math.abs(r.ret)));
+  const neg = rows.some((r) => r.ret < 0), x0 = neg ? L + (W - L - Rm) / 2 : L;
+  const x = d3.scaleLinear().domain([neg ? -m : 0, m]).range([neg ? L : L, W - Rm]);
+  const svg = svgIn(box, W, H, '계좌별 수익률'); const tp = tip(box);
+  svg.append('line').attr('x1', x(0)).attr('x2', x(0)).attr('y1', 0).attr('y2', H).style('stroke', 'var(--cds-chart-axis)');
+  rows.forEach((r, i) => {
+    const y = 4 + i * rowH, pos = r.ret >= 0, a = x(Math.min(0, r.ret)), b = x(Math.max(0, r.ret));
+    svg.append('text').attr('x', 0).attr('y', y + 15).text(r.name);
+    svg.append('rect').attr('x', a).attr('y', y + 5).attr('width', Math.max(2, b - a)).attr('height', 13).attr('rx', 3).style('fill', C(ACCT[r.name] ?? i));
+    svg.append('text').attr('x', pos ? b + 5 : a - 5).attr('y', y + 15).attr('text-anchor', pos ? 'start' : 'end').attr('class', 'pf-strong').style('fill', pos ? POS : NEG).text(`${sg(r.ret)}%`);
+    hover(svg.append('rect').attr('class', 'pf-hit').attr('x', 0).attr('y', y).attr('width', W).attr('height', rowH - 4).attr('rx', 6), tp, r.name, [['수익률', `${sg(r.ret)}%`], ['계좌 비중', `${r.share}%`], ['위험자산 비율', `${r.risk_in}%`]]);
+  });
+});
+// 헤더 ③ 계좌 비중
+draw(() => {
+  const { g, R, list, tp } = ring($('c_acct'), '계좌별 비중');
+  const arc = d3.arc().innerRadius(R * 0.62).outerRadius(R).padAngle(0.02).cornerRadius(3);
+  const arcs = d3.pie().sort(null).value((r) => r.share)(D.accounts);
+  hover(g.selectAll('path').data(arcs).join('path').attr('d', arc).style('fill', (d) => C(ACCT[d.data.name] ?? d.index)), tp, (d) => d.data.name,
+    (d) => [['계좌 비중', `${d.data.share}%`], ['위험자산 비율', `${d.data.risk_in}%`], ['수익률', d.data.ret == null ? '—' : `${sg(d.data.ret)}%`]]);
+  arcs.forEach((a) => { if (a.endAngle - a.startAngle < 0.45) return; const [x, y] = arc.centroid(a);
+    g.append('text').attr('x', x).attr('y', y).attr('dy', '0.35em').attr('text-anchor', 'middle').style('fill', '#fff').style('font-weight', 600).style('pointer-events', 'none').text(Math.round(a.data.share) + '%'); });
+  center(g, '4개 계좌', '합산 100%');
+  D.accounts.forEach((a, i) => li(list, C(ACCT[a.name] ?? i), `${a.name} · 위험 ${Math.round(a.risk_in)}%`, `${a.share}%`));
+});
+// 1. 섹터별 수익률
+draw(() => {
+  const box = $('c_sret'); box.replaceChildren();
+  const rows = D.sectors.filter((s) => s.ret != null).sort((a, b) => b.ret - a.ret);
+  rows.push({ sector: '합계', ret: D.ret_total, sum: true });
+  const W = box.clientWidth || 600, rowH = 32, H = rows.length * rowH + 8, L = Math.min(110, W * 0.3), pad = 56;
+  const mn = Math.min(0, d3.min(rows, (r) => r.ret)), mx = Math.max(0, d3.max(rows, (r) => r.ret));
+  const x = d3.scaleLinear().domain([mn, mx]).range([L + (mn < 0 ? pad : 0), W - pad]);
+  const svg = svgIn(box, W, H, '섹터별 수익률'); const tp = tip(box);
+  svg.append('line').attr('x1', x(0)).attr('x2', x(0)).attr('y1', 0).attr('y2', H).style('stroke', 'var(--cds-chart-axis)');
+  rows.forEach((r, i) => {
+    const y = 4 + i * rowH, pos = r.ret >= 0, a = x(Math.min(0, r.ret)), b = x(Math.max(0, r.ret));
+    if (r.sum) svg.append('line').attr('x1', 0).attr('x2', W).attr('y1', y - 3).attr('y2', y - 3).style('stroke', 'var(--color-border-line)');
+    svg.append('text').attr('x', 0).attr('y', y + 16).attr('class', r.sum ? 'pf-strong' : null).text(r.sector);
+    svg.append('rect').attr('x', a).attr('y', y + 5).attr('height', 14).attr('rx', 3).attr('width', Math.max(2, b - a)).style('fill', pos ? POS : NEG).style('opacity', r.sum ? 0.55 : 1);
+    svg.append('text').attr('x', pos ? b + 6 : a - 6).attr('y', y + 16).attr('text-anchor', pos ? 'start' : 'end').attr('class', 'pf-strong').style('fill', pos ? POS : NEG).text(`${sg(r.ret)}%`);
+    hover(svg.append('rect').attr('class', 'pf-hit').attr('x', 0).attr('y', y).attr('width', W).attr('height', rowH - 4).attr('rx', 6), tp, r.sector,
+      r.sum ? [['수익률', `${sg(r.ret)}%`]] : [['수익률', `${sg(r.ret)}%`], ['현재 비중', `${r.now}%`], ['목표 비중', `${r.target}%`]]);
+  });
+});
+// 2. 규칙
+(() => {
+  const rules = [`분기마다(${'3·6·9·12'}월 22일) 네 계좌 합산 비중을 확인합니다. 다음 점검: <b>${D.next_check || '—'}</b>`,
+    `안전자산이 <b>${lo}~${hi}%</b> 안이면 매도하지 않고, 적립금을 아래 ‘부족’ 섹터에 먼저 넣습니다.`,
+    '범위를 벗어나면 연금저축②·IRP에서 매도·매수해 목표 비중으로 되돌립니다. ISA는 의무보유라 제외합니다.',
+    `S&amp;P500이 한 달 새 <b>${D.crash_limit}%</b> 넘게 빠지면 분기 말을 기다리지 않고 바로 점검합니다. 지금 한 달 등락: <b>${D.sp500_1m == null ? '—' : sg(D.sp500_1m) + '%'}</b>`];
+  $('rules').innerHTML = rules.map((r) => `<li>${r}</li>`).join('');
+})();
+const secCol = (s) => s === '대기현금' ? MUTED : C(SEC[s] ?? 6);
+const light = (s) => s === '대기현금' || SEC[s] === 5;
+draw(() => {
+  const box = $('c_stack'); box.replaceChildren();
+  const rows = D.sectors;
+  const W = box.clientWidth || 600, bh = 38, y1 = 22, y2 = y1 + bh + 34, H = y2 + bh + 24;
+  const x = d3.scaleLinear().domain([0, 100]).range([0, W]);
+  const svg = svgIn(box, W, H, '현재 구성과 목표 구성'); const tp = tip(box);
+  const head = (y, lab, r, s, bad) => { const t = svg.append('text').attr('x', 0).attr('y', y);
+    t.append('tspan').attr('class', 'pf-strong').text(lab + '  ');
+    t.append('tspan').style('fill', RISK).style('font-weight', 600).text(`위험 ${r}%`); t.append('tspan').text(' : ');
+    t.append('tspan').style('fill', bad ? NEG : 'var(--color-fg-muted)').style('font-weight', 600).text(`안전 ${s}%`);
+    if (bad) t.append('tspan').style('fill', NEG).text(`  (허용 ${lo}~${hi}% 벗어남)`); };
+  head(14, '현재', D.risk_now, D.safe_now, D.out_band);
+  head(H - 4, '목표(A안)', 70, 30, false);
+  const bar = (y, key) => { let acc = 0; const edges = [];
+    rows.forEach((r) => { const v = r[key], x0 = x(acc); acc += v; const w = x(acc) - x0; edges.push({ s: r.sector, x: x(acc) }); if (v <= 0) return;
+      const rect = svg.append('rect').attr('x', x0 + 1).attr('y', y).attr('width', Math.max(1, w - 2)).attr('height', bh).attr('rx', 3).style('fill', secCol(r.sector));
+      const tc = light(r.sector) ? 'var(--color-fg)' : '#fff';
+      if (w > 46) { svg.append('text').attr('x', x0 + w / 2).attr('y', y + 16).attr('text-anchor', 'middle').style('fill', tc).style('pointer-events', 'none').text(SHORT[r.sector]);
+        svg.append('text').attr('x', x0 + w / 2).attr('y', y + 31).attr('text-anchor', 'middle').style('fill', tc).style('font-weight', 600).style('pointer-events', 'none').text(`${v}%`); }
+      else if (w > 22) svg.append('text').attr('x', x0 + w / 2).attr('y', y + 24).attr('text-anchor', 'middle').style('fill', tc).style('font-weight', 600).style('pointer-events', 'none').text(Math.round(v));
+      hover(rect, tp, r.sector, [['현재', `${r.now}%`], ['목표', `${r.target}%`], ['차이', `${sg(r.gap)}%p`]]); });
+    return edges; };
+  const e1 = bar(y1, 'now'), e2 = bar(y2, 'target');
+  e1.forEach((e, i) => { if (i === e1.length - 1) return; const strong = e.s === '리츠·인프라';
+    svg.append('line').attr('x1', e.x).attr('y1', y1 + bh + 2).attr('x2', e2[i].x).attr('y2', y2 - 2).style('stroke', strong ? 'var(--color-fg)' : 'var(--cds-chart-axis)').style('stroke-width', strong ? 2 : 1); });
+});
+draw(() => {
+  const box = $('c_gap'); box.replaceChildren();
+  const risk = D.sectors.filter((s) => s.group === '위험'), safe = D.sectors.filter((s) => s.group === '안전');
+  const rows = [{ sector: '위험자산', grp: true, gap: r1(D.risk_now - 70), now: D.risk_now, target: 70 }, ...risk,
+                { sector: '안전자산', grp: true, gap: r1(D.safe_now - 30), now: D.safe_now, target: 30 }, ...safe];
+  const W = box.clientWidth || 600, narrow = W < 520, L = narrow ? 84 : 120, pad = narrow ? 52 : 70, gH = 34, sH = 28, top = 22;
+  const H = top + d3.sum(rows, (r) => r.grp ? gH : sH) + 8;
+  const m = d3.max(rows, (r) => Math.abs(r.gap)) || 1;
+  const x = d3.scaleLinear().domain([-m, m]).range([L + pad, W - pad]);
+  const svg = svgIn(box, W, H, '목표 대비 차이'); const tp = tip(box);
+  svg.append('text').attr('x', x(0) - 8).attr('y', 12).attr('text-anchor', 'end').style('fill', POS).style('font-weight', 600).text('← 초과');
+  svg.append('text').attr('x', x(0) + 8).attr('y', 12).style('fill', NEG).style('font-weight', 600).text('부족 →');
+  svg.append('line').attr('x1', x(0)).attr('x2', x(0)).attr('y1', top - 4).attr('y2', H).style('stroke', 'var(--color-fg)').style('stroke-opacity', 0.35);
+  let y = top;
+  rows.forEach((r) => {
+    const rowH = r.grp ? gH : sH, bh = r.grp ? 18 : 12, cy = y + rowH / 2;
+    const need = -r.gap, cash = r.sector === '대기현금', pos = need >= 0;
+    const col = cash ? MUTED : pos ? NEG : POS;
+    const out = r.grp && D.out_band;
+    svg.append('text').attr('x', r.grp ? 0 : 10).attr('y', out ? cy - 1 : cy + 4).attr('class', r.grp ? 'pf-strong' : null).text(r.sector);
+    if (out) svg.append('text').attr('x', 0).attr('y', cy + 13).style('font-size', '11px').style('fill', 'var(--color-fg-muted)').text('허용 범위 밖');
+    const a = x(Math.min(0, need)), b = x(Math.max(0, need));
+    svg.append('rect').attr('x', a).attr('y', cy - bh / 2).attr('width', Math.max(2, b - a)).attr('height', bh).attr('rx', 3).style('fill', col).style('opacity', r.grp || cash ? 1 : 0.7);
+    svg.append('text').attr('x', pos ? b + 6 : a - 6).attr('y', cy + 4).attr('text-anchor', pos ? 'start' : 'end').attr('class', 'pf-strong').style('fill', cash ? 'var(--color-fg-muted)' : col).text(`${Math.abs(r.gap)}%p`);
+    const pairs = [['현재', `${r.now}%`], ['목표', `${r.target}%`], [pos ? '부족' : '초과', `${Math.abs(r.gap)}%p`]];
+    if (cash) pairs.push(['비고', '분할매수 대기분']);
+    hover(svg.append('rect').attr('class', 'pf-hit').attr('x', 0).attr('y', y + 1).attr('width', W).attr('height', rowH - 2).attr('rx', 6), tp, r.sector, pairs);
+    y += rowH;
+  });
+});
+// 3. 글라이드패스
+const G = D.glide, P = D.projection, first = P[0], last = P[P.length - 1];
+$('g_lab').textContent = `${G.pension}년(65세) 연금 개시까지`;
+$('g_hero').innerHTML = `
+  <div><div class="pf-lab">지금 ~ ${G.start - 1}년</div><div class="pf-hero-num"><span style="color:${RISK}">${first.risk}</span><small> : </small><span class="pf-c-safe">${100 - first.risk}</span></div><div class="pf-hero-sub">위험 : 안전 (%) · A안 그대로 유지</div></div>
+  <div><div class="pf-lab">${G.start} ~ 2047년 · 위험자산 비중 축소</div><div class="pf-hero-num"><span style="color:${RISK}">−${G.step}</span><small>%p / 년</small></div><div class="pf-hero-sub">매년 주식 비중 ${G.step}%p ↓, 국고채·금 비중 ↑ (수익률 아님)</div></div>
+  <div><div class="pf-lab">연금 개시 ${G.pension}년 (65세)</div><div class="pf-hero-num"><span style="color:${RISK}">${last.risk}</span><small> : </small><span class="pf-c-safe">${100 - last.risk}</span></div><div class="pf-hero-sub">예상 자산 = 누적 원금의 <b>×${last.x50}</b></div></div>`;
+const bt = D.backtest;
+$('g_stats').innerHTML = [['연평균 수익률', `+${bt.cagr}%`, ''], ['연 변동성', `${bt.vol}%`, ''], ['최대 낙폭', `${bt.mdd}%`, 'pf-neg'], ['최악의 해', `${bt.worst}%`, 'pf-neg'], ['최고의 해', `+${bt.best}%`, '']]
+  .map(([k, v, c]) => `<div class="pf-stat"><div class="pf-lab">${k}</div><div class="v ${c}">${v}</div></div>`).join('');
+draw(() => {
+  const box = $('c_proj'); box.replaceChildren();
+  const W = box.clientWidth || 600, H = W < 520 ? 270 : 320, m = { t: 28, r: 46, b: 24, l: 40 };
+  const x = d3.scaleLinear().domain(d3.extent(P, (r) => r.year)).range([m.l, W - m.r]);
+  const y = d3.scaleLinear().domain([0, d3.max(P, (r) => r.x90)]).nice().range([H - m.b, m.t]);
+  const svg = svgIn(box, W, H, '누적 원금 대비 예상 자산 배수'); const tp = tip(box);
+  const [y0, y1] = x.domain(), n = W < 520;
+  [[y0, G.start, n ? '70:30 유지' : '위험 70 : 안전 30 유지', 0], [G.start, 2048, n ? '축소' : `위험 비중 매년 ${G.step}%p 축소`, 0.04], [2048, y1, n ? '50:50' : '50 : 50', 0.08]].forEach(([a, b, t, op]) => {
+    svg.append('rect').attr('x', x(a)).attr('y', m.t - 22).attr('width', x(b) - x(a)).attr('height', H - m.b - m.t + 22).style('fill', 'var(--color-fg)').style('opacity', op);
+    svg.append('text').attr('x', (x(a) + x(b)) / 2).attr('y', m.t - 8).attr('text-anchor', 'middle').attr('class', 'pf-strong').text(t); });
+  svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(n ? 3 : 6).tickFormat(d3.format('d')).tickSize(0).tickPadding(8));
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat((v) => v === 0 ? '0' : '×' + v).tickSize(-(W - m.l - m.r)).tickPadding(6));
+  svg.append('path').datum(P).style('fill', RISK).style('opacity', 0.16).attr('d', d3.area().x((r) => x(r.year)).y0((r) => y(r.x10)).y1((r) => y(r.x90)));
+  for (const k of ['x10', 'x90']) svg.append('path').datum(P).style('fill', 'none').style('stroke', RISK).style('opacity', 0.45).attr('d', d3.line().x((r) => x(r.year)).y((r) => y(r[k])));
+  svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(1)).attr('y2', y(1)).style('stroke', 'var(--color-fg-muted)').style('stroke-width', 1.5).style('stroke-dasharray', '4 4');
+  svg.append('path').datum(P).style('fill', 'none').style('stroke', RISK).style('stroke-width', 2.5).attr('d', d3.line().x((r) => x(r.year)).y((r) => y(r.x50)));
+  svg.append('circle').attr('cx', x(last.year)).attr('cy', y(last.x50)).attr('r', 4).style('fill', RISK);
+  svg.append('text').attr('x', x(last.year) + 6).attr('y', y(last.x50) + 4).attr('class', 'pf-strong').style('fill', RISK).text('×' + last.x50);
+  svg.append('text').attr('x', x(last.year) + 6).attr('y', y(last.x90) + 4).text('×' + last.x90);
+  svg.append('text').attr('x', x(last.year) + 6).attr('y', y(last.x10) + 4).text('×' + last.x10);
+  svg.append('text').attr('x', x(last.year) + 6).attr('y', y(1) + 4).text('원금');
+  const guide = svg.append('line').attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-axis)').attr('visibility', 'hidden');
+  svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.l - m.r).attr('height', H - m.t - m.b).style('fill', 'transparent')
+    .on('pointermove', (e) => { const yr = Math.round(x.invert(d3.pointer(e)[0])), r = P.find((d) => d.year === yr); if (!r) return;
+      guide.attr('x1', x(yr)).attr('x2', x(yr)).attr('visibility', 'visible');
+      tp.show(e, `${r.year}년 (${r.age}세)`, [['상위 10%', `원금 ×${r.x90}`], ['예상값', `원금 ×${r.x50}`], ['하위 10%', `원금 ×${r.x10}`], ['위험 : 안전', `${r.risk} : ${r1(100 - r.risk)}`]]); })
+    .on('pointerleave', () => { guide.attr('visibility', 'hidden'); tp.hide(); });
+});
+draw(() => {
+  const box = $('c_weight'); box.replaceChildren();
+  const keys = ['w_sp500', 'w_usdiv', 'w_krdiv', 'w_reits', 'w_bond', 'w_gold'], names = ['미국 대형주', '미국 배당주', '국내 고배당주', '리츠·인프라', '국내 채권', '금'];
+  const W = box.clientWidth || 400, H = 330, m = { t: 22, r: 12, b: 24, l: 40 };
+  const x = d3.scaleLinear().domain(d3.extent(P, (r) => r.year)).range([m.l, W - m.r]);
+  const y = d3.scaleLinear().domain([0, 100]).range([H - m.b, m.t]);
+  const svg = svgIn(box, W, H, '연도별 위험자산과 안전자산 비중');
+  svg.append('path').datum(P).style('fill', RISK).style('opacity', 0.9).attr('d', d3.area().x((d) => x(d.year)).y0(y(0)).y1((d) => y(d.risk)));
+  svg.append('path').datum(P).style('fill', SAFE).style('opacity', 0.35).attr('d', d3.area().x((d) => x(d.year)).y0((d) => y(d.risk)).y1(y(100)));
+  svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(W < 380 ? 3 : 5).tickFormat(d3.format('d')).tickSize(0).tickPadding(8));
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues([0, 50, 100]).tickFormat((d) => d + '%').tickSize(0).tickPadding(6));
+  const lab = (xx, yy, an, t, f) => svg.append('text').attr('x', xx).attr('y', yy).attr('text-anchor', an).style('fill', f).style('font-size', '15px').style('font-weight', 600).style('pointer-events', 'none').text(t);
+  lab(x(first.year) + 8, y(first.risk / 2) + 5, 'start', `위험 ${first.risk}%`, '#fff'); lab(x(last.year) - 8, y(last.risk / 2) + 5, 'end', `${last.risk}%`, '#fff');
+  lab(x(first.year) + 8, y((100 + first.risk) / 2) + 5, 'start', `안전 ${100 - first.risk}%`, 'var(--color-fg)'); lab(x(last.year) - 8, y((100 + last.risk) / 2) + 5, 'end', `${100 - last.risk}%`, 'var(--color-fg)');
+  for (const [yr, t] of W < 420 ? [[G.start, String(G.start)], [2048, '2048']] : [[G.start, `${G.start} 비중 축소 시작`], [2048, '2048 50:50']]) {
+    svg.append('line').attr('x1', x(yr)).attr('x2', x(yr)).attr('y1', m.t - 4).attr('y2', H - m.b).style('stroke', 'var(--color-fg)').style('stroke-dasharray', '3 3').style('opacity', 0.5);
+    svg.append('text').attr('x', x(yr)).attr('y', m.t - 8).attr('text-anchor', yr === 2048 ? 'end' : 'middle').text(t); }
+  const tp = tip(box);
+  const guide = svg.append('line').attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--color-fg)').attr('visibility', 'hidden');
+  svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.l - m.r).attr('height', H - m.t - m.b).style('fill', 'transparent')
+    .on('pointermove', (e) => { const yr = Math.round(x.invert(d3.pointer(e)[0])), r = P.find((d) => d.year === yr); if (!r) return;
+      guide.attr('x1', x(yr)).attr('x2', x(yr)).attr('visibility', 'visible');
+      tp.show(e, `${r.year}년 (${r.age}세)`, [['위험자산', `${r.risk}%`], ['안전자산', `${r1(100 - r.risk)}%`], ...keys.map((k, i) => ['· ' + names[i], `${r.w[k]}%`])]); })
+    .on('pointerleave', () => { guide.attr('visibility', 'hidden'); tp.hide(); });
+});
+(() => {
+  const pick = new Set([2027, 2030, 2035, 2040, 2044, 2048, 2052]);
+  $('t_mile').innerHTML = P.filter((r) => pick.has(r.year)).map((r) => `<tr${r.year === G.pension ? ' class="pf-goal"' : ''}>
+    <td><b>${r.year}</b><span class="pf-age"> ${r.age}세</span></td>
+    <td><span class="pf-mbar"><i style="width:${r.risk}%;background:${RISK}"></i><i style="width:${100 - r.risk}%;background:${SAFE};opacity:.45"></i></span><span class="pf-mtxt">${r.risk} : ${r1(100 - r.risk)}</span></td>
+    <td class="n pf-val" style="color:${RISK}">×${r.x50}</td><td class="n pf-range">×${r.x10} ~ ×${r.x90}</td></tr>`).join('');
+})();
+const runAll = () => draws.forEach((f) => { try { f(); } catch (e) { console.error(e); } });
+runAll();
+let w = innerWidth; addEventListener('resize', () => { if (Math.abs(innerWidth - w) > 20) { w = innerWidth; runAll(); } });
+})();
+</script>
+</body></html>
