@@ -1,8 +1,8 @@
 {
- "date": "2026-12-21",
- "asof": "2026-12-18",
- "risk_now": 63.4,
- "safe_now": 36.6,
+ "date": "2026-12-22",
+ "asof": "2026-12-21",
+ "risk_now": 63.8,
+ "safe_now": 36.2,
  "risk_goal": 70.0,
  "risk_target_plan": 70.0,
  "band": [
@@ -11,10 +11,10 @@
  ],
  "out_band": true,
  "status": "범위 안",
- "risk_after": 71.9,
- "ret_total": 10.5,
- "ret_day": 0.8,
- "sp500_1m": -0.3,
+ "risk_after": 72.3,
+ "ret_total": 11.7,
+ "ret_day": 1.1,
+ "sp500_1m": 6.3,
  "crash": false,
  "crash_limit": 15.0,
  "check_month": true,
@@ -30,26 +30,26 @@
   {
    "sector": "미국 대형주",
    "group": "위험",
-   "now": 45.8,
+   "now": 46.2,
    "target": 41,
-   "gap": 4.8,
-   "ret": 33.3
+   "gap": 5.2,
+   "ret": 35.7
   },
   {
    "sector": "미국 배당주",
    "group": "위험",
-   "now": 5.8,
+   "now": 5.7,
    "target": 12,
-   "gap": -6.2,
-   "ret": -2.5
+   "gap": -6.3,
+   "ret": -2.1
   },
   {
    "sector": "국내 고배당주",
    "group": "위험",
-   "now": 10.4,
+   "now": 10.5,
    "target": 13,
-   "gap": -2.6,
-   "ret": -15.0
+   "gap": -2.5,
+   "ret": -13.3
   },
   {
    "sector": "리츠·인프라",
@@ -57,15 +57,15 @@
    "now": 1.4,
    "target": 4,
    "gap": -2.6,
-   "ret": -1.5
+   "ret": -1.3
   },
   {
    "sector": "국내 채권",
    "group": "안전",
-   "now": 17.6,
+   "now": 17.5,
    "target": 25,
-   "gap": -7.4,
-   "ret": 0.6
+   "gap": -7.5,
+   "ret": 0.7
   },
   {
    "sector": "금",
@@ -73,41 +73,41 @@
    "now": 1.4,
    "target": 5,
    "gap": -3.6,
-   "ret": -1.2
+   "ret": -2.8
   },
   {
    "sector": "대기현금",
    "group": "안전",
-   "now": 17.5,
+   "now": 17.3,
    "target": 0,
-   "gap": 17.5,
+   "gap": 17.3,
    "ret": null
   }
  ],
  "accounts": [
   {
    "name": "ISA",
-   "share": 10.4,
+   "share": 10.5,
    "risk_in": 100.0,
-   "ret": -15.0
+   "ret": -13.3
   },
   {
    "name": "연금저축①",
-   "share": 45.8,
+   "share": 46.2,
    "risk_in": 100.0,
-   "ret": 33.3
+   "ret": 35.7
   },
   {
    "name": "연금저축②",
-   "share": 43.4,
-   "risk_in": 16.3,
-   "ret": -0.3
+   "share": 43.0,
+   "risk_in": 16.4,
+   "ret": -0.2
   },
   {
    "name": "IRP",
    "share": 0.3,
-   "risk_in": 36.2,
-   "ret": -0.8
+   "risk_in": 36.3,
+   "ret": -0.5
   }
  ],
  "projection": [
