@@ -1,8 +1,8 @@
 {
- "date": "2026-12-24",
- "asof": "2026-12-23",
- "risk_now": 64.0,
- "safe_now": 36.0,
+ "date": "2026-12-25",
+ "asof": "2026-12-24",
+ "risk_now": 64.1,
+ "safe_now": 35.9,
  "risk_goal": 70.0,
  "risk_target_plan": 70.0,
  "band": [
@@ -11,10 +11,10 @@
  ],
  "out_band": true,
  "status": "범위 안",
- "risk_after": 72.3,
- "ret_total": 12.2,
- "ret_day": 0.0,
- "sp500_1m": 2.0,
+ "risk_after": 72.4,
+ "ret_total": 12.9,
+ "ret_day": 0.6,
+ "sp500_1m": 3.2,
  "crash": false,
  "crash_limit": 15.0,
  "check_month": true,
@@ -30,10 +30,10 @@
   {
    "sector": "미국 대형주",
    "group": "위험",
-   "now": 46.0,
+   "now": 46.2,
    "target": 41,
-   "gap": 5.0,
-   "ret": 35.9
+   "gap": 5.2,
+   "ret": 37.2
   },
   {
    "sector": "미국 배당주",
@@ -41,7 +41,7 @@
    "now": 5.8,
    "target": 12,
    "gap": -6.2,
-   "ret": -0.9
+   "ret": -0.4
   },
   {
    "sector": "국내 고배당주",
@@ -49,7 +49,7 @@
    "now": 10.7,
    "target": 13,
    "gap": -2.3,
-   "ret": -11.0
+   "ret": -10.7
   },
   {
    "sector": "리츠·인프라",
@@ -57,7 +57,7 @@
    "now": 1.4,
    "target": 4,
    "gap": -2.6,
-   "ret": -0.3
+   "ret": 0.3
   },
   {
    "sector": "국내 채권",
@@ -65,7 +65,7 @@
    "now": 17.4,
    "target": 25,
    "gap": -7.6,
-   "ret": 0.9
+   "ret": 1.2
   },
   {
    "sector": "금",
@@ -73,14 +73,14 @@
    "now": 1.4,
    "target": 5,
    "gap": -3.6,
-   "ret": -3.6
+   "ret": -2.3
   },
   {
    "sector": "대기현금",
    "group": "안전",
-   "now": 17.2,
+   "now": 17.1,
    "target": 0,
-   "gap": 17.2,
+   "gap": 17.1,
    "ret": null
   }
  ],
@@ -89,25 +89,25 @@
    "name": "ISA",
    "share": 10.7,
    "risk_in": 100.0,
-   "ret": -11.0
+   "ret": -10.7
   },
   {
    "name": "연금저축①",
-   "share": 46.0,
+   "share": 46.2,
    "risk_in": 100.0,
-   "ret": 35.9
+   "ret": 37.2
   },
   {
    "name": "연금저축②",
-   "share": 42.9,
-   "risk_in": 16.5,
-   "ret": 0.2
+   "share": 42.8,
+   "risk_in": 16.6,
+   "ret": 0.6
   },
   {
    "name": "IRP",
    "share": 0.3,
-   "risk_in": 36.5,
-   "ret": 0.1
+   "risk_in": 36.6,
+   "ret": 0.5
   }
  ],
  "projection": [
