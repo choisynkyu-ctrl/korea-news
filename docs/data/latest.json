@@ -1,95 +1,94 @@
 {
-  "headline_of_day": "성탄절 연휴 동안 조희대 대법원장 탄핵소추를 둘러싼 여야 정치권의 대립과 대학가의 규탄 운동이 이어졌다.",
+  "headline_of_day": "성탄 연휴 후 맞이한 주말, 폭설 피해와 정치권의 탄핵 대치 및 공공기관 이전 공방이 이어졌습니다.",
   "market_headline": "주말·휴일로 새 거래가 없습니다. 시장 숫자는 12/24 종가 기준입니다.",
   "market_comment": [],
   "stories": [
     {
       "rank": 1,
       "category": "정치",
-      "title": "여야 대법원장 탄핵 대치 속 대학가 규탄 확산",
-      "summary": "조희대 대법원장 탄핵소추안을 둘러싸고 여야의 극한 대치가 이어지는 가운데 전국 대학가에서 탄핵 규탄 성명과 총궐기가 이어지고 있다. 국회 탄핵소추단은 헌법재판소에 주 2~3회 집중심리를 요청하며 속도전을 주문했다.",
-      "why_it_matters": "사법부 수장 탄핵이라는 초유의 사태가 정국 전반의 향방과 입법부·사법부 갈등을 결정할 핵심 변수이기 때문입니다.",
+      "title": "이재명 대통령 “기득권 반발 있어도 공공기관 이전 등 약속 지킬 것”",
+      "summary": "이재명 대통령은 2차 공공기관 지방 이전 등 정책 추진 과정에서의 반발에 대해 국민과의 약속인 만큼 반드시 해내겠다고 강조했습니다. 한편 과거 여당의 춘천 이전 공약을 언급하며 야권의 세종 이전 반대를 비판했습니다.",
+      "why_it_matters": "정부의 핵심 국정과제인 공공기관 지방 이전 추진을 둘러싸고 정치권과 노동계의 갈등이 전방위로 확산하고 있습니다.",
       "related": [],
       "sources": [
         {
-          "name": "동아일보",
-          "title": "曺탄핵 역풍에… ‘헌재의 시간’ 서두르는 與",
-          "link": "https://www.donga.com/news/Politics/article/all/20261226/135268347/2"
+          "name": "한겨레",
+          "title": "이 대통령, 한은 이전 반발 속 “비난하고 반발해도 해야 할 일 꼭 해내야”",
+          "link": "https://www.hani.co.kr/arti/politics/bluehouse/1293765.html"
         },
         {
-          "name": "매일경제",
-          "title": "성탄절 연휴에도 대학가 ‘탄핵 규탄’ 지속",
-          "link": "https://www.mk.co.kr/news/society/12243127"
+          "name": "동아일보",
+          "title": "李 “비난하고 반발해도 해야할 일은 꼭 해내야 한다”",
+          "link": "https://www.donga.com/news/Politics/article/all/20261227/135269749/2"
         },
         {
           "name": "SBS",
-          "title": "장동혁 도보투쟁· 당은 시민문화제…'조희대 탄핵반대' 연휴 총력전",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910270"
+          "title": "이 대통령 \"한은, 춘천은 되고 세종은 안 되는 이유 궁금\"…국민의힘에 공개질의",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910499"
         },
         {
-          "name": "조선일보",
-          "title": "\"진리가 너희를 자유케 하리라\" 연세대 졸업생들, 대법원장 탄핵 규탄 성명",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa3VsRDhUX3lmc0QxX0RrNXJDVW8tNXZwUUJuMHBJWjJvLV9DcklNMVZMNHBPZVNBUGRfelY2cHRTZmFrX09pZFk3TEhxVHFZTTRCcDdSNEszSWg0WVJrTHd3QTkzbl8xeWVURzVPeDBmSjE4aHVMXzRDNWNFSTJmRnFiZkV5LXdxbS01alktQWY?oc=5"
+          "name": "JTBC",
+          "title": "\"춘천 되고 세종 왜 안 되나\"…'4년 전 국힘 공약' 꺼내 반문",
+          "link": "https://news.jtbc.co.kr/article/NB12334935"
         }
       ],
-      "llm_rank": 1,
+      "llm_rank": 4,
       "outlets": 4,
-      "score": 0.84
+      "score": 0.711
     },
     {
       "rank": 2,
-      "category": "사회",
-      "title": "성탄절 전남 장흥 주택 화재로 세 남매 사망",
-      "summary": "성탄절 전남 장흥군의 한 주택에서 불이 나 집에 있던 11살, 8살, 7살 삼남매가 숨지는 안타까운 사고가 발생했다. 경찰과 소방당국은 정확한 화재 원인과 확산 경로를 파악하기 위해 합동 감식에 착수했다.",
-      "why_it_matters": "연말 연휴 발생한 대형 인명 피해로 사회적 안전망과 화재 예방 경각심을 크게 높이고 있습니다.",
-      "related": [],
+      "category": "산업/기업",
+      "title": "SK하이닉스, 7세대 HBM4E 양산 개시... AI 메모리 초격차",
+      "summary": "SK하이닉스가 7세대 고대역폭메모리인 HBM4E 제품 개발을 완료하고 8단 첫 양산에 돌입했습니다. 차세대 인공지능(AI) 메모리 시장에서 주도권을 잡기 위한 경쟁이 더욱 치열해질 전망입니다.",
+      "why_it_matters": "국내 반도체 대장주의 실적과 직결되며 증시 전반의 AI 투자 심리에 큰 영향을 미칩니다.",
+      "related": [
+        "SK하이닉스",
+        "반도체"
+      ],
       "sources": [
         {
-          "name": "경향신문",
-          "title": "‘성탄절 화재 참변’ 삼남매 임시분향소 마련···영정 대신 생전 사진",
-          "link": "https://www.khan.co.kr/article/202612252057001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+          "name": "연합뉴스",
+          "title": "SK하이닉스, 7세대 HBM4E 개발 완료…8단 첫 양산 개시(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261227012800003"
         },
         {
-          "name": "매일경제",
-          "title": "성탄절 11·8·7 세남매 삼킨 화마…경찰·소방 합동감식 착수",
-          "link": "https://www.mk.co.kr/news/society/12243130"
+          "name": "조선일보",
+          "title": "SK하이닉스, 7세대 HBM4E 양산 개시...차세대 AI 메모리 경쟁 격화",
+          "link": "https://www.chosun.com/economy/tech_it/2026/12/27/TJMUV56KDVAGXKGUDPE32K5ERU/"
         },
         {
-          "name": "한국일보",
-          "title": "성탄절 화재로 숨진 장흥 삼남매… 부모 장 보러 간 사이 장애인 가정 참변",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Td25FbGxNT2Q3YTZhc0VubU1FZWs3Zk5CVFRLUDlUcjdoVTRBZXdSRG5lZVBqdGlHenl5TzI0U0hGVHc0UjVTanNUNEtDQnRzbF90YnNuMDhiejNud3B0Z2I3Z1AxeGVPOG00amN30gFzQVVfeXFMT0tZVkg3WGtwZnRPNTkwN2N2b1oxcVJtcVVtWjNxR0dJMkVFQV9sRkZkWFlDdlhlWlhDU1NkWmc3bEJDY0xIMTRwT09iRURLLWd6dHNzaEVLNHFkYURYNVN6NXZMR01sNEo4Q3hYamNpeFpFNA?oc=5"
+          "name": "연합인포맥스",
+          "title": "SK하이닉스, 'HBM4E' 양산 개시",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OSnI5MDgwQ2RmdV9ralRDdWNVVWNoV25CQ2FZLWYtdmJuNXdoZDhlQXp5aHh2dkVfUF94UmpUUEJYZ25ybjZIYzlJTzhRekpMVzYzRURGNUlJVDYwend0UzFpc3NnbVp5ajBpTFE3YVo?oc=5"
         }
       ],
-      "llm_rank": 3,
-      "outlets": 3,
-      "score": 0.674
+      "llm_rank": 1,
+      "outlets": 2,
+      "score": 0.68
     },
     {
       "rank": 3,
-      "category": "산업/기업",
-      "title": "미국 대중 AI 반도체 수출 통제 법안 서명 임박",
-      "summary": "도널드 트럼프 미국 대통령이 의회를 통과한 대중국 인공지능(AI) 반도체 수출 통제 강화 법안에 서명하겠다는 입장을 밝혔다. 이에 따라 미중 간 기술 패권 경쟁과 공급망 불확실성이 다시 고조되고 있다.",
-      "why_it_matters": "글로벌 반도체 공급망과 국내 IT·소부장 기업들의 대중 수출 전략에 직접적인 타격을 줄 수 있기 때문입니다.",
-      "related": [
-        "반도체",
-        "삼성전자",
-        "SK하이닉스"
-      ],
+      "category": "정치",
+      "title": "조희대 대법원장 탄핵심판 29일 첫 준비기일… 여야 대치 격화",
+      "summary": "조희대 대법원장 탄핵심판 절차가 본격화되면서 29일 첫 변론준비기일이 열립니다. 국회 탄핵소추단은 업무추진비 증가 등 비위 의혹을 제기하며 공세를 높이고 있고, 야권은 총력 저지 투에 나섰습니다.",
+      "why_it_matters": "삼권분립과 사법부 독립을 둘러싼 정국 갈등이 최고조에 달하며 향후 정국 운영의 최대 분수령이 됩니다.",
+      "related": [],
       "sources": [
         {
           "name": "동아일보",
-          "title": "반도체 죄는 美, 희토류 쥔 中… 무역휴전 살얼음",
-          "link": "https://www.donga.com/news/Inter/article/all/20261226/135268349/2"
+          "title": "조희대 탄핵심판 이번 주 본격 시작…29일 첫 변론준비기일",
+          "link": "https://www.donga.com/news/Society/article/all/20261227/135269446/1"
         },
         {
-          "name": "미주중앙일보",
-          "title": "\"美 칩수출통제법, 中과의 AI 기술 격차 2개월 더 벌릴 것\"",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SRFBEbUloM3N5dm9UcVoyZkNUS1BQTEdxaVZyR3puZkRHQVItR3RrU0NFcmFIbE1DSXBjZWx3OFMwRFhlUXlRamdEaVpfZzhzNmFiNjRLNG1FeWJXUEZJM1VR?oc=5"
+          "name": "JTBC",
+          "title": "'1년에 10억' 비위 의혹 겨냥한 소추단…\"파면 사유 충분\"",
+          "link": "https://news.jtbc.co.kr/article/NB12334945"
         },
         {
-          "name": "YTN",
-          "title": "NYT \"미 칩 수출통제법, 중국과의 AI 기술 격차 2개월 더 벌릴 것\"",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJZWJQQzVMTDFZMFVmWEhSMjZfY2Y0WDcxaGlfeDNVemF6SjBmOUQzdlpLOTVxQVdtcVlqall3RGlFRHNEY0c2cV9vQ1pUSVV1UVlaVjN5UlM3MVBXRXc?oc=5"
+          "name": "JTBC",
+          "title": "국회 탄핵소추단 \"조희대 업무추진비 30배 증가\"…헌재에 사실조회 등 24건 신청",
+          "link": "https://news.jtbc.co.kr/article/NB12334930"
         }
       ],
       "llm_rank": 2,
@@ -98,114 +97,92 @@
     },
     {
       "rank": 4,
-      "category": "사회",
-      "title": "서울 체감온도 영하 20도…전국 올겨울 최강 한파",
-      "summary": "서울의 아침 기온이 영하 13도, 체감온도는 영하 20도 아래로 떨어지는 등 전국 대부분 지역에 강력한 한파특보가 발효됐다. 충남, 호남, 제주 등지에는 많은 눈이 내려 대설특보가 이어졌다.",
-      "why_it_matters": "매서운 추위와 폭설로 인해 교통 혼잡, 항공편 결항 및 농어촌 시설 피해 등이 우려되기 때문입니다.",
+      "category": "정치",
+      "title": "대학가·청소년까지 ‘조희대 탄핵 규탄’ 릴레이 집회",
+      "summary": "전국 대학가에 이어 중·고교생 청소년들까지 서울 여의도 국회 앞에서 조희대 대법원장 탄핵소추를 규탄하는 '교복 행진'과 집회를 열었습니다. 정치권에서는 이를 두고 여야 간 공방이 거세지고 있습니다.",
+      "why_it_matters": "탄핵 정국을 향한 청년·청소년 세대의 적극적인 정치 참여가 여론의 향방을 가르는 주요 변수로 떠올랐습니다.",
       "related": [],
       "sources": [
         {
-          "name": "한겨레",
-          "title": "오늘 최저 영하 15도 ‘강추위’…충남·호남·제주엔 ‘큰 눈’ 소식",
-          "link": "https://www.hani.co.kr/arti/society/environment/1293741.html"
+          "name": "경향신문",
+          "title": "디지스트 학생총회, 조희대 탄핵소추 규탄안 가결···투표자 91.4% 찬성",
+          "link": "https://www.khan.co.kr/article/202612270854001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
         },
         {
           "name": "경향신문",
-          "title": "서울 체감 영하 20도 ‘꽁꽁’…올겨울 최강 한파, 내일까지",
-          "link": "https://www.khan.co.kr/article/202612260934001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+          "title": "중·고교생도 ‘조희대 탄핵 규탄’ 교복행진…1600여명 참석 의사",
+          "link": "https://www.khan.co.kr/article/202612261715001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
         },
         {
           "name": "동아일보",
-          "title": "한라산에 13.2㎝ 폭설…산간도로·한라산 탐방로 ‘전면통제’",
-          "link": "https://www.donga.com/news/Society/article/all/20261226/135268673/1"
+          "title": "경찰, ‘曺 탄핵 반대’ 중고생 교복행진에 기동대 200여 명 배치",
+          "link": "https://www.donga.com/news/Society/article/all/20261227/135269841/1"
         },
         {
-          "name": "조선일보",
-          "title": "영하 16도 강추위, 내일까지 전국 덮친다",
-          "link": "https://www.chosun.com/national/welfare-medical/2026/12/26/WH5YQ5UNRBGKHPL67JNC6V73QE/"
-        },
-        {
-          "name": "매일경제",
-          "title": "“冬 장군 납시요”…서울 체감 영하 20도",
-          "link": "https://www.mk.co.kr/news/society/12243116"
-        },
-        {
-          "name": "JTBC",
-          "title": "[뉴스룸 오프닝] 올겨울 '최강 한파' / 주택화재 '3남매' 비극 / '지만원 옹호' 현수막",
-          "link": "https://news.jtbc.co.kr/article/NB12334864"
+          "name": "동아일보",
+          "title": "체감온도 영하 20도 한파 속…동국대, 탄핵 규탄안 97.5% 결의",
+          "link": "https://www.donga.com/news/Society/article/all/20261227/135269674/2"
         }
       ],
-      "llm_rank": 11,
-      "outlets": 6,
-      "score": 0.571
+      "llm_rank": 3,
+      "outlets": 2,
+      "score": 0.594
     },
     {
       "rank": 5,
-      "category": "IT/과학",
-      "title": "관세청 여행자 세관신고 웹 해킹…86만명 유출",
-      "summary": "관세청의 여행자 세관신고 웹사이트가 인공지능(AI)을 활용한 해킹 공격을 받아 86만 명에 달하는 이름과 여권번호 등 개인정보가 유출된 것으로 추정됐다. 관계 당국은 정확한 유출 규모와 경위를 조사 중이다.",
-      "why_it_matters": "공공 기관 웹사이트의 보안 허점이 대규모 개인정보 유출로 이어져 사이버 보안 강화가 시급하기 때문입니다.",
+      "category": "사회",
+      "title": "전북 서해안·제주 산간에 폭설… 교통 차질 및 피해 잇따라",
+      "summary": "성탄절 연휴 동안 전북 고창 41.5㎝, 제주 산간 23㎝가 넘는 폭설이 쏟아졌습니다. 이로 인해 눈길 교통사고와 차량 고립이 잇따르고 항공기 및 여객선 운항에 차질이 빚어졌습니다.",
+      "why_it_matters": "기습적인 폭설로 인해 연말 귀경객과 지역 주민들이 큰 불편을 겪었으며 철저한 안전 관리와 제설 대책이 요구됩니다.",
       "related": [],
       "sources": [
         {
           "name": "연합뉴스",
-          "title": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261225038052002"
+          "title": "전남광주 연휴 마지막 날도 눈…교통 차질·안전사고 이어져(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261227007751054"
         },
         {
           "name": "연합뉴스",
-          "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정",
-          "link": "https://www.yna.co.kr/view/AKR20261225038051002"
+          "title": "고창 41.5㎝ 등 전북 서해안 폭설…눈길 고립·교통사고 잇따라",
+          "link": "https://www.yna.co.kr/view/AKR20261227017300055"
         },
         {
-          "name": "연합뉴스",
-          "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
-          "link": "https://www.yna.co.kr/view/AKR20261225038000002"
-        }
-      ],
-      "llm_rank": 4,
-      "outlets": 1,
-      "score": 0.471
-    },
-    {
-      "rank": 6,
-      "category": "부동산",
-      "title": "서울 잠실 등 고가 아파트가 중심 매매가 하락세",
-      "summary": "서울 송파구 등 주요 고가 아파트 단지를 중심으로 매매가격 하락세가 뚜렷해지고 있다. 매도 물량이 늘어나고 매수세가 위축되면서 연말 주택 시장의 관망세가 깊어지는 모습이다.",
-      "why_it_matters": "수도권 핵심지의 집값 조정 압력이 전체 주택 시장으로 확산할지 가늠할 수 있는 지표이기 때문입니다.",
-      "related": [],
-      "sources": [
-        {
-          "name": "매일경제",
-          "title": "“32억이 27억 됐다”…잠실 대단지 집값 하락 ‘속수무책’",
-          "link": "https://www.mk.co.kr/news/realestate/12243129"
+          "name": "경향신문",
+          "title": "제주 산지 20㎝ 넘는 눈···한라산 탐방로 통제·국내선 26편 결항",
+          "link": "https://www.khan.co.kr/article/202612270920001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
         },
         {
-          "name": "JTBC",
-          "title": "매도 늘고, 매수 줄고…서울 아파트 수급지수 100.9",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWUnZSc3ZoTDhhZUNOWW1xZktNN3B0cnFLMUJJYnA4T2FianlmYmRzeEVqWTQzUWFYcXg1RUg3WW5NSzVmenpXT2lhcmJlTnNmR0dkeA?oc=5"
+          "name": "동아일보",
+          "title": "한라산에 하루 새 23.6㎝ 폭설…산간도로 3곳 전면 통제",
+          "link": "https://www.donga.com/news/Society/article/all/20261227/135269567/1"
         }
       ],
       "llm_rank": 6,
-      "outlets": 2,
-      "score": 0.466
+      "outlets": 3,
+      "score": 0.546
     },
     {
-      "rank": 7,
-      "category": "경제/정책",
-      "title": "예대금리차 역대 최저 수준 하락…은행권 실적 우려",
-      "summary": "금리 상승과 금융당국의 압박 속에서 시중은행의 예대금리 차이가 큰 폭으로 줄어들고 연체율이 상승하는 등 수익성 악화 우려가 커지고 있다. 은행권은 마진 축소와 건전성 관리를 동시에 고민해야 하는 상황이다.",
-      "why_it_matters": "국내 은행들의 이자 수익 중심 비즈니스 모델에 제동이 걸리며 금융주 전반의 투자 심리에 영향을 주기 때문입니다.",
-      "related": [
-        "KB금융",
-        "신한지주",
-        "하나금융지주"
-      ],
+      "rank": 6,
+      "category": "정치",
+      "title": "국민의힘 장동혁 대표 도보 투쟁… ‘일몰법 필리버스터’ 충돌",
+      "summary": "국민의힘 장동혁 대표가 조희대 대법원장 탄핵 반대 도보 투쟁을 이어가는 가운데, 여야는 청년고용촉진법 등 연내 일몰되는 주요 법안의 필리버스터 대치를 앞두고 거칠게 공방을 벌였습니다.",
+      "why_it_matters": "연말 국회에서 민생·입법 과제를 두고 여야의 강경 대치가 지속되면서 주요 법안 처리가 난항을 겪고 있습니다.",
+      "related": [],
       "sources": [
         {
-          "name": "매일경제",
-          "title": "“이자 장사 쏠쏠했는데”…금리 상승에 마진 줄고 연체 늘자 은행권 한숨",
-          "link": "https://www.mk.co.kr/news/economy/12243112"
+          "name": "SBS",
+          "title": "'도보 투쟁' 장동혁 \"청년 열정과 애국심, 폄훼하지 말라\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910631"
+        },
+        {
+          "name": "SBS",
+          "title": "\"청년·민생법 처리는 막나\"…'도보 투쟁' 국민의힘 장동혁 대표 저격",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910489"
+        },
+        {
+          "name": "SBS",
+          "title": "이 대통령, 국힘에 \"청년고용법 등 일몰법 필버 철회 요청\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910374"
         }
       ],
       "llm_rank": 5,
@@ -213,24 +190,51 @@
       "score": 0.429
     },
     {
-      "rank": 8,
-      "category": "IT/과학",
-      "title": "네이버클라우드 공공 클라우드 서비스 해킹 발생",
-      "summary": "네이버클라우드의 공공기관용 클라우드 서비스(NKS)에서 외부 해킹으로 인한 비정상 접근이 발생해 일부 고객사의 관리자 정보가 유출됐다. 회사는 관계 기관에 즉시 신고하고 대응 조치에 나섰다.",
-      "why_it_matters": "정부 및 공공기관의 클라우드 인프라 보안 신뢰성에 직결되는 중대한 사안이기 때문입니다.",
+      "rank": 7,
+      "category": "경제/정책",
+      "title": "자영업자 대출 1,100조 육박… 다중채무자 비중 60% 달해",
+      "summary": "올해 9월 말 기준 자영업자의 금융기관 대출 잔액이 1,097조 원을 기록하며 최대치를 경신했습니다. 이 중 60% 가까이가 다중채무자의 빚으로 나타나 금리 변동에 따른 부실 위험이 커지고 있습니다.",
+      "why_it_matters": "고금리 장기화 속 자영업 취약계층의 원리금 상환 부담이 가중되면서 실물 경제와 금융 시스템의 잠재 위험으로 작용합니다.",
       "related": [
-        "NAVER"
+        "KB금융",
+        "신한지주",
+        "우리금융지주"
       ],
       "sources": [
         {
-          "name": "한겨레",
-          "title": "네이버클라우드 공공기관용 서비스 해킹…일부 관리자 정보 유출",
-          "link": "https://www.hani.co.kr/arti/economy/it/1293728.html"
+          "name": "연합뉴스",
+          "title": "자영업자 빚 1천100조 육박…금리 0.25%p 오르면 이자 1.9조↑",
+          "link": "https://www.yna.co.kr/view/AKR20261226047400002"
         },
         {
-          "name": "경향신문",
-          "title": "네이버클라우드도 사이버 공격…고객사 관리자 정보 일부 유출",
-          "link": "https://www.khan.co.kr/article/202612252113001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+          "name": "조선일보",
+          "title": "자영업자 빚 1100조원 육박… 60%는 다중채무자",
+          "link": "https://www.chosun.com/economy/economy_general/2026/12/27/HFTDIMTFGI3TOMRYHFTDMZLEGI/"
+        }
+      ],
+      "llm_rank": 7,
+      "outlets": 2,
+      "score": 0.423
+    },
+    {
+      "rank": 8,
+      "category": "경제/정책",
+      "title": "KB금융, 올해 생산적 금융 25조 원 공급… 목표치 153% 달성",
+      "summary": "KB금융그룹이 올해 11월까지 당초 연간 목표를 크게 웃도는 약 25조 원 규모의 생산적 금융을 공급했습니다. 국민성장펀드 지원 등이 포함되며 실물 경제 활성화에 기여했습니다.",
+      "why_it_matters": "시중은행들이 정부 기조에 맞춰 생산적 금융과 혁신 성장 지원에 적극 나서며 자금 배분의 변화를 보여줍니다.",
+      "related": [
+        "KB금융"
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "title": "KB금융, 11월까지 생산적금융 25조원 공급…연간목표 153% 달성",
+          "link": "https://www.yna.co.kr/view/AKR20261226044700002"
+        },
+        {
+          "name": "조선일보",
+          "title": "KB금융, 올해 생산적 금융 25조 공급…목표치 153% 달성",
+          "link": "https://www.chosun.com/economy/stock-finance/2026/12/27/GY3GCM3CGE2DAYZXG5RDEMDFGU/"
         }
       ],
       "llm_rank": 8,
@@ -239,49 +243,44 @@
     },
     {
       "rank": 9,
-      "category": "정치",
-      "title": "국민의힘 배현진 의원 징계 무효 판결…당 지도부 타격",
-      "summary": "국민의힘 장동혁 지도부 체제에서 징계를 받았던 배현진 의원이 법원으로부터 징계 무효 판결을 받아냈다. 대법원장 탄핵 반대 도보 투쟁을 벌이고 있는 장 대표의 당내 리더십이 큰 타격을 입게 됐다.",
-      "why_it_matters": "여당 내 권력 구도 재편과 향후 정치적 의사결정 과정에서 지도부의 장악력이 약화될 수 있기 때문입니다.",
+      "category": "IT/과학",
+      "title": "북한 해커들, 챗GPT·제미나이 등 미국산 AI 악용해 가상화폐 탈취",
+      "summary": "북한 연계 해커들이 챗GPT와 제미나이 등 생성형 AI를 활용해 악성코드를 제작하고 피해자의 신원과 인맥을 분석해 가상화폐를 탈취한 것으로 드러났습니다. 총 탈취 액수가 4억 달러를 넘어섰습니다.",
+      "why_it_matters": "생성형 AI 기술이 고도화된 사이버 범죄에 악용되면서 국가 차원의 철저한 사이버 보안 대책과 대응이 시급합니다.",
       "related": [],
       "sources": [
         {
-          "name": "SBS",
-          "title": "배현진 징계 무효…수세 몰린 장동혁",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909370"
+          "name": "경향신문",
+          "title": "챗GPT·제미나이로 무장한 북한 해커들···피해자의 얼굴 훔치고 인맥까지 분석",
+          "link": "https://www.khan.co.kr/article/202612270732001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
         },
         {
-          "name": "SBS",
-          "title": "'징계 무효' 배현진 \"원흉 사퇴하라\"…수세 몰린 장동혁",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909116"
-        }
-      ],
-      "llm_rank": 7,
-      "outlets": 1,
-      "score": 0.343
-    },
-    {
-      "rank": 10,
-      "category": "경제/정책",
-      "title": "전국 주유소 기름값 32주 연속 하락…서울 1850원대",
-      "summary": "전국 주유소 휘발유와 경유 가격이 32주 연속 하락세를 이어가며 안정세를 보이고 있다. 서울 지역 평균 휘발유 가격도 1,850원대에 진입하며 가계의 유류비 부담을 다소 덜어주고 있다.",
-      "why_it_matters": "국내 체감 물가와 소비자 물가지수 안정에 긍정적인 영향을 미치기 때문입니다.",
-      "related": [],
-      "sources": [
-        {
-          "name": "연합뉴스",
-          "title": "주유소 기름값 32주째 하락…서울 휘발윳값 1천850원대 진입",
-          "link": "https://www.yna.co.kr/view/AKR20261225041800003"
-        },
-        {
-          "name": "조선일보",
-          "title": "전국 주유소 기름값 32주 연속 하락...서울 휘발유 리터당 1850원대",
-          "link": "https://www.chosun.com/economy/tech_it/2026/12/26/7TFJUPA7WFBCJOYSY5NKTP2AJE/"
+          "name": "AI타임스",
+          "title": "4억달러 탈취한 북한 해커들, 범행 전반에 미국산 AI 활용",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHS2hXbGctb29zR2FEQjF2S2dkSTVJdzJOdTE1dlB3ZmM4bmNRYXV3WDJzMk11M2tfVEZnVTR2ZFhKeEFmc28yVEg0WTB1OWlVMVhDRXd5SlNLanZkYlc3ZFNWcnVPUzg5WFE?oc=5"
         }
       ],
       "llm_rank": 9,
-      "outlets": 2,
-      "score": 0.337
+      "outlets": 1,
+      "score": 0.257
+    },
+    {
+      "rank": 10,
+      "category": "부동산",
+      "title": "대출 규제 여파에 서울 아파트 매매 15억 이하 쏠림 심화",
+      "summary": "올해 서울 아파트 매매 거래 중 15억 원 이하 주택이 차지하는 비중이 80%에 육박했습니다. 정부의 대출 규제 이후 자금 조달이 상대적으로 수월한 중저가 단지로 매수세가 집중된 결과입니다.",
+      "why_it_matters": "대출 규제가 실수요자의 주거 선택과 거래 시장의 양극화 구조를 재편하는 핵심 요인으로 작용하고 있습니다.",
+      "related": [],
+      "sources": [
+        {
+          "name": "동아일보",
+          "title": "대출 규제에 서울 아파트 ‘15억 이하’ 쏠림…거래 비중 80% 육박",
+          "link": "https://www.donga.com/news/Economy/article/all/20261227/135269452/1"
+        }
+      ],
+      "llm_rank": 10,
+      "outlets": 1,
+      "score": 0.214
     }
   ],
   "market": {
@@ -506,12 +505,12 @@
         "symbol": "KRW=X",
         "group": "환율",
         "decimals": 2,
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "price": 1332.78,
         "change": -3.47,
         "change_pct": -0.26,
-        "y1_pct": -9.87,
-        "m1_pct": -0.74,
+        "y1_pct": -7.86,
+        "m1_pct": -0.76,
         "quarters": [
           {
             "label": "26.1Q",
@@ -593,42 +592,42 @@
         "group": "원자재",
         "decimals": 2,
         "date": "2026-12-24",
-        "price": 80.93,
-        "change": -0.36,
-        "change_pct": -0.44,
-        "y1_pct": 38.7,
-        "m1_pct": -1.37,
+        "price": 80.63,
+        "change": -0.66,
+        "change_pct": -0.81,
+        "y1_pct": 38.18,
+        "m1_pct": -1.73,
         "quarters": [
           {
             "label": "26.1Q",
             "start": "2026-01-01",
             "since": "연초",
-            "pct": 40.94,
+            "pct": 40.42,
             "ongoing": false
           },
           {
             "label": "26.2Q",
             "start": "2026-04-01",
             "since": "4/1",
-            "pct": -19.17,
+            "pct": -19.47,
             "ongoing": false
           },
           {
             "label": "26.3Q",
             "start": "2026-07-01",
             "since": "7/1",
-            "pct": 18.01,
+            "pct": 17.57,
             "ongoing": false
           },
           {
             "label": "26.4Q",
             "start": "2026-10-01",
             "since": "10/1",
-            "pct": -12.86,
+            "pct": -13.18,
             "ongoing": true
           }
         ],
-        "ytd_pct": 40.94
+        "ytd_pct": 40.42
       }
     ],
     "groups": [
@@ -4119,34 +4118,32 @@
   "digest": {
     "weekly": {
       "news": [
-        "대법원장 탄핵: 국회 가결 후 대학가 총궐기 등 거센 후폭풍",
-        "공공기관 이전: 한은 세종 이전 추진에 노조 반발과 갈등 심화",
-        "미·중 무역 휴전: 관세 유예 6개월 연장 합의로 충격 완화",
-        "사이버 침해: 관세청 및 금융권 대상 AI 해킹 피해 지속 확산"
+        "대법원장 탄핵: 국회 탄핵안 가결 이후 여야 대치 및 대학가 규탄 집회 확산",
+        "공공기관 이전: 정부의 2차 공공기관 지방 이전 발표에 한은 등 노조 반발",
+        "정치 갈등: 국민의힘 장동혁 지도부 리더십 타격 및 여당 내홍 심화"
       ],
       "market": [
-        "코스피: 5,200선 안팎 등락 속 기관 매수세에 하방 지지",
-        "반도체주: 美 대중 수출통제 법안 여파로 하락 후 제한적 반등",
-        "자동차주: CES 피지컬 AI 및 자율주행 기대감에 연일 급등",
-        "환율·유가: 원/달러 1,330원대 안정 및 중동 긴장 완화에 유가 하락"
+        "미국 통제: 미국의 대중국 반도체 수출통제 법안 통과로 국내 반도체주 약세",
+        "지수 변동: 코스피는 지정학적 우려와 미 증시 여파 속 5,100~5,200선 등락",
+        "자동차 강세: CES 2027 피지컬 AI 기대감으로 현대차·기아 등 자동차주 선전"
       ],
       "days": 7
     },
     "monthly": {
       "news": [
-        "사법부 충돌: 헌정사 첫 조희대 대법원장 탄핵안 가결과 반발",
-        "정부 예산·인사: 825조 예산 통과 및 한준호 임명 강행 후 지지율 급락",
-        "남북·외교: 김정은 방중 정상회담 및 한미 마러라고 정상회담 개최",
-        "공공 이전: 한국은행 세종 이전 등 2차 공공기관 이전 본격 추진"
+        "사법부 탄핵: 헌정사상 최초 조희대 대법원장 탄핵소추안 국회 통과 및 헌재 심리 착수",
+        "정국 갈등: 한준호 장안부 장관 임명 강행과 여야 대치 속 대통령 지지율 하락",
+        "북한 동향: 김정은의 중국 국빈 방문 및 접경지역 긴장 고조",
+        "공공보안: 대규모 해킹 사태 잇따르며 금융·공공기관 개인정보 유출 피해 확산"
       ],
       "market": [
-        "코스피: 4,900선 급반등 뒤 AI 불안에 5,000선 턱걸이 후 회복",
-        "반도체: 美 규제와 AI 거품론 속 급등락 반복하며 변동성 확대",
-        "모빌리티: 현대차 피지컬 AI 기대감 및 美 대중 규제에 반사이익",
-        "외환·원자재: 원/달러 환율 1,350원대 급등 후 1,330원대 진정"
+        "반도체 사이클: AI 호황과 수출 최대치 기록에도 미·중 통제 리스크로 주가 변동성 확대",
+        "증시 등락: 증안펀드 기대감 등으로 코스피가 5,500선을 터치한 후 대외 악재로 5,000선 등락",
+        "환율 변동: 미국 추가 긴축 우려와 대외 불확실성 속 원/달러 환율 1,350원대 돌파",
+        "산업 재편: 대한항공·아시아나 통합 출범 및 1기 신도시 정비구역 대폭 확대"
       ],
       "days": 30
     }
   },
-  "date": "2026-12-26"
+  "date": "2026-12-27"
 }
