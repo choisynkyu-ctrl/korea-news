@@ -1,362 +1,186 @@
 {
-  "headline_of_day": "트럼프의 대중 반도체 통제법 서명 유보와 조희대 대법원장 탄핵 심판 및 공공기관 이전 갈등이 맞물려 연말 정국과 산업계 긴장감이 고조되고 있습니다.",
-  "market_headline": "코스피는 외국인과 기관 매도 속에 5,199.66으로 하락 마감했으나, 2차전지와 제약·바이오 대표주는 반등세를 보였습니다.",
+  "headline_of_day": "미국의 쿠바 공습으로 지정학적 긴장이 고조된 가운데, 정부는 공공기관 지방 이전 추진과 가짜뉴스 엄정 대응 방침을 재확인했습니다.",
+  "market_headline": "코스피는 외국인과 기관의 매도세 속에서도 저가 매수 유입으로 5,200선을 회복했으며, 삼성전자와 SK하이닉스 등 대형 반도체주가 강세를 보였습니다.",
   "market_comment": [
-    "국내 증시: 외인·기관 동반 매도세에 5,199.66으로 -0.89% 하락 마감",
-    "반도체주: 미중 갈등 및 법안 변수에 삼성전자·SK하이닉스 동반 약세",
-    "2차전지·바이오: LG화학·삼천당제약 등 개별 호재 업종에 반발 매수 유입",
-    "자동차 대표주: 단기 급등 피로감과 실적 눈높이 하향에 현대차 -5.82% 급락"
+    "국내 증시: 지정학적 우려와 배당락일 앞둔 수급 혼재 속에서도 저가 매수세로 5,200선 회복",
+    "반도체·대형주: 미국 반도체주 반등 영향으로 삼성전자와 SK하이닉스 등 주요 대형주 상승세 주도",
+    "환율·외환: 미국의 쿠바 공습에 따른 달러 강세에도 원/달러 환율은 1,330원 선에서 상단 제한",
+    "업종별 동향: 2차전지 및 조선·방산·전력 등 주요 테마주 전반적으로 견조한 흐름 시현"
   ],
   "stories": [
     {
       "rank": 1,
-      "category": "정치",
-      "title": "헌재 조희대 탄핵 첫 변론준비…與 정면돌파 속 野 취소 압박",
-      "summary": "조희대 대법원장 탄핵 심판의 헌법재판소 첫 변론준비기일을 앞두고 여야 대치가 극한으로 치닫고 있습니다. 더불어민주당 지도부는 내년 3월 선고 가능성까지 거론하며 정면돌파를 고수하고 당내 철회 요구에 징계 가능성을 언급했으나, 국민의힘은 탄핵 취소 결의안 상정을 필리버스터 철회 조건으로 걸고 도보투쟁을 이어갔습니다.",
-      "why_it_matters": "사법부 수장의 탄핵 심판 결과와 여야 대치가 국회 입법 기능 마비와 정국 전반의 정책 추진력에 직접적인 영향을 미칩니다.",
+      "category": "국제/외교",
+      "title": "미군, 쿠바 아바나 군사시설 전격 공습…확전 우려 고조",
+      "summary": "미국이 쿠바 아바나의 군사시설을 정밀 공습한 이후 쿠바 수감 망명자 가족들의 우려와 함께 중남미 국가들의 반발이 확산하고 있습니다. 외교부는 주쿠바 대사관을 통해 현지 교민 20여 명의 안전을 확인했다고 밝혔습니다.",
+      "why_it_matters": "미국의 군사행동으로 지정학적 리스크가 커지면서 글로벌 증시와 환율 등 금융시장 변동성이 확대되고 있습니다.",
       "related": [],
       "sources": [
         {
-          "name": "한겨레",
-          "title": "“조희대 탄핵 기각 시 책임?” 질문에…김민석 “거취 연결할 사안 아냐”",
-          "link": "https://www.hani.co.kr/arti/politics/assembly/1293898.html"
+          "name": "연합뉴스",
+          "title": "[美 쿠바 공격] 쿠바 수감 망명자 가족 \"어딘가로 끌려가…사라질까 두려워\"",
+          "link": "https://www.yna.co.kr/view/AKR20261229094300009"
         },
         {
           "name": "경향신문",
-          "title": "김민석, ‘조희대 탄핵소추 취소’ 주장한 이언주·곽상언에 “징계 갈 수도”",
-          "link": "https://www.khan.co.kr/article/202612280959001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+          "title": "새벽 폭발음에 공포·분노 휩싸인 아바나···“우리가 무슨 잘못을 했나”",
+          "link": "https://www.khan.co.kr/article/202612291211001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
         },
         {
-          "name": "매일경제",
-          "title": "김민석, 당내 曺탄핵 반대에 “징계 가능한 사안”…‘철회론’ 차단 총력",
-          "link": "https://www.mk.co.kr/news/politics/12243930"
-        },
-        {
-          "name": "SBS",
-          "title": "[정치쇼] 박지원 \"탄핵철회론? 당내 확산되고 있지 않아…당장의 소나기 피할 순 없어\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911875"
-        },
-        {
-          "name": "SBS",
-          "title": "내일 첫 변론준비기일…\"파면 마땅\" \"탄핵 취소\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911631"
-        },
-        {
-          "name": "SBS",
-          "title": "장동혁, 닷새째 '조희대 탄핵 반대' 도보투쟁…국회 복귀 후 보고대회",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911744"
-        },
-        {
-          "name": "SBS",
-          "title": "\"조희대, 첫날부터 출석하라\"…\"대리인단만 출석 예정\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911425"
-        },
-        {
-          "name": "SBS",
-          "title": "민주 \"명분 없는 보이콧 중단\"…국힘 \"탄핵 취소안 상정하면 필버 철회\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911415"
-        },
-        {
-          "name": "SBS",
-          "title": "[자막뉴스] 민주 \"국힘, 정쟁 볼모 패악질\"…국힘 \"조희대 탄핵 취소하면 즉시 필버 철회\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911252"
-        },
-        {
-          "name": "SBS",
-          "title": "곽상언 \"지금이라도 탄핵소추 취소해야…저를 징계? 국민 징계하는 것\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911346"
-        },
-        {
-          "name": "SBS",
-          "title": "국회 탄핵소추단 \"조희대, 변론기일 첫날부터 직접 출석하라\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911343"
-        },
-        {
-          "name": "SBS",
-          "title": "국회 탄핵소추단 \"내년 3월 선고도 가능\"…\"한덕수 출마 염두\" 주장",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911326"
-        },
-        {
-          "name": "SBS",
-          "title": "정점식 \"민주당, 조희대 '탄핵 취소 결의안' 상정하면 필리버스터 철회\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911317"
-        },
-        {
-          "name": "SBS",
-          "title": "국민의힘, 강설 속 '탄핵반대' 도보투쟁…\"국민이 바꿀 수밖에\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911284"
+          "name": "동아일보",
+          "title": "‘美의 이웃’ 멕시코·브라질·캐나다 “쿠바 자결권 존중” 공동성명",
+          "link": "https://www.donga.com/news/Inter/article/all/20261229/135282672/2"
         },
         {
           "name": "JTBC",
-          "title": "\"탄핵심판 시작되면 프레임 바뀔 것\"...김민석 \"기각돼도 거취와는 무관\"",
-          "link": "https://news.jtbc.co.kr/article/NB12335043"
+          "title": "오늘의 주요뉴스",
+          "link": "https://news.jtbc.co.kr/article/NB12335211"
         },
         {
           "name": "JTBC",
-          "title": "국힘 \"취소 땐 필버 철회\"…거리에서도 여론전 계속",
-          "link": "https://news.jtbc.co.kr/article/NB12335025"
-        },
-        {
-          "name": "JTBC",
-          "title": "김민석 \"흔들림 없이 간다\"…당내선 잇단 '탄핵 취소' 요구",
-          "link": "https://news.jtbc.co.kr/article/NB12335023"
-        },
-        {
-          "name": "JTBC",
-          "title": "\"내년 3월 선고 가능\" 정면돌파…탄핵소추단이 꺼낸 주장엔",
-          "link": "https://news.jtbc.co.kr/article/NB12335003"
-        },
-        {
-          "name": "JTBC",
-          "title": "곽상언, 당 지도부에 탄핵소추 취소 촉구…\"국민과 싸워서 이기는 정당 없다\"",
-          "link": "https://news.jtbc.co.kr/article/NB12335005"
-        },
-        {
-          "name": "JTBC",
-          "title": "국회 탄핵소추단 \"조희대 탄핵 인용 확신...3월 중 선고 가능\"",
-          "link": "https://news.jtbc.co.kr/article/NB12334992"
-        },
-        {
-          "name": "JTBC",
-          "title": "당원들에 문자보낸 김민석 \"조희대 탄핵은 시대적 책무, 흔들림없이 나아갈 것\"…'정면돌파' 기조",
-          "link": "https://news.jtbc.co.kr/article/NB12334972"
-        },
-        {
-          "name": "한겨레",
-          "title": "조희대 탄핵심판, 29일 헌재 첫 공방…대법관 증인채택·조기각하 쟁점",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LOXVvZnB3Sk9SNTYwZmRPR3h1d044d2VzLTdEY0h0UmVCNlg4aHN1ekpwdFBMQ2cwVE45czBCUFBXR0RfTmJfalZWdmczcnpMOEZZZ0pqZXR0dnVJOEpTMTBxMkJ2V1FhUGVKbThhcFctQQ?oc=5"
-        },
-        {
-          "name": "연합뉴스TV",
-          "title": "김민석, 당내 ’탄핵소추 취소’ 요구에 “징계까지 갈 사안일 수도“",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OcFJaTVRxWDNaTGd1X3pMeTZPSDlUclJNc0s1SjNXN2dkb3gtQTBqdFV5cWxsOGtaOXFxZWRDNE5QdFZocmJIV3RvWDhKT1RGYzFHTlJweEgtVkl6N1pLUDlZXzhmSzg?oc=5"
+          "title": "외교부 \"쿠바에 있는 우리 국민 20여명 모두 안전 확인\"",
+          "link": "https://news.jtbc.co.kr/article/NB12335224"
         }
       ],
-      "llm_rank": 2,
-      "outlets": 6,
-      "score": 0.957
+      "llm_rank": 1,
+      "outlets": 4,
+      "score": 0.84
     },
     {
       "rank": 2,
       "category": "정치",
-      "title": "이 대통령 \"권한은 강제할 힘\"…野 '독재 선언' 반발에 정면반박",
-      "summary": "이재명 대통령이 공공기관 지방 이전 등을 강조하며 '공직자의 권한은 의사에 반해 강제할 수 있는 힘'이라고 밝히자 국민의힘은 '독재 선언'이라며 맹비난했습니다. 이에 이 대통령은 SNS를 통해 정당한 권한 행사를 독재라 비난하기 전에 불법계엄 시도부터 반성하라며 맞받았습니다. 한국은행 노조의 지방 이전 반대 집회 추진 등 기관들의 반발에도 강경 추진 의사를 재확인했습니다.",
-      "why_it_matters": "공공기관 2차 지방 이전과 주요 국정 과제의 강력한 집행 여부를 둘러싸고 행정부와 노동조합·지자체 간 충돌이 본격화되고 있습니다.",
+      "title": "이 대통령 \"공공기관 지방이전 차질 없이 추진…이기주의 엄정 대응\"",
+      "summary": "이재명 대통령은 국무회의에서 행정 및 공공기관의 지방 이전이 시대적 과업이라며 정부 역량을 총집중하겠다고 강조했습니다. 일부 반발과 조직 이기주의에 흔들리지 않고 균형발전을 완수하겠다는 의지를 재확인했습니다.",
+      "why_it_matters": "국가 균형발전 정책의 속도가 본격화되면서 수도권 집중 완화 및 관련 지역 부동산·인프라 시장에 큰 변화가 예상됩니다.",
+      "related": [],
+      "sources": [
+        {
+          "name": "매일경제",
+          "title": "李대통령 “억지 주장에 흔들림 없어야…공공기관 지방이전에 정부역량 총집중”",
+          "link": "https://www.mk.co.kr/news/politics/12244925"
+        },
+        {
+          "name": "SBS",
+          "title": "이 대통령 \"과도한 조직 이기주의나 억지 주장에 흔들려선 안 돼\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914232"
+        },
+        {
+          "name": "SBS",
+          "title": "이 대통령 \"임기유한·책임무한…조직 이기주의에 흔들려선 안 돼\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914223"
+        },
+        {
+          "name": "JTBC",
+          "title": "\"방해 너무 많아, 돌멩이 도움 필요\"…이 대통령, 공공기관 이전 의지 거듭 강조",
+          "link": "https://news.jtbc.co.kr/article/NB12335255"
+        },
+        {
+          "name": "한겨레",
+          "title": "이 대통령, 공공기관 이전 반발에 “과도한 조직 이기주의에 흔들려선 안 돼”",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSU2RxcUdyV0VqWmJiaDNyb21xN21YM2w5MGFxajh5a2tzdFVMQk1CMUhxc0lSUzZXY2V3YmVfNHhCal8tcG9kYmItZnpBY2V5Y1Z5QkpFNnVudVFVYlIxSUVoR3JRWFhQdVE4?oc=5"
+        }
+      ],
+      "llm_rank": 2,
+      "outlets": 4,
+      "score": 0.797
+    },
+    {
+      "rank": 3,
+      "category": "사회",
+      "title": "무안공항 제주항공 여객기 참사 2주기…진상규명 촉구",
+      "summary": "12·29 무안공항 제주항공 여객기 참사 2주기를 맞아 유가족과 정치권 등이 참석한 가운데 희생자를 기리는 추모식이 엄수됐습니다. 이재명 대통령은 초기 수습 부실을 포함해 참사 원인을 철저히 규명하고 책임을 묻겠다고 밝혔습니다.",
+      "why_it_matters": "항공 안전 시스템 전반의 신뢰 회복과 철저한 진상 규명이 요구되는 국가적 사회 이슈입니다.",
       "related": [],
       "sources": [
         {
           "name": "연합뉴스",
-          "title": "한은·예보 등 6개 기관 노조, 31일 지방 이전 반대 공동집회",
-          "link": "https://www.yna.co.kr/view/AKR20261228044600002"
-        },
-        {
-          "name": "경향신문",
-          "title": "이 대통령 “국민의힘, 독재 말하기 전 반성부터…교통경찰 신호도 권한”",
-          "link": "https://www.khan.co.kr/article/202612280754001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-        },
-        {
-          "name": "동아일보",
-          "title": "경남도·18개 시군 단체장, 공공기관 2차 이전계획 전면 재검토 촉구",
-          "link": "https://www.donga.com/news/Society/article/all/20261228/135274091/1"
-        },
-        {
-          "name": "조선일보",
-          "title": "이재명 대통령 “한은도 국민 세금으로 운영”… 실제론 세금 아닌 자체 수익으로 운영",
-          "link": "https://www.chosun.com/economy/stock-finance/2026/12/28/JGBIZ4UWOBCDPMFWUTSKZFNQC4/"
-        },
-        {
-          "name": "SBS",
-          "title": "이 대통령 \"국민의힘, 독재라고 비난하기 전에 불법계엄 반성해야\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911932"
-        },
-        {
-          "name": "SBS",
-          "title": "이 대통령 \"해야 할 일은 한다\"…국힘 \"독재 선언\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911632"
-        },
-        {
-          "name": "SBS",
-          "title": "이 대통령 \"한은 노조위원장, 선비정신으로 이전 앞장서길\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911534"
-        },
-        {
-          "name": "SBS",
-          "title": "이 대통령 \"해야 할 일은 꼭 한다\"…국힘 \"독재 선언\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911426"
-        },
-        {
-          "name": "SBS",
-          "title": "국민의힘, 이 대통령 '권한' 발언에 맹폭…\"국민 무시한 독재 선언\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911322"
-        },
-        {
-          "name": "JTBC",
-          "title": "이 대통령 \"국민의힘, 독재 말하기 전에 반성부터…'권한' 단어로 시비 이해 안 돼\"",
-          "link": "https://news.jtbc.co.kr/article/NB12335059"
-        },
-        {
-          "name": "JTBC",
-          "title": "'독재' 비판에 이 대통령 \"국힘 반성부터…모두의AI에 물어보라\"",
-          "link": "https://news.jtbc.co.kr/article/NB12335052"
-        },
-        {
-          "name": "JTBC",
-          "title": "\"권한은 강제할 수 있는 힘\"…이 대통령 발언에 맹공",
-          "link": "https://news.jtbc.co.kr/article/NB12335021"
-        },
-        {
-          "name": "JTBC",
-          "title": "\"비난받아도 할 일 한다\"…이 대통령에 국힘 \"독재선언\"",
-          "link": "https://news.jtbc.co.kr/article/NB12334995"
+          "title": "韓총리 \"여객기참사 원인 철저히 규명…답 드릴 책임 국가에\"",
+          "link": "https://www.yna.co.kr/view/AKR20261229094800001"
         },
         {
           "name": "한겨레",
-          "title": "이 대통령 “국힘, 독재 비난 전에 반성부터 하시기 바란다”",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tczl5Y043UGd2bHRpQWptdGZBaUc4dHJfZlR3MHo0eTVNZjBkMzNZb0NVeTFJTGhZcWFYLWVfTVo0bEcxeWdnTXRkMkNobVNEMFEzck1VaHVjVEM4NlI5X1hhbUM5R00zVTJYaE1PRDZaSThP?oc=5"
+          "title": "유족들 “이 대통령이 나서달라”…제주항공 참사 2주기 기억식",
+          "link": "https://www.hani.co.kr/arti/area/honam/1294128.html"
         },
         {
-          "name": "한겨레",
-          "title": "이 대통령, 한은 노조위원장에 “선비 정신 발휘해 지방이전 모범 보여주길”",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ga0JJOXg1YVowYmFRTVhZQ2Jwcmx4UW11NVR6Qmo3VzhOYUpMYVkzYjNWQWN5a1lOTVhEVUtlVUtvT0tpM0RhUDVhM1lOUDcxenVEUVM4Wi1wNS00WngtZGh1bmMxR0pHSlNEaWgtbFJFRklj?oc=5"
+          "name": "SBS",
+          "title": "이 대통령 \"여객기 참사, 수습 부실 포함해 엄정히 책임 묻겠다\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914067"
+        },
+        {
+          "name": "세계일보",
+          "title": "민주 “12·29 여객기 참사 2주기… 성역 없는 진상규명 위해 최선”",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LSzB6THdNT0pHUXJVTk16eUx6SGFuNTMycGVsdktCR20yQ3dQMEJ2bjdrRVlzcVBDWUZwZkY5RlRVTVc1b0RKVk1oLU5SQXlXQlFBZmJCUzTSAVdBVV95cUxNNUZfNTdTd1BuUVNMNGNYVDB0SjNPT2FFNnJrU3l2UnlvOWJEUHVEMERDUHhaVnlsZ3U2Q1Q3MXFsLTFlQWNTNVZVUjdHRDRXYTRjN0pvVkE?oc=5"
         }
       ],
       "llm_rank": 3,
-      "outlets": 7,
-      "score": 0.914
-    },
-    {
-      "rank": 3,
-      "category": "국제/외교",
-      "title": "트럼프, 대중 반도체 통제법 서명 거부 시사…3차대전 우려",
-      "summary": "도널드 트럼프 미국 대통령이 의회를 통과한 대중국 반도체 수출통제 강화법이 3차 세계대전을 부를 수 있다며 서명하지 않겠다고 밝혔습니다. 다만 거부권을 직접 행사하지는 않을 방침이어서 법안은 대통령 서명 없이 발효될 것으로 보입니다. 미중 갈등 확산 우려 속에 국내 증시 희토류 관련주가 강세를 보이고 반도체 투톱은 장초반부터 약세를 나타냈습니다.",
-      "why_it_matters": "대중 반도체 규제와 공급망 긴장이 고조되며 국내 반도체 기업들의 대미·대중 수출 및 사업 전략에 직접적인 불확실성이 커집니다.",
-      "related": [
-        "삼성전자",
-        "SK하이닉스",
-        "반도체"
-      ],
-      "sources": [
-        {
-          "name": "연합뉴스",
-          "title": "[특징주] 美 반도체 수출통제법 발효 수순, 中반격?…희토류 관련주 강세",
-          "link": "https://www.yna.co.kr/view/AKR20261228036200008"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "[특징주] 삼전·닉스, 미중 반도체 전운에 장초반 1%대 약세",
-          "link": "https://www.yna.co.kr/view/AKR20261228034100008"
-        },
-        {
-          "name": "한겨레",
-          "title": "트럼프 “3차 세계대전 부를 수도”…반도체 수출통제법 서명 거부",
-          "link": "https://www.hani.co.kr/arti/international/america/1293893.html"
-        },
-        {
-          "name": "경향신문",
-          "title": "트럼프 “대중 반도체 수출통제법, 3차 세계대전 촉발할 수도”···대통령 서명 없이 발효할 듯",
-          "link": "https://www.khan.co.kr/article/202612280848001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-        },
-        {
-          "name": "경향신문",
-          "title": "트럼프 “대중 반도체 수출통제법 탓에 중국의 대만 공격 불가피”",
-          "link": "https://www.khan.co.kr/article/202612280746001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-        },
-        {
-          "name": "경향신문",
-          "title": "[속보] 트럼프 “대중 반도체 수출통제법 서명 안 할 것”…거부권 행사는 않을 듯",
-          "link": "https://www.khan.co.kr/article/202612280705001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-        },
-        {
-          "name": "한겨레",
-          "title": "[속보] 트럼프 “3차 세계대전 부를 수도”…반도체 수출통제법 서명 거부",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3MUhuajdrSWU2dlM5bzlkbllwSVY3dzFWMy1QLTFHc3laME93U3ZmclNaZkh6UW0ydk9CenAzS3RIZkFpVDdPQl93dERKc0stblFiWVQ2WGpDaGNGQ3dLX2prek1lUWJDVDFHNmNnQQ?oc=5"
-        }
-      ],
-      "llm_rank": 1,
-      "outlets": 3,
-      "score": 0.76
+      "outlets": 4,
+      "score": 0.754
     },
     {
       "rank": 4,
-      "category": "IT/과학",
-      "title": "투썸·토스·삼성 등 협력사 통한 연쇄 해킹…개인정보 유출 비상",
-      "summary": "LG CNS의 인사 지원 서비스 외부 침입으로 투썸플레이스 임직원의 주민번호와 급여 정보가 유출된 데 이어, 삼성전자 협력사와 CU 등에서도 잇따라 해킹 사고가 확인됐습니다. 네이버클라우드 공공 서비스 및 글로벌 기업들을 겨냥한 연쇄적인 침해 공격에 개인정보보호위원회가 조사에 나섰습니다. 아시아 전역에서 AI 기반 해킹 도구를 활용한 공급망 공격이 확산하는 양상입니다.",
-      "why_it_matters": "협력사 및 공급망을 겨냥한 사이버 보안 위협이 일상화되면서 기업들의 클라우드 보안 비용 부담과 컴플라이언스 위험이 급증하고 있습니다.",
-      "related": [
-        "NAVER"
-      ],
+      "category": "정치",
+      "title": "국민의힘, 조희대 대법원장 탄핵소추안 원점 재검토 요구",
+      "summary": "국민의힘은 국회의원 전원위원회 소집을 요구하며 조희대 대법원장 탄핵소추안을 원점에서 재검토할 것을 촉구했습니다. 반면 더불어민주당 등 범여권은 탄핵소추의 정당성을 강조하며 여론전을 이어가고 있습니다.",
+      "why_it_matters": "사법부 수장 탄핵을 둘러싼 여야의 대립이 격화되면서 정국 경색과 입법부 내 갈등이 고조되고 있습니다.",
+      "related": [],
       "sources": [
         {
           "name": "연합뉴스",
-          "title": "성탄연휴 AI 앞세운 사이버공격에 아시아 곳곳 '화들짝'",
-          "link": "https://www.yna.co.kr/view/AKR20261228029400009"
+          "title": "국힘 \"曺탄핵, 사법 방탄도구 수단 자백\"…與때리며 여론전 고삐",
+          "link": "https://www.yna.co.kr/view/AKR20261229071700001"
         },
         {
-          "name": "한겨레",
-          "title": "“어차피 다 털렸는데” 무기력 부르는 해킹 피해 ‘건수 발표’…위험도 기준 세워야",
-          "link": "https://www.hani.co.kr/arti/economy/it/1293886.html"
-        },
-        {
-          "name": "경향신문",
-          "title": "투썸플레이스 전·현직 임직원 정보 유출…주민번호·급여 포함",
-          "link": "https://www.khan.co.kr/article/202612280908001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-        },
-        {
-          "name": "경향신문",
-          "title": "투썸플레이스 전·현직 임직원 정보 유출···주민번호·급여 포함",
-          "link": "https://www.khan.co.kr/article/202612280842011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+          "name": "연합뉴스",
+          "title": "국힘 \"曺 탄핵추진 원점 재검토\"…국회 전원위 소집 요구 방침",
+          "link": "https://www.yna.co.kr/view/AKR20261229088500001"
         },
         {
           "name": "조선일보",
-          "title": "네이버클라우드 해킹에 고객사 정보 유출… 공공기관용 서비스 200여곳 영향권",
-          "link": "https://www.chosun.com/economy/tech_it/2026/12/27/ZXCHWKTFU5GIBO63RKIPFUJ33U/"
+          "title": "국힘 “대법원장 탄핵 원점 재검토…국회의원 300명 의견 듣자”",
+          "link": "https://www.chosun.com/economy/economy_general/2026/12/29/GBSTEMDDMIYTKOBTG5RWCZDDHE/"
         },
         {
-          "name": "매일경제",
-          "title": "[단독] CU서 일한 죄…점주·알바생 4만8000명 정보 또 털렸다",
-          "link": "https://www.mk.co.kr/news/business/12243891"
+          "name": "SBS",
+          "title": "탄핵소추단 \"회피 없는 심리, 조희대 측의 실패\"…본안 다툼 촉구",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914147"
         },
         {
-          "name": "JTBC",
-          "title": "토스·삼성전자 임직원 정보 유출…협력사 해킹에 뚫려",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5iTVVVdE1MOTg0NHhEYXNkc3BJY3l2NVZBOW1OVmd2RWRFQkFneGtGSzNWNGpTUUFwYnpfRk4tZ0J0aVRMVm9wQXNfLWxfNnZNYVZGVQ?oc=5"
+          "name": "SBS",
+          "title": "김민석, '조희대 탄핵추진 앞장' 의원 거명하며 \"내후년 총선때 가점\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914112"
         }
       ],
-      "llm_rank": 8,
-      "outlets": 6,
-      "score": 0.7
+      "llm_rank": 4,
+      "outlets": 3,
+      "score": 0.631
     },
     {
       "rank": 5,
-      "category": "산업/기업",
-      "title": "현대차·기아, 실적 눈높이 조정 속 급락…CES AI 로봇 기대 병존",
-      "summary": "현대차 주가가 5.82% 급락하는 등 현대차그룹 주요 종목들이 단기 급등 후 4분기 실적 우려가 겹치며 동반 조정을 받았습니다. 원자재 가격 부담과 환율 여건으로 4분기 영업이익이 컨센서스를 밑돌 수 있다는 분석이 제기됐습니다. 반면 두산로보틱스의 AI 로봇 첫 공개 등 CES 2027을 앞둔 피지컬 AI 및 소프트웨어 중심 자동차(SDV) 기술 기대감은 유효하다는 평가입니다.",
-      "why_it_matters": "단기적인 4분기 실적 둔화 우려와 중장기 자율주행·로보틱스 모멘텀이 교차하며 완성차 업종의 단기 변동성이 확대되고 있습니다.",
+      "category": "증시/금융",
+      "title": "11월 주담대 금리 4.96%로 7개월 만에 하락…고정형 40대% 비중",
+      "summary": "한국은행에 따르면 11월 신규 취급액 기준 주택담보대출 금리가 4.96%로 전월 대비 0.02%포인트 내려 7개월 만에 하락 전환했습니다. 전체 가계대출 금리는 5.11%를 기록하며 5%대 수준을 유지했습니다.",
+      "why_it_matters": "대출 금리 하락 전환이 실수요자의 이자 부담을 완화하며 부동산 시장 및 가계부채 흐름에 변수로 작용합니다.",
       "related": [
-        "현대차",
-        "기아",
-        "현대모비스"
+        "KB금융",
+        "신한지주",
+        "우리금융지주"
       ],
       "sources": [
         {
           "name": "연합뉴스",
-          "title": "[특징주] 연일 오르던 현대차그룹주, 실적우려속 동반 약세",
-          "link": "https://www.yna.co.kr/view/AKR20261228040300008"
+          "title": "11월 은행 주담대 금리 7개월 만에 하락…고정형 비중 40%대",
+          "link": "https://www.yna.co.kr/view/AKR20261229084700002"
         },
         {
-          "name": "연합뉴스",
-          "title": "한화증권 \"현대차·기아, 내년 하반기부터 수익성 개선 기대\"",
-          "link": "https://www.yna.co.kr/view/AKR20261228023300008"
+          "name": "한겨레",
+          "title": "가계대출 금리 5.11%, 3년9개월 만에 ‘최고’…주담대는 7개월 만에 하락",
+          "link": "https://www.hani.co.kr/arti/economy/economy_general/1294136.html"
         },
         {
-          "name": "경향신문",
-          "title": "두산로보틱스, 스스로 연마하는 AI 로봇 ‘에이전틱 샌딩’ CES서 첫 공개",
-          "link": "https://www.khan.co.kr/article/202612280935001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
-        },
-        {
-          "name": "매일경제",
-          "title": "“영업익 기대보다 1조 적을 수도”…그래도 현대차 목표가 49만원, 이유는 [오늘 나온 보고서]",
-          "link": "https://www.mk.co.kr/news/stock/12243880"
+          "name": "동아일보",
+          "title": "11월 은행 주담대금리 4.96%…7개월 만에 하락 전환",
+          "link": "https://www.donga.com/news/Economy/article/all/20261229/135282926/1"
         }
       ],
       "llm_rank": 6,
@@ -365,26 +189,59 @@
     },
     {
       "rank": 6,
-      "category": "경제/정책",
-      "title": "1월 기업경기실사지수 95.9…연말 특수 끝나자 체감경기 위축",
-      "summary": "한국경제인협회가 매출액 기준 600대 기업을 대상으로 조사한 결과, 1월 기업경기실사지수(BSI)가 95.9를 기록하며 한 달 만에 기준선 아래로 꺾였습니다. 연말 특수가 끝나면서 비제조업이 부정적으로 돌아섰고, 재고 부담은 15개월 만에 최대치를 기록했습니다. 제조기업의 70% 이상이 내년 경영 기조를 '수비·비상 경영'으로 잡고 허리띠를 졸라매고 있습니다.",
-      "why_it_matters": "내수 둔화와 기업들의 비상 경영 확산은 내년 상반기 설비투자와 고용 시장 전반에 하방 압력으로 작용할 전망입니다.",
+      "category": "사회",
+      "title": "경찰, 'AI 커닝' 세무사 수석 합격자 여자친구 주거지 압수수색",
+      "summary": "올해 세무사 시험에서 인공지능(AI)을 이용해 부정행위를 저지른 수석 합격자를 수사 중인 경찰이 공범 정황을 포착하고 여자친구의 주거지 등을 압수수색했습니다. 당국은 회계사 및 세무사 시험의 부정행위 제재를 대폭 강화할 방침입니다.",
+      "why_it_matters": "국가 자격시험의 공정성과 보안 관리 체계의 허점을 드러내며 엄격한 재발 방지 대책 마련을 촉구하고 있습니다.",
       "related": [],
       "sources": [
         {
+          "name": "한겨레",
+          "title": "경찰, ‘세무사 수석’ 여자친구 집 압수수색…AI 부정행위 공범 정황",
+          "link": "https://www.hani.co.kr/arti/society/society_general/1294123.html"
+        },
+        {
           "name": "경향신문",
-          "title": "연말 특수 끝나자 다시 꺾인 체감경기…1월 BSI 95.9",
-          "link": "https://www.khan.co.kr/article/202612280842001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+          "title": "세무사 수석 여자친구가 ‘AI 커닝’ 도왔나···공범 정황 포착한 경찰, 주거지 등 압수수색",
+          "link": "https://www.khan.co.kr/article/202612291121011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
         },
         {
-          "name": "조선일보",
-          "title": "제조기업 72% “내년 수비·비상 경영”… 허리띠 졸라맨다",
-          "link": "https://www.chosun.com/economy/industry-company/2026/12/28/RALA6TKOUJFSXAGCTDODIBFGK4/"
+          "name": "동아일보",
+          "title": "‘세무냥이’ 40대 여친, AI커닝 공범 지목…경찰 자택 압수수색",
+          "link": "https://www.donga.com/news/Society/article/all/20261229/135282740/2"
         },
         {
-          "name": "마켓인",
-          "title": "연말 특수 끝나자 기업경기 다시 위축…한경협 1월 BSI 95.9",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LY0JMT21WdEs2QkZ3VzdfdUMzYS1YdU5NRnR4TGcxT2I1UFFOelo1clpWX1VHUFZRVVhqZVpNNU1LczJBRW4xQ2NtR2ticUZNT2tteVN1VGw1Mkt1T3VBeDB3U1Y5TjJTcG1XbFY2Zl95c00?oc=5"
+          "name": "매일경제",
+          "title": "AI 커닝했으면 불합격했어도 10년 시험 못 본다…공인회계사 부정행위 제재 강화 추진",
+          "link": "https://www.mk.co.kr/news/economy/12244944"
+        }
+      ],
+      "llm_rank": 8,
+      "outlets": 4,
+      "score": 0.54
+    },
+    {
+      "rank": 7,
+      "category": "경제/정책",
+      "title": "내년 공무원 보수 3.9% 인상…고용보험 기준 소득 개편",
+      "summary": "정부는 내년부터 공무원 보수를 3.9% 인상하고 7~9급 초임 봉급을 더 큰 폭으로 올리기로 했습니다. 또한 고용보험 적용 기준을 근로시간에서 월 보수 80만 원 이상으로 개편해 실업급여 제도를 손질합니다.",
+      "why_it_matters": "근로자의 사회안전망 사각지대를 해소하고 공공부문 임금 인상을 통해 민간 소비에 간접적인 영향을 미칩니다.",
+      "related": [],
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "title": "내년 공무원 보수 3.9% 오른다…9급 초봉 3천600만원",
+          "link": "https://www.yna.co.kr/view/AKR20261228135600001"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "고용보험 기준 '시간'→'소득' 개편…실업급여 보험료율 인상",
+          "link": "https://www.yna.co.kr/view/AKR20261229064100530"
+        },
+        {
+          "name": "한겨레",
+          "title": "고용보험, 내년부터 한달 80만원 이상 벌면 누구나 가입 가능해진다",
+          "link": "https://www.hani.co.kr/arti/society/labor/1294140.html"
         }
       ],
       "llm_rank": 5,
@@ -392,121 +249,112 @@
       "score": 0.509
     },
     {
-      "rank": 7,
+      "rank": 8,
       "category": "부동산",
-      "title": "1월 전국 아파트 1만6천가구 분양…수도권 비중 73%",
-      "summary": "새해 첫 달 전국 23개 단지에서 총 1만5,878가구의 아파트가 분양에 나서며 지난해 같은 달보다 73% 증가할 예정입니다. 올해 분양 일정을 미뤘던 사업장과 과천 등 대규모 정비사업 물량이 나오면서 공급량의 73%가 수도권에 집중됐습니다. 반면 서울 아파트 전세 매물의 고가화와 대출 규제 속에서 청약 양극화가 이어질 것으로 보입니다.",
-      "why_it_matters": "연초 수도권 대규모 분양 성적표는 올해 상반기 분양 시장 및 주택 공급 흐름의 향방을 가늠할 잣대가 됩니다.",
+      "title": "정부, 부동산 PF 규제 완화 내년 6월까지 연장…자금 공급 지원",
+      "summary": "정부가 부동산 프로젝트파이낸싱(PF) 시장의 연착륙과 신규 자금 공급을 유도하기 위해 올해 말 종료 예정이었던 한시적 규제 완화 조치를 내년 6월까지 연장합니다. 본PF 연체율 상승에 대응하기 위한 조치입니다.",
+      "why_it_matters": "건설업계의 자금 경색 리스크를 완화하고 부동산 개발 사업의 유동성 공급에 숨통을 틔워줄 것으로 기대됩니다.",
       "related": [
-        "삼성물산"
+        "삼성물산",
+        "현대건설",
+        "GS건설"
       ],
       "sources": [
         {
-          "name": "동아일보",
-          "title": "1월 전국 아파트 1.6만가구 분양 예정…수도권에 73% 집중",
-          "link": "https://www.donga.com/news/Economy/article/all/20261228/135274667/1"
+          "name": "연합뉴스",
+          "title": "부동산 PF 규제완화 내년 6월까지 연장…신규 자금 공급 지원",
+          "link": "https://www.yna.co.kr/view/AKR20261229083200002"
         },
         {
-          "name": "매일경제",
-          "title": "대출 규제 뚫고 청약 흥행할까…새해 첫 달 아파트 1만6000가구 쏟아진다",
-          "link": "https://www.mk.co.kr/news/realestate/12243905"
-        },
-        {
-          "name": "연합인포맥스",
-          "title": "해 넘긴 물량에 1월 분양시장 '북적'…1만5천878세대 공급",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KOEdZSUdaVWE5cU5OR3BUb0V2SHBtQmRRTkVTN2xMOHh5NHFkVXJ5dFRucmVWVktOazhTakgwdEVqa3IxN0U0MEhDYzMwVmJMUzlQbnpETHpMd0E5OUxVRjB6c1JQSFBjNnBIVWpBeWU?oc=5"
-        },
-        {
-          "name": "세계일보",
-          "title": "전셋값 상승 못 따라가는 ‘버팀목 전세대출’",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rV01qYkRlT1NQRDB6M0JjdGRLQVZlVFJMcW1qN3BiX2ZodGZxOXZSZUh2NE95QmpZSkRFdm5uYzlGbXdSeGxCUFROMWs4U04tZkNvVFBOM2tKcXlJVjl1SFR2RG5WYW5TblE?oc=5"
+          "name": "한겨레",
+          "title": "부동산 본PF 연체율 4% 넘었다…4개 분기 연속 상승",
+          "link": "https://www.hani.co.kr/arti/economy/finance/1294135.html"
         }
       ],
       "llm_rank": 7,
-      "outlets": 3,
-      "score": 0.503
-    },
-    {
-      "rank": 8,
-      "category": "산업/기업",
-      "title": "SK하이닉스 7세대 HBM4E 양산 앞당겨…삼성과 주도권 경쟁",
-      "summary": "SK하이닉스가 7세대 고대역폭 메모리인 HBM4E의 양산 일정을 앞당기며 차세대 AI 가속기 시장 선점에 속도를 내고 있습니다. 삼성전자 역시 위기론을 딛고 역대급 실적과 함께 공급 확대를 노리면서 양사 간 HBM 주도권 다툼이 치열해지고 있습니다. 엔비디아의 차세대 칩 규격에 맞춘 조기 양산이 메모리 업계의 최대 격전지로 떠올랐습니다.",
-      "why_it_matters": "글로벌 AI 데이터센터 투자 사이클에서 국내 메모리 반도체 기업들의 실적 개선 폭과 글로벌 시장 점유율을 좌우할 핵심 변수입니다.",
-      "related": [
-        "SK하이닉스",
-        "삼성전자",
-        "반도체"
-      ],
-      "sources": [
-        {
-          "name": "연합인포맥스",
-          "title": "[2026 재계결산①] 삼성, 위기론 딛고 사상 최대 실적",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BZENOcHlycHB5R05NbWhjNDlKekxqZ0t0cEpRY2JaNE1RQk9BRk02bkFNVnY1Z0ZnN21tVlN0S0c2emVyYlEwSTJRQVhFLUlPdkxLTkZLOXRneE51cXpGTHBJOEdpQ29pczFIM3dGbnI?oc=5"
-        },
-        {
-          "name": "중앙일보",
-          "title": "삼성에 1위 뺏길라…SK하이닉스, HBM4E 양산 앞당겼다｜Global Money Club",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrLU0wUlpYLUtoMWdzZ3psdHMyWjBNUThnMXVqOFNCZUtEZzBxaWlobWJRMzduYlFMUUJ1cDRZY1N4NW1LN1ZYYmNVMHloMkN1bXVpeTVKZ1llZ00?oc=5"
-        }
-      ],
-      "llm_rank": 4,
-      "outlets": 1,
-      "score": 0.471
+      "outlets": 2,
+      "score": 0.423
     },
     {
       "rank": 9,
-      "category": "증시/금융",
-      "title": "올해 외국인 코스피 230조원대 순매도…개미 순매수 톱10 마이너스",
-      "summary": "올해 외국인 투자자가 코스피 시장에서 230조원이 넘는 사상 최대 규모의 순매도를 기록한 것으로 집계됐습니다. 외국인이 던진 반도체와 대형주 물량을 개인이 적극 매수했으나, 개인 순매수 상위 10개 종목의 평균 수익률은 마이너스 25%대에 달했습니다. 폐장일을 앞두고 배당락과 대주주 양도세 회피 물량까지 겹치며 연말 수급 혼선이 심화되고 있습니다.",
-      "why_it_matters": "외국인 수급 이탈 장기화로 국내 대형주 전반의 밸류에이션 부담이 가중되어 새해 1월 효과에 대한 눈높이 조절이 요구됩니다.",
-      "related": [
-        "삼성전자",
-        "SK하이닉스",
-        "현대차"
-      ],
-      "sources": [
-        {
-          "name": "연합뉴스",
-          "title": "대신증권 \"배당락은 일시적 조정…1월 증시는 외국인이 결정\"",
-          "link": "https://www.yna.co.kr/view/AKR20261228023800008"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "[마켓뷰] '배당·대주주 지정 회피' 수급 혼재…코스피 향방은",
-          "link": "https://www.yna.co.kr/view/AKR20261228016700008"
-        },
-        {
-          "name": "동아일보",
-          "title": "“믿고 버텼는데”…올해 개미 순매수 톱10 수익률 -26%",
-          "link": "https://www.donga.com/news/Economy/article/all/20261228/135274775/1"
-        },
-        {
-          "name": "조선일보",
-          "title": "외국인 올해 코스피에서 232조원 ‘팔자’...외국인이 판 종목, 개인이 그대로 샀다",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS1FtbTY0bFIxOERnYzhhbTJSRHlWY1o2X1l6STk4QVpmZEJ4b0tfOUpEZklFZC1zNEdhX19CUHd3cUEzRFBfM1dCUkdUajRZT25WNlpGbTg1eE9PNjFYOGtIZXdzdTh6MHFnRkZHR0dqS0JZenhTUkJYYWoyN1EwWQ?oc=5"
-        }
-      ],
-      "llm_rank": 10,
-      "outlets": 3,
-      "score": 0.374
-    },
-    {
-      "rank": 10,
-      "category": "경제/정책",
-      "title": "이 대통령 \"집값 경착륙해도 시장개입 안 해…공적임대 매수\"",
-      "summary": "이재명 대통령은 서울 집값이 급격히 하락하더라도 실질가치 이하로 떨어질 때까지 정부가 인위적으로 시장에 개입하지 않겠다는 방침을 밝혔습니다. 집값 하락으로 민간 건설이 위축될 경우에는 정부가 미분양 주택을 전부 매수해 공적임대주택으로 활용하겠다고 설명했습니다. 부동산 가격 연착륙을 원하지만 인위적 부양책은 쓰지 않겠다는 메시지입니다.",
-      "why_it_matters": "정부의 부동산 시장 부양 기대감이 차단되면서 건설 경기와 주택 매매 심리에 상당한 조정 압력이 이어질 수 있습니다.",
+      "category": "정치",
+      "title": "이 대통령, 가짜뉴스에 체계적 대응 주문…행안부 등 범정부 대책",
+      "summary": "이재명 대통령은 국무회의에서 반사회적인 가짜뉴스에 대해 본격적이고 체계적인 대응을 주문했습니다. 행정안전부 등 관련 부처에 종합 대책 마련을 지시하며 사회적 혼란 야기 행위에 엄정 대처할 방침을 밝혔습니다.",
+      "why_it_matters": "온라인상 허위 정보 확산을 차단하고 사회적 신뢰를 지키기 위한 정부의 강력한 규제와 정보통신 정책에 영향을 미칩니다.",
       "related": [],
       "sources": [
         {
-          "name": "SBS",
-          "title": "이 대통령 \"일각서 집값폭락 걱정…경착륙해도 시장개입 않을 것\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911479"
+          "name": "연합뉴스",
+          "title": "李대통령 \"반사회적 가짜뉴스에 본격대응\"…범정부대책 마련주문",
+          "link": "https://www.yna.co.kr/view/AKR20261229090300001"
         },
         {
-          "name": "JTBC",
-          "title": "이 대통령 \"집값 경착륙하더라도 실질가치 이하로 떨어질 때까지 시장 개입 안 할 것\"",
-          "link": "https://news.jtbc.co.kr/article/NB12335006"
+          "name": "한겨레",
+          "title": "이 대통령 “가짜뉴스, 체계적 대응해야”…한준호 장관에 대책 마련 지시",
+          "link": "https://www.hani.co.kr/arti/politics/bluehouse/1294125.html"
+        },
+        {
+          "name": "경향신문",
+          "title": "이 대통령, 국무회의서 한준호에 “가짜뉴스 본격 체계적 대응” 주문",
+          "link": "https://www.khan.co.kr/article/202612291126001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+        },
+        {
+          "name": "동아일보",
+          "title": "靑 “대학총장에 학생총회 저지 공문 보냈다는 SNS는 거짓…수사 의뢰”",
+          "link": "https://www.donga.com/news/Politics/article/all/20261229/135282821/1"
+        }
+      ],
+      "llm_rank": 11,
+      "outlets": 4,
+      "score": 0.411
+    },
+    {
+      "rank": 10,
+      "category": "산업/기업",
+      "title": "경제 3단체장 신년사 \"수출 성과 바탕으로 규제 혁신·사람 투자 딜리버리\"",
+      "summary": "경제 3단체장이 신년사를 통해 사상 첫 수출 1조 달러 달성 성과에 안주하지 않고 규제 완화와 기술·사람에 대한 투자를 늘려야 한다고 강조했습니다. 특히 노동시장 유연화와 기업하기 좋은 환경 조성을 거듭 촉구했습니다.",
+      "why_it_matters": "새해 경제 정책 방향과 기업들의 투자 전략 수립에 주요 가이드라인을 제공하며 산업계 전반의 체질 개선을 요구합니다.",
+      "related": [],
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "title": "[신년사] 류진 한경협 회장 \"기업 혁신이 국민 모두의 기회로 이어져야\"",
+          "link": "https://www.yna.co.kr/view/AKR20261228146900003"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "[신년사] 최태원 상의회장 \"수출 성과, 사람에 투자할 것…제도정비 필요\"",
+          "link": "https://www.yna.co.kr/view/AKR20261229029200003"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "[신년사] 윤진식 무협회장 \"통상환경 변화…해외진출 전략 발전시켜야\"",
+          "link": "https://www.yna.co.kr/view/AKR20261229038400003"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "[신년사] 손경식 경총 회장 \"'기업하기 좋은 환경' 만들어야\"",
+          "link": "https://www.yna.co.kr/view/AKR20261229078200003"
+        },
+        {
+          "name": "경향신문",
+          "title": "‘수출 1조달러’에도 ‘온기’ 걱정한 경제 3단체장…해법은 “규제 완화·제도 혁신”",
+          "link": "https://www.khan.co.kr/article/202612291200031/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+        },
+        {
+          "name": "경향신문",
+          "title": "손경식 경총 회장 신년사 “정년만 늘리면 청년 고용 위축”",
+          "link": "https://www.khan.co.kr/article/202612291200021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+        },
+        {
+          "name": "경향신문",
+          "title": "류진 한경협 회장 신년사 “아직 축배의 시간 아니다”",
+          "link": "https://www.khan.co.kr/article/202612291200011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+        },
+        {
+          "name": "경향신문",
+          "title": "최태원 대한상의 회장 신년사 “AI 시대 경쟁력은 사람”",
+          "link": "https://www.khan.co.kr/article/202612291200001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
         }
       ],
       "llm_rank": 9,
@@ -521,344 +369,344 @@
         "symbol": "^KS11",
         "group": "국내 증시",
         "decimals": 2,
-        "date": "2026-12-28",
-        "price": 5199.66,
-        "change": -46.77,
-        "change_pct": -0.89,
-        "y1_pct": 25.91,
-        "m1_pct": 5.78,
+        "date": "2026-12-29",
+        "price": 5224.12,
+        "change": 85.03,
+        "change_pct": 1.65,
+        "y1_pct": 23.78,
+        "m1_pct": 6.27,
         "quarters": [
           {
             "label": "26.1Q",
             "start": "2026-01-01",
             "since": "연초",
-            "pct": 23.39,
+            "pct": 23.97,
             "ongoing": false
           },
           {
             "label": "26.2Q",
             "start": "2026-04-01",
             "since": "4/1",
-            "pct": 2.91,
+            "pct": 3.4,
             "ongoing": false
           },
           {
             "label": "26.3Q",
             "start": "2026-07-01",
             "since": "7/1",
-            "pct": -38.66,
+            "pct": -38.37,
             "ongoing": false
           },
           {
             "label": "26.4Q",
             "start": "2026-10-01",
             "since": "10/1",
-            "pct": -23.96,
+            "pct": -23.6,
             "ongoing": true
           }
         ],
-        "ytd_pct": 23.39
+        "ytd_pct": 23.97
       },
       {
         "name": "S&P 500",
         "symbol": "^GSPC",
         "group": "해외 증시 · 미국",
         "decimals": 2,
-        "date": "2026-12-24",
-        "price": 7430.93,
-        "change": 52.49,
-        "change_pct": 0.71,
-        "y1_pct": 7.2,
-        "m1_pct": 3.19,
+        "date": "2026-12-28",
+        "price": 7418.97,
+        "change": -11.96,
+        "change_pct": -0.16,
+        "y1_pct": 7.06,
+        "m1_pct": 1.66,
         "quarters": [
           {
             "label": "26.1Q",
             "start": "2026-01-01",
             "since": "연초",
-            "pct": 8.55,
+            "pct": 8.38,
             "ongoing": false
           },
           {
             "label": "26.2Q",
             "start": "2026-04-01",
             "since": "4/1",
-            "pct": 13.82,
+            "pct": 13.64,
             "ongoing": false
           },
           {
             "label": "26.3Q",
             "start": "2026-07-01",
             "since": "7/1",
-            "pct": -0.91,
+            "pct": -1.07,
             "ongoing": false
           },
           {
             "label": "26.4Q",
             "start": "2026-10-01",
             "since": "10/1",
-            "pct": -2.88,
+            "pct": -3.04,
             "ongoing": true
           }
         ],
-        "ytd_pct": 8.55
+        "ytd_pct": 8.38
       },
       {
         "name": "필라델피아 반도체",
         "symbol": "^SOX",
         "group": "해외 증시 · 미국",
         "decimals": 2,
-        "date": "2026-12-24",
-        "price": 9743.25,
-        "change": -88.02,
-        "change_pct": -0.9,
-        "y1_pct": 35.24,
-        "m1_pct": 10.31,
+        "date": "2026-12-28",
+        "price": 9825.07,
+        "change": 81.82,
+        "change_pct": 0.84,
+        "y1_pct": 36.31,
+        "m1_pct": 6.95,
         "quarters": [
           {
             "label": "26.1Q",
             "start": "2026-01-01",
             "since": "연초",
-            "pct": 37.56,
+            "pct": 38.71,
             "ongoing": false
           },
           {
             "label": "26.2Q",
             "start": "2026-04-01",
             "since": "4/1",
-            "pct": 28.4,
+            "pct": 29.48,
             "ongoing": false
           },
           {
             "label": "26.3Q",
             "start": "2026-07-01",
             "since": "7/1",
-            "pct": -31.61,
+            "pct": -31.04,
             "ongoing": false
           },
           {
             "label": "26.4Q",
             "start": "2026-10-01",
             "since": "10/1",
-            "pct": -22.85,
+            "pct": -22.2,
             "ongoing": true
           }
         ],
-        "ytd_pct": 37.56
+        "ytd_pct": 38.71
       },
       {
         "name": "닛케이225",
         "symbol": "^N225",
         "group": "해외 증시 · 일본",
         "decimals": 2,
-        "date": "2026-12-28",
-        "price": 60146.46,
-        "change": -98.58,
-        "change_pct": -0.16,
-        "y1_pct": 18.51,
-        "m1_pct": 2.44,
+        "date": "2026-12-29",
+        "price": 60515.82,
+        "change": 568.55,
+        "change_pct": 0.95,
+        "y1_pct": 19.77,
+        "m1_pct": 3.07,
         "quarters": [
           {
             "label": "26.1Q",
             "start": "2026-01-01",
             "since": "연초",
-            "pct": 19.48,
+            "pct": 20.22,
             "ongoing": false
           },
           {
             "label": "26.2Q",
             "start": "2026-04-01",
             "since": "4/1",
-            "pct": 17.79,
+            "pct": 18.51,
             "ongoing": false
           },
           {
             "label": "26.3Q",
             "start": "2026-07-01",
             "since": "7/1",
-            "pct": -14.15,
+            "pct": -13.63,
             "ongoing": false
           },
           {
             "label": "26.4Q",
             "start": "2026-10-01",
             "since": "10/1",
-            "pct": -9.9,
+            "pct": -9.34,
             "ongoing": true
           }
         ],
-        "ytd_pct": 19.48
+        "ytd_pct": 20.22
       },
       {
         "name": "상하이종합",
         "symbol": "000001.SS",
         "group": "해외 증시 · 중국",
         "decimals": 2,
-        "date": "2026-12-25",
-        "price": 3557.74,
-        "change": -25.99,
-        "change_pct": -0.73,
-        "y1_pct": -10.15,
-        "m1_pct": 2.34,
+        "date": "2026-12-29",
+        "price": 3562.14,
+        "change": 8.47,
+        "change_pct": 0.24,
+        "y1_pct": -10.17,
+        "m1_pct": -1.23,
         "quarters": [
           {
             "label": "26.1Q",
             "start": "2026-01-01",
             "since": "연초",
-            "pct": -10.36,
+            "pct": -10.25,
             "ongoing": false
           },
           {
             "label": "26.2Q",
             "start": "2026-04-01",
             "since": "4/1",
-            "pct": -8.59,
+            "pct": -8.47,
             "ongoing": false
           },
           {
             "label": "26.3Q",
             "start": "2026-07-01",
             "since": "7/1",
-            "pct": -13.11,
+            "pct": -13.0,
             "ongoing": false
           },
           {
             "label": "26.4Q",
             "start": "2026-10-01",
             "since": "10/1",
-            "pct": -7.4,
+            "pct": -7.29,
             "ongoing": true
           }
         ],
-        "ytd_pct": -10.36
+        "ytd_pct": -10.25
       },
       {
         "name": "원/달러",
         "symbol": "KRW=X",
         "group": "환율",
         "decimals": 2,
-        "date": "2026-12-28",
-        "price": 1337.32,
-        "change": 1.07,
-        "change_pct": 0.08,
-        "y1_pct": -7.55,
-        "m1_pct": -0.46,
+        "date": "2026-12-29",
+        "price": 1334.49,
+        "change": 1.24,
+        "change_pct": 0.09,
+        "y1_pct": -7.41,
+        "m1_pct": -0.67,
         "quarters": [
           {
             "label": "26.1Q",
             "start": "2026-01-01",
             "since": "연초",
-            "pct": -7.0,
+            "pct": -7.19,
             "ongoing": false
           },
           {
             "label": "26.2Q",
             "start": "2026-04-01",
             "since": "4/1",
-            "pct": -11.04,
+            "pct": -11.23,
             "ongoing": false
           },
           {
             "label": "26.3Q",
             "start": "2026-07-01",
             "since": "7/1",
-            "pct": -13.64,
+            "pct": -13.83,
             "ongoing": false
           },
           {
             "label": "26.4Q",
             "start": "2026-10-01",
             "since": "10/1",
-            "pct": -1.44,
+            "pct": -1.65,
             "ongoing": true
           }
         ],
-        "ytd_pct": -7.0
+        "ytd_pct": -7.19
       },
       {
         "name": "원/엔(100엔)",
         "symbol": "JPYKRW=X",
         "group": "환율",
         "decimals": 2,
-        "date": "2026-12-28",
-        "price": 823.5,
-        "change": -2.26,
-        "change_pct": -0.27,
-        "y1_pct": -11.13,
-        "m1_pct": -2.46,
+        "date": "2026-12-29",
+        "price": 818.0,
+        "change": -4.32,
+        "change_pct": -0.53,
+        "y1_pct": -11.44,
+        "m1_pct": -3.11,
         "quarters": [
           {
             "label": "26.1Q",
             "start": "2026-01-01",
             "since": "연초",
-            "pct": -10.43,
+            "pct": -11.02,
             "ongoing": false
           },
           {
             "label": "26.2Q",
             "start": "2026-04-01",
             "since": "4/1",
-            "pct": -13.13,
+            "pct": -13.71,
             "ongoing": false
           },
           {
             "label": "26.3Q",
             "start": "2026-07-01",
             "since": "7/1",
-            "pct": -13.51,
+            "pct": -14.09,
             "ongoing": false
           },
           {
             "label": "26.4Q",
             "start": "2026-10-01",
             "since": "10/1",
-            "pct": -4.37,
+            "pct": -5.01,
             "ongoing": true
           }
         ],
-        "ytd_pct": -10.43
+        "ytd_pct": -11.02
       },
       {
         "name": "WTI 유가",
         "symbol": "CL=F",
         "group": "원자재",
         "decimals": 2,
-        "date": "2026-12-27",
-        "price": 79.97,
-        "change": -0.96,
-        "change_pct": -1.19,
-        "y1_pct": 40.94,
-        "m1_pct": -3.74,
+        "date": "2026-12-28",
+        "price": 80.76,
+        "change": -0.17,
+        "change_pct": -0.21,
+        "y1_pct": 42.33,
+        "m1_pct": -2.79,
         "quarters": [
           {
             "label": "26.1Q",
             "start": "2026-01-01",
             "since": "연초",
-            "pct": 39.27,
+            "pct": 40.65,
             "ongoing": false
           },
           {
             "label": "26.2Q",
             "start": "2026-04-01",
             "since": "4/1",
-            "pct": -20.13,
+            "pct": -19.34,
             "ongoing": false
           },
           {
             "label": "26.3Q",
             "start": "2026-07-01",
             "since": "7/1",
-            "pct": 16.61,
+            "pct": 17.76,
             "ongoing": false
           },
           {
             "label": "26.4Q",
             "start": "2026-10-01",
             "since": "10/1",
-            "pct": -13.89,
+            "pct": -13.04,
             "ongoing": true
           }
         ],
-        "ytd_pct": 39.27
+        "ytd_pct": 40.65
       }
     ],
     "groups": [
@@ -869,431 +717,431 @@
             "name": "삼성전자",
             "code": "005930",
             "market": "코스피",
-            "cap": 10616842,
-            "date": "2026-12-28",
-            "price": 181000.0,
-            "change": -2700.0,
-            "change_pct": -1.47,
-            "y1_pct": 54.7,
-            "m1_pct": 1.06,
+            "cap": 10575918,
+            "date": "2026-12-29",
+            "price": 180500.0,
+            "change": 1800.0,
+            "change_pct": 1.01,
+            "y1_pct": 51.05,
+            "m1_pct": 0.78,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 50.96,
+                "pct": 50.54,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": 8.25,
+                "pct": 7.95,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -45.81,
+                "pct": -45.96,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -32.59,
+                "pct": -32.77,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 50.96
+            "ytd_pct": 50.54
           },
           {
             "name": "SK하이닉스",
             "code": "000660",
             "market": "코스피",
-            "cap": 8170598,
-            "date": "2026-12-28",
-            "price": 1155000.0,
-            "change": -23000.0,
-            "change_pct": -1.95,
-            "y1_pct": 92.82,
-            "m1_pct": 4.05,
+            "cap": 8269549,
+            "date": "2026-12-29",
+            "price": 1170000.0,
+            "change": 36000.0,
+            "change_pct": 3.17,
+            "y1_pct": 82.81,
+            "m1_pct": 5.41,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 77.42,
+                "pct": 79.72,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": 43.12,
+                "pct": 44.98,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -56.42,
+                "pct": -55.85,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -34.97,
+                "pct": -34.12,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 77.42
+            "ytd_pct": 79.72
           },
           {
             "name": "SK스퀘어",
             "code": "402340",
             "market": "코스피",
-            "cap": 923468,
-            "date": "2026-12-28",
-            "price": 699000.0,
-            "change": -15000.0,
-            "change_pct": -2.1,
-            "y1_pct": 108.97,
-            "m1_pct": 1.75,
+            "cap": 939299,
+            "date": "2026-12-29",
+            "price": 712000.0,
+            "change": 22000.0,
+            "change_pct": 3.19,
+            "y1_pct": 105.78,
+            "m1_pct": 3.64,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 89.95,
+                "pct": 93.48,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": 49.84,
+                "pct": 52.63,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -58.81,
+                "pct": -58.04,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -38.63,
+                "pct": -37.49,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 89.95
+            "ytd_pct": 93.48
           },
           {
             "name": "LG에너지솔루션",
             "code": "373220",
             "market": "코스피",
-            "cap": 803790,
-            "date": "2026-12-28",
-            "price": 346500.0,
-            "change": 8000.0,
-            "change_pct": 2.36,
-            "y1_pct": -9.65,
-            "m1_pct": 9.48,
+            "cap": 815490,
+            "date": "2026-12-29",
+            "price": 349000.0,
+            "change": 7000.0,
+            "change_pct": 2.05,
+            "y1_pct": -8.16,
+            "m1_pct": 10.27,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -5.97,
+                "pct": -5.29,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -12.17,
+                "pct": -11.53,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -4.28,
+                "pct": -3.59,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -2.94,
+                "pct": -2.24,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -5.97
+            "ytd_pct": -5.29
           },
           {
             "name": "삼성바이오로직스",
             "code": "207940",
             "market": "코스피",
-            "cap": 711904,
-            "date": "2026-12-28",
-            "price": 1454000.0,
-            "change": 28000.0,
-            "change_pct": 1.96,
-            "y1_pct": -14.07,
-            "m1_pct": 7.62,
+            "cap": 705591,
+            "date": "2026-12-29",
+            "price": 1452000.0,
+            "change": -12000.0,
+            "change_pct": -0.82,
+            "y1_pct": -14.89,
+            "m1_pct": 7.48,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -14.22,
+                "pct": -14.34,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -3.32,
+                "pct": -3.46,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": 4.53,
+                "pct": 4.39,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": 5.24,
+                "pct": 5.09,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -14.22
+            "ytd_pct": -14.34
           },
           {
             "name": "삼성전기",
             "code": "009150",
             "market": "코스피",
-            "cap": 693904,
-            "date": "2026-12-28",
-            "price": 929000.0,
-            "change": -11000.0,
-            "change_pct": -1.17,
-            "y1_pct": 258.69,
-            "m1_pct": 13.15,
+            "cap": 685688,
+            "date": "2026-12-29",
+            "price": 919000.0,
+            "change": 2000.0,
+            "change_pct": 0.22,
+            "y1_pct": 256.89,
+            "m1_pct": 11.94,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 264.31,
+                "pct": 260.39,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": 127.98,
+                "pct": 125.52,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -57.46,
+                "pct": -57.92,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -38.6,
+                "pct": -39.26,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 264.31
+            "ytd_pct": 260.39
           },
           {
             "name": "현대차",
             "code": "005380",
             "market": "코스피",
-            "cap": 631763,
-            "date": "2026-12-28",
-            "price": 307500.0,
-            "change": -19000.0,
-            "change_pct": -5.82,
-            "y1_pct": 7.52,
-            "m1_pct": 14.31,
+            "cap": 643463,
+            "date": "2026-12-29",
+            "price": 318000.0,
+            "change": 7000.0,
+            "change_pct": 2.25,
+            "y1_pct": 8.35,
+            "m1_pct": 18.22,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 3.71,
+                "pct": 7.25,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -30.98,
+                "pct": -28.62,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -37.88,
+                "pct": -35.76,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -10.87,
+                "pct": -7.83,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 3.71
+            "ytd_pct": 7.25
           },
           {
             "name": "삼성생명",
             "code": "032830",
             "market": "코스피",
-            "cap": 548000,
-            "date": "2026-12-28",
-            "price": 274500.0,
-            "change": -3500.0,
-            "change_pct": -1.26,
-            "y1_pct": 68.92,
-            "m1_pct": 16.56,
+            "cap": 545000,
+            "date": "2026-12-29",
+            "price": 272500.0,
+            "change": -2000.0,
+            "change_pct": -0.73,
+            "y1_pct": 72.91,
+            "m1_pct": 15.71,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 74.18,
+                "pct": 72.91,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": 30.4,
+                "pct": 29.45,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -31.55,
+                "pct": -32.04,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -2.66,
+                "pct": -3.37,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 74.18
+            "ytd_pct": 72.91
           },
           {
             "name": "셀트리온",
             "code": "068270",
             "market": "코스피",
-            "cap": 515327,
-            "date": "2026-12-28",
-            "price": 221000.0,
-            "change": 9000.0,
-            "change_pct": 4.25,
-            "y1_pct": 28.92,
-            "m1_pct": 0.0,
+            "cap": 517648,
+            "date": "2026-12-29",
+            "price": 222500.0,
+            "change": 500.0,
+            "change_pct": 0.23,
+            "y1_pct": 28.86,
+            "m1_pct": 0.68,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 28.2,
+                "pct": 29.07,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": 17.67,
+                "pct": 18.47,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": 27.52,
+                "pct": 28.39,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": 24.37,
+                "pct": 25.21,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 28.2
+            "ytd_pct": 29.07
           },
           {
-            "name": "삼성물산",
-            "code": "028260",
+            "name": "KB금융",
+            "code": "105560",
             "market": "코스피",
-            "cap": 514071,
-            "date": "2026-12-28",
-            "price": 317000.0,
-            "change": -4000.0,
-            "change_pct": -1.25,
-            "y1_pct": 31.81,
-            "m1_pct": 22.39,
+            "cap": 509686,
+            "date": "2026-12-29",
+            "price": 143600.0,
+            "change": 100.0,
+            "change_pct": 0.07,
+            "y1_pct": 14.33,
+            "m1_pct": -0.97,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 32.36,
+                "pct": 15.16,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": 25.05,
+                "pct": 1.2,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -32.34,
+                "pct": -9.69,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -7.17,
+                "pct": -14.93,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 32.36
+            "ytd_pct": 15.16
           }
         ]
       },
@@ -1304,399 +1152,399 @@
             "name": "삼성전자",
             "code": "005930",
             "market": "코스피",
-            "cap": 10616842,
-            "date": "2026-12-28",
-            "price": 181000.0,
-            "change": -2700.0,
-            "change_pct": -1.47,
-            "y1_pct": 54.7,
-            "m1_pct": 1.06,
+            "cap": 10575918,
+            "date": "2026-12-29",
+            "price": 180500.0,
+            "change": 1800.0,
+            "change_pct": 1.01,
+            "y1_pct": 51.05,
+            "m1_pct": 0.78,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 50.96,
+                "pct": 50.54,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": 8.25,
+                "pct": 7.95,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -45.81,
+                "pct": -45.96,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -32.59,
+                "pct": -32.77,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 50.96
+            "ytd_pct": 50.54
           },
           {
             "name": "SK하이닉스",
             "code": "000660",
             "market": "코스피",
-            "cap": 8170598,
-            "date": "2026-12-28",
-            "price": 1155000.0,
-            "change": -23000.0,
-            "change_pct": -1.95,
-            "y1_pct": 92.82,
-            "m1_pct": 4.05,
+            "cap": 8269549,
+            "date": "2026-12-29",
+            "price": 1170000.0,
+            "change": 36000.0,
+            "change_pct": 3.17,
+            "y1_pct": 82.81,
+            "m1_pct": 5.41,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 77.42,
+                "pct": 79.72,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": 43.12,
+                "pct": 44.98,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -56.42,
+                "pct": -55.85,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -34.97,
+                "pct": -34.12,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 77.42
+            "ytd_pct": 79.72
           },
           {
             "name": "삼성전기",
             "code": "009150",
             "market": "코스피",
-            "cap": 693904,
-            "date": "2026-12-28",
-            "price": 929000.0,
-            "change": -11000.0,
-            "change_pct": -1.17,
-            "y1_pct": 258.69,
-            "m1_pct": 13.15,
+            "cap": 685688,
+            "date": "2026-12-29",
+            "price": 919000.0,
+            "change": 2000.0,
+            "change_pct": 0.22,
+            "y1_pct": 256.89,
+            "m1_pct": 11.94,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 264.31,
+                "pct": 260.39,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": 127.98,
+                "pct": 125.52,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -57.46,
+                "pct": -57.92,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -38.6,
+                "pct": -39.26,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 264.31
+            "ytd_pct": 260.39
           },
           {
             "name": "한미반도체",
             "code": "042700",
             "market": "코스피",
-            "cap": 153739,
-            "date": "2026-12-28",
-            "price": 161600.0,
-            "change": -3500.0,
-            "change_pct": -2.12,
-            "y1_pct": 21.87,
-            "m1_pct": 0.25,
+            "cap": 154978,
+            "date": "2026-12-29",
+            "price": 162700.0,
+            "change": 4400.0,
+            "change_pct": 2.78,
+            "y1_pct": 24.77,
+            "m1_pct": 0.93,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 26.84,
+                "pct": 27.71,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -35.62,
+                "pct": -35.18,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -37.0,
+                "pct": -36.57,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -37.0,
+                "pct": -36.57,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 26.84
+            "ytd_pct": 27.71
           },
           {
             "name": "주성엔지니어링",
             "code": "036930",
             "market": "코스닥",
-            "cap": 64655,
-            "date": "2026-12-28",
-            "price": 139600.0,
-            "change": -2400.0,
-            "change_pct": -1.69,
-            "y1_pct": 399.46,
-            "m1_pct": -11.03,
+            "cap": 64121,
+            "date": "2026-12-29",
+            "price": 138000.0,
+            "change": 1700.0,
+            "change_pct": 1.25,
+            "y1_pct": 391.1,
+            "m1_pct": -12.05,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 403.97,
+                "pct": 398.19,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": 129.98,
+                "pct": 127.35,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -30.55,
+                "pct": -31.34,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -39.96,
+                "pct": -40.65,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 403.97
+            "ytd_pct": 398.19
           },
           {
             "name": "리노공업",
             "code": "058470",
             "market": "코스닥",
-            "cap": 39783,
-            "date": "2026-12-28",
-            "price": 52000.0,
-            "change": -500.0,
-            "change_pct": -0.95,
-            "y1_pct": -14.89,
-            "m1_pct": -0.76,
+            "cap": 39859,
+            "date": "2026-12-29",
+            "price": 52300.0,
+            "change": 700.0,
+            "change_pct": 1.36,
+            "y1_pct": -14.12,
+            "m1_pct": -0.19,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -13.76,
+                "pct": -13.27,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -44.92,
+                "pct": -44.6,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -38.1,
+                "pct": -37.74,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -29.16,
+                "pct": -28.75,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -13.76
+            "ytd_pct": -13.27
           },
           {
             "name": "이오테크닉스",
             "code": "039030",
             "market": "코스닥",
-            "cap": 35727,
-            "date": "2026-12-28",
-            "price": 288500.0,
-            "change": -5500.0,
-            "change_pct": -1.87,
-            "y1_pct": 10.96,
-            "m1_pct": -6.03,
+            "cap": 36096,
+            "date": "2026-12-29",
+            "price": 295500.0,
+            "change": 5500.0,
+            "change_pct": 1.9,
+            "y1_pct": 10.67,
+            "m1_pct": -3.75,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 6.07,
+                "pct": 8.64,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -24.97,
+                "pct": -23.15,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -39.39,
+                "pct": -37.92,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -44.52,
+                "pct": -43.17,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 6.07
-          },
-          {
-            "name": "HPSP",
-            "code": "403870",
-            "market": "코스닥",
-            "cap": 34484,
-            "date": "2026-12-28",
-            "price": 41850.0,
-            "change": -150.0,
-            "change_pct": -0.36,
-            "y1_pct": 35.22,
-            "m1_pct": 2.32,
-            "quarters": [
-              {
-                "label": "26.1Q",
-                "start": "2026-01-01",
-                "since": "연초",
-                "pct": 24.93,
-                "ongoing": false
-              },
-              {
-                "label": "26.2Q",
-                "start": "2026-04-01",
-                "since": "4/1",
-                "pct": 2.32,
-                "ongoing": false
-              },
-              {
-                "label": "26.3Q",
-                "start": "2026-07-01",
-                "since": "7/1",
-                "pct": -22.5,
-                "ongoing": false
-              },
-              {
-                "label": "26.4Q",
-                "start": "2026-10-01",
-                "since": "10/1",
-                "pct": -34.3,
-                "ongoing": true
-              }
-            ],
-            "ytd_pct": 24.93
+            "ytd_pct": 8.64
           },
           {
             "name": "원익IPS",
             "code": "240810",
             "market": "코스닥",
-            "cap": 33721,
-            "date": "2026-12-28",
-            "price": 68800.0,
-            "change": -1300.0,
-            "change_pct": -1.85,
-            "y1_pct": 1.33,
-            "m1_pct": -1.29,
+            "cap": 34064,
+            "date": "2026-12-29",
+            "price": 69300.0,
+            "change": 300.0,
+            "change_pct": 0.43,
+            "y1_pct": 6.78,
+            "m1_pct": -0.57,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 1.33,
+                "pct": 2.06,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -36.36,
+                "pct": -35.89,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -59.07,
+                "pct": -58.77,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -47.68,
+                "pct": -47.3,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 1.33
+            "ytd_pct": 2.06
+          },
+          {
+            "name": "HPSP",
+            "code": "403870",
+            "market": "코스닥",
+            "cap": 33620,
+            "date": "2026-12-29",
+            "price": 40700.0,
+            "change": 0.0,
+            "change_pct": 0.0,
+            "y1_pct": 22.59,
+            "m1_pct": -0.49,
+            "quarters": [
+              {
+                "label": "26.1Q",
+                "start": "2026-01-01",
+                "since": "연초",
+                "pct": 21.49,
+                "ongoing": false
+              },
+              {
+                "label": "26.2Q",
+                "start": "2026-04-01",
+                "since": "4/1",
+                "pct": -0.49,
+                "ongoing": false
+              },
+              {
+                "label": "26.3Q",
+                "start": "2026-07-01",
+                "since": "7/1",
+                "pct": -24.63,
+                "ongoing": false
+              },
+              {
+                "label": "26.4Q",
+                "start": "2026-10-01",
+                "since": "10/1",
+                "pct": -36.11,
+                "ongoing": true
+              }
+            ],
+            "ytd_pct": 21.49
           },
           {
             "name": "DB하이텍",
             "code": "000990",
             "market": "코스피",
-            "cap": 32142,
-            "date": "2026-12-28",
+            "cap": 32184,
+            "date": "2026-12-29",
             "price": 75100.0,
-            "change": -1000.0,
-            "change_pct": -1.31,
-            "y1_pct": 11.59,
+            "change": 1700.0,
+            "change_pct": 2.32,
+            "y1_pct": 11.92,
             "m1_pct": 6.37,
             "quarters": [
               {
@@ -1739,431 +1587,431 @@
             "name": "LG에너지솔루션",
             "code": "373220",
             "market": "코스피",
-            "cap": 803790,
-            "date": "2026-12-28",
-            "price": 346500.0,
-            "change": 8000.0,
-            "change_pct": 2.36,
-            "y1_pct": -9.65,
-            "m1_pct": 9.48,
+            "cap": 815490,
+            "date": "2026-12-29",
+            "price": 349000.0,
+            "change": 7000.0,
+            "change_pct": 2.05,
+            "y1_pct": -8.16,
+            "m1_pct": 10.27,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -5.97,
+                "pct": -5.29,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -12.17,
+                "pct": -11.53,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -4.28,
+                "pct": -3.59,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -2.94,
+                "pct": -2.24,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -5.97
+            "ytd_pct": -5.29
           },
           {
             "name": "삼성SDI",
             "code": "006400",
             "market": "코스피",
-            "cap": 331420,
-            "date": "2026-12-28",
-            "price": 432250.0,
-            "change": 4750.0,
-            "change_pct": 1.11,
-            "y1_pct": 57.76,
-            "m1_pct": -4.48,
+            "cap": 357687,
+            "date": "2026-12-29",
+            "price": 462500.0,
+            "change": 42000.0,
+            "change_pct": 9.99,
+            "y1_pct": 66.67,
+            "m1_pct": 2.21,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 60.39,
+                "pct": 71.61,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": 5.94,
+                "pct": 13.36,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -11.24,
+                "pct": -5.03,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -16.07,
+                "pct": -10.19,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 60.39
+            "ytd_pct": 71.61
           },
           {
             "name": "POSCO홀딩스",
             "code": "005490",
             "market": "코스피",
-            "cap": 223065,
-            "date": "2026-12-28",
-            "price": 282500.0,
-            "change": 4500.0,
-            "change_pct": 1.62,
-            "y1_pct": -8.28,
-            "m1_pct": 9.28,
+            "cap": 221876,
+            "date": "2026-12-29",
+            "price": 280500.0,
+            "change": 3500.0,
+            "change_pct": 1.26,
+            "y1_pct": -10.67,
+            "m1_pct": 8.51,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -7.38,
+                "pct": -8.03,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -15.04,
+                "pct": -15.64,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -10.88,
+                "pct": -11.51,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -7.68,
+                "pct": -8.33,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -7.38
+            "ytd_pct": -8.03
           },
           {
             "name": "LG화학",
             "code": "051910",
             "market": "코스피",
-            "cap": 192011,
-            "date": "2026-12-28",
-            "price": 275000.0,
-            "change": 13000.0,
-            "change_pct": 4.96,
-            "y1_pct": -18.15,
-            "m1_pct": 24.72,
+            "cap": 195894,
+            "date": "2026-12-29",
+            "price": 277500.0,
+            "change": 9500.0,
+            "change_pct": 3.54,
+            "y1_pct": -18.02,
+            "m1_pct": 25.85,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -17.42,
+                "pct": -16.67,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -8.03,
+                "pct": -7.19,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -1.79,
+                "pct": -0.89,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": 9.56,
+                "pct": 10.56,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -17.42
+            "ytd_pct": -16.67
           },
           {
             "name": "SK이노베이션",
             "code": "096770",
             "market": "코스피",
-            "cap": 156712,
-            "date": "2026-12-28",
-            "price": 92700.0,
-            "change": 400.0,
-            "change_pct": 0.43,
-            "y1_pct": -10.26,
-            "m1_pct": -3.44,
+            "cap": 161953,
+            "date": "2026-12-29",
+            "price": 95800.0,
+            "change": 3900.0,
+            "change_pct": 4.24,
+            "y1_pct": -7.08,
+            "m1_pct": -0.21,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -8.4,
+                "pct": -5.34,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -14.72,
+                "pct": -11.87,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -2.32,
+                "pct": 0.95,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -37.7,
+                "pct": -35.62,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -8.4
+            "ytd_pct": -5.34
           },
           {
             "name": "포스코퓨처엠",
             "code": "003670",
             "market": "코스피",
-            "cap": 153788,
-            "date": "2026-12-28",
-            "price": 174700.0,
-            "change": 6300.0,
-            "change_pct": 3.74,
-            "y1_pct": -10.96,
-            "m1_pct": -0.29,
+            "cap": 156367,
+            "date": "2026-12-29",
+            "price": 175700.0,
+            "change": 6700.0,
+            "change_pct": 3.96,
+            "y1_pct": -10.68,
+            "m1_pct": 0.29,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -6.58,
+                "pct": -6.04,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -14.15,
+                "pct": -13.66,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -0.51,
+                "pct": 0.06,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -2.29,
+                "pct": -1.73,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -6.58
+            "ytd_pct": -6.04
           },
           {
             "name": "에코프로비엠",
             "code": "247540",
             "market": "코스닥",
-            "cap": 104823,
-            "date": "2026-12-28",
-            "price": 97500.0,
-            "change": 3200.0,
-            "change_pct": 3.39,
-            "y1_pct": -37.62,
-            "m1_pct": 5.98,
+            "cap": 109778,
+            "date": "2026-12-29",
+            "price": 101400.0,
+            "change": 4600.0,
+            "change_pct": 4.75,
+            "y1_pct": -35.12,
+            "m1_pct": 10.22,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -33.49,
+                "pct": -30.83,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -49.27,
+                "pct": -47.24,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -31.58,
+                "pct": -28.84,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -10.63,
+                "pct": -7.06,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -33.49
+            "ytd_pct": -30.83
           },
           {
             "name": "에코프로",
             "code": "086520",
             "market": "코스닥",
-            "cap": 93821,
-            "date": "2026-12-28",
-            "price": 69600.0,
-            "change": 1400.0,
-            "change_pct": 2.05,
-            "y1_pct": -28.25,
-            "m1_pct": -4.53,
+            "cap": 97623,
+            "date": "2026-12-29",
+            "price": 71600.0,
+            "change": 3200.0,
+            "change_pct": 4.68,
+            "y1_pct": -26.11,
+            "m1_pct": -1.78,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -23.35,
+                "pct": -21.15,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -50.11,
+                "pct": -48.67,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -34.71,
+                "pct": -32.83,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -13.65,
+                "pct": -11.17,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -23.35
+            "ytd_pct": -21.15
           },
           {
             "name": "엘앤에프",
             "code": "066970",
             "market": "코스피",
-            "cap": 27790,
-            "date": "2026-12-28",
-            "price": 68800.0,
-            "change": 2500.0,
-            "change_pct": 3.77,
-            "y1_pct": -33.53,
-            "m1_pct": -6.65,
+            "cap": 29417,
+            "date": "2026-12-29",
+            "price": 72100.0,
+            "change": 5200.0,
+            "change_pct": 7.77,
+            "y1_pct": -31.72,
+            "m1_pct": -2.17,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -27.73,
+                "pct": -24.26,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -52.19,
+                "pct": -49.9,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -38.3,
+                "pct": -35.34,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -38.63,
+                "pct": -35.68,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -27.73
+            "ytd_pct": -24.26
           },
           {
             "name": "에코프로머티",
             "code": "450080",
             "market": "코스피",
-            "cap": 21350,
-            "date": "2026-12-28",
-            "price": 30350.0,
-            "change": 950.0,
-            "change_pct": 3.23,
-            "y1_pct": -45.32,
-            "m1_pct": 8.78,
+            "cap": 23085,
+            "date": "2026-12-29",
+            "price": 32350.0,
+            "change": 2700.0,
+            "change_pct": 9.11,
+            "y1_pct": -41.39,
+            "m1_pct": 15.95,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -41.75,
+                "pct": -37.91,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -54.7,
+                "pct": -51.72,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -32.25,
+                "pct": -27.79,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -12.79,
+                "pct": -7.04,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -41.75
+            "ytd_pct": -37.91
           }
         ]
       },
@@ -2174,431 +2022,431 @@
             "name": "삼성바이오로직스",
             "code": "207940",
             "market": "코스피",
-            "cap": 711904,
-            "date": "2026-12-28",
-            "price": 1454000.0,
-            "change": 28000.0,
-            "change_pct": 1.96,
-            "y1_pct": -14.07,
-            "m1_pct": 7.62,
+            "cap": 705591,
+            "date": "2026-12-29",
+            "price": 1452000.0,
+            "change": -12000.0,
+            "change_pct": -0.82,
+            "y1_pct": -14.89,
+            "m1_pct": 7.48,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -14.22,
+                "pct": -14.34,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -3.32,
+                "pct": -3.46,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": 4.53,
+                "pct": 4.39,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": 5.24,
+                "pct": 5.09,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -14.22
+            "ytd_pct": -14.34
           },
           {
             "name": "셀트리온",
             "code": "068270",
             "market": "코스피",
-            "cap": 515327,
-            "date": "2026-12-28",
-            "price": 221000.0,
-            "change": 9000.0,
-            "change_pct": 4.25,
-            "y1_pct": 28.92,
-            "m1_pct": 0.0,
+            "cap": 517648,
+            "date": "2026-12-29",
+            "price": 222500.0,
+            "change": 500.0,
+            "change_pct": 0.23,
+            "y1_pct": 28.86,
+            "m1_pct": 0.68,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 28.2,
+                "pct": 29.07,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": 17.67,
+                "pct": 18.47,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": 27.52,
+                "pct": 28.39,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": 24.37,
+                "pct": 25.21,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 28.2
+            "ytd_pct": 29.07
           },
           {
             "name": "알테오젠",
             "code": "196170",
             "market": "코스닥",
-            "cap": 123177,
-            "date": "2026-12-28",
-            "price": 176500.0,
-            "change": 200.0,
-            "change_pct": 0.11,
-            "y1_pct": -47.73,
-            "m1_pct": -5.26,
+            "cap": 127496,
+            "date": "2026-12-29",
+            "price": 181400.0,
+            "change": 7500.0,
+            "change_pct": 4.31,
+            "y1_pct": -48.17,
+            "m1_pct": -2.63,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -48.95,
+                "pct": -47.54,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -32.81,
+                "pct": -30.95,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -36.44,
+                "pct": -34.68,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -30.65,
+                "pct": -28.72,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -48.95
+            "ytd_pct": -47.54
           },
           {
             "name": "SK바이오팜",
             "code": "326030",
             "market": "코스피",
-            "cap": 69620,
-            "date": "2026-12-28",
-            "price": 88500.0,
-            "change": 3300.0,
-            "change_pct": 3.87,
-            "y1_pct": -29.26,
-            "m1_pct": -9.23,
+            "cap": 68916,
+            "date": "2026-12-29",
+            "price": 88100.0,
+            "change": 300.0,
+            "change_pct": 0.34,
+            "y1_pct": -29.8,
+            "m1_pct": -9.64,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -28.97,
+                "pct": -29.29,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -6.65,
+                "pct": -7.07,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": 2.19,
+                "pct": 1.73,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": 18.95,
+                "pct": 18.41,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -28.97
-          },
-          {
-            "name": "한미약품",
-            "code": "128940",
-            "market": "코스피",
-            "cap": 57520,
-            "date": "2026-12-28",
-            "price": 452000.0,
-            "change": 8500.0,
-            "change_pct": 1.92,
-            "y1_pct": 0.33,
-            "m1_pct": -7.94,
-            "quarters": [
-              {
-                "label": "26.1Q",
-                "start": "2026-01-01",
-                "since": "연초",
-                "pct": 0.0,
-                "ongoing": false
-              },
-              {
-                "label": "26.2Q",
-                "start": "2026-04-01",
-                "since": "4/1",
-                "pct": -12.23,
-                "ongoing": false
-              },
-              {
-                "label": "26.3Q",
-                "start": "2026-07-01",
-                "since": "7/1",
-                "pct": 13.71,
-                "ongoing": false
-              },
-              {
-                "label": "26.4Q",
-                "start": "2026-10-01",
-                "since": "10/1",
-                "pct": -9.42,
-                "ongoing": true
-              }
-            ],
-            "ytd_pct": 0.0
+            "ytd_pct": -29.29
           },
           {
             "name": "유한양행",
             "code": "000100",
             "market": "코스피",
-            "cap": 55433,
-            "date": "2026-12-28",
-            "price": 75100.0,
-            "change": 1300.0,
-            "change_pct": 1.76,
-            "y1_pct": -33.36,
-            "m1_pct": -9.74,
+            "cap": 55212,
+            "date": "2026-12-29",
+            "price": 74900.0,
+            "change": 400.0,
+            "change_pct": 0.54,
+            "y1_pct": -33.78,
+            "m1_pct": -9.98,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -33.19,
+                "pct": -33.36,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -20.78,
+                "pct": -20.99,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": 6.98,
+                "pct": 6.7,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": 3.16,
+                "pct": 2.88,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -33.19
+            "ytd_pct": -33.36
+          },
+          {
+            "name": "한미약품",
+            "code": "128940",
+            "market": "코스피",
+            "cap": 54593,
+            "date": "2026-12-29",
+            "price": 430000.0,
+            "change": -16500.0,
+            "change_pct": -3.7,
+            "y1_pct": -4.66,
+            "m1_pct": -12.42,
+            "quarters": [
+              {
+                "label": "26.1Q",
+                "start": "2026-01-01",
+                "since": "연초",
+                "pct": -4.87,
+                "ongoing": false
+              },
+              {
+                "label": "26.2Q",
+                "start": "2026-04-01",
+                "since": "4/1",
+                "pct": -16.5,
+                "ongoing": false
+              },
+              {
+                "label": "26.3Q",
+                "start": "2026-07-01",
+                "since": "7/1",
+                "pct": 8.18,
+                "ongoing": false
+              },
+              {
+                "label": "26.4Q",
+                "start": "2026-10-01",
+                "since": "10/1",
+                "pct": -13.83,
+                "ongoing": true
+              }
+            ],
+            "ytd_pct": -4.87
           },
           {
             "name": "삼천당제약",
             "code": "000250",
             "market": "코스닥",
-            "cap": 47501,
-            "date": "2026-12-28",
-            "price": 203000.0,
-            "change": 16300.0,
-            "change_pct": 8.73,
-            "y1_pct": -8.14,
-            "m1_pct": 6.9,
+            "cap": 49964,
+            "date": "2026-12-29",
+            "price": 212500.0,
+            "change": 18800.0,
+            "change_pct": 9.71,
+            "y1_pct": -8.6,
+            "m1_pct": 11.9,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -12.69,
+                "pct": -8.6,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -75.51,
+                "pct": -74.37,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -10.18,
+                "pct": -5.97,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": 17.48,
+                "pct": 22.97,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -12.69
+            "ytd_pct": -8.6
           },
           {
             "name": "HLB",
             "code": "028300",
             "market": "코스닥",
-            "cap": 37918,
-            "date": "2026-12-28",
-            "price": 28350.0,
-            "change": 100.0,
-            "change_pct": 0.35,
-            "y1_pct": -38.44,
-            "m1_pct": -10.57,
+            "cap": 38451,
+            "date": "2026-12-29",
+            "price": 28700.0,
+            "change": 250.0,
+            "change_pct": 0.88,
+            "y1_pct": -41.49,
+            "m1_pct": -9.46,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -44.19,
+                "pct": -43.5,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -43.97,
+                "pct": -43.28,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -45.48,
+                "pct": -44.81,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -31.52,
+                "pct": -30.68,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -44.19
+            "ytd_pct": -43.5
           },
           {
             "name": "SK바이오사이언스",
             "code": "302440",
             "market": "코스피",
-            "cap": 29735,
-            "date": "2026-12-28",
-            "price": 37950.0,
-            "change": 1000.0,
-            "change_pct": 2.71,
-            "y1_pct": -22.71,
-            "m1_pct": -6.53,
+            "cap": 29225,
+            "date": "2026-12-29",
+            "price": 37300.0,
+            "change": 50.0,
+            "change_pct": 0.13,
+            "y1_pct": -23.64,
+            "m1_pct": -8.13,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -21.27,
+                "pct": -22.61,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -8.99,
+                "pct": -10.55,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": 6.15,
+                "pct": 4.34,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": 5.12,
+                "pct": 3.32,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -21.27
+            "ytd_pct": -22.61
           },
           {
             "name": "에이비엘바이오",
             "code": "298380",
             "market": "코스닥",
-            "cap": 28778,
-            "date": "2026-12-28",
-            "price": 51200.0,
-            "change": 1000.0,
-            "change_pct": 1.99,
-            "y1_pct": -74.27,
-            "m1_pct": 9.52,
+            "cap": 29002,
+            "date": "2026-12-29",
+            "price": 51500.0,
+            "change": 400.0,
+            "change_pct": 0.78,
+            "y1_pct": -74.17,
+            "m1_pct": 10.16,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -74.4,
+                "pct": -74.25,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -69.14,
+                "pct": -68.96,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -48.54,
+                "pct": -48.24,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": 5.57,
+                "pct": 6.19,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -74.4
+            "ytd_pct": -74.25
           }
         ]
       },
@@ -2609,431 +2457,431 @@
             "name": "현대차",
             "code": "005380",
             "market": "코스피",
-            "cap": 631763,
-            "date": "2026-12-28",
-            "price": 307500.0,
-            "change": -19000.0,
-            "change_pct": -5.82,
-            "y1_pct": 7.52,
-            "m1_pct": 14.31,
+            "cap": 643463,
+            "date": "2026-12-29",
+            "price": 318000.0,
+            "change": 7000.0,
+            "change_pct": 2.25,
+            "y1_pct": 8.35,
+            "m1_pct": 18.22,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 3.71,
+                "pct": 7.25,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -30.98,
+                "pct": -28.62,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -37.88,
+                "pct": -35.76,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -10.87,
+                "pct": -7.83,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 3.71
+            "ytd_pct": 7.25
           },
           {
             "name": "기아",
             "code": "000270",
             "market": "코스피",
-            "cap": 428283,
-            "date": "2026-12-28",
-            "price": 108900.0,
-            "change": -2600.0,
-            "change_pct": -2.33,
-            "y1_pct": -9.1,
-            "m1_pct": 14.99,
+            "cap": 423598,
+            "date": "2026-12-29",
+            "price": 108600.0,
+            "change": -300.0,
+            "change_pct": -0.28,
+            "y1_pct": -10.32,
+            "m1_pct": 14.68,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -10.59,
+                "pct": -10.84,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -25.0,
+                "pct": -25.21,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -21.09,
+                "pct": -21.3,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -3.46,
+                "pct": -3.72,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -10.59
+            "ytd_pct": -10.84
           },
           {
             "name": "현대모비스",
             "code": "012330",
             "market": "코스피",
-            "cap": 404193,
-            "date": "2026-12-28",
-            "price": 448500.0,
-            "change": -12000.0,
-            "change_pct": -2.61,
-            "y1_pct": 25.28,
-            "m1_pct": 32.3,
+            "cap": 409133,
+            "date": "2026-12-29",
+            "price": 457000.0,
+            "change": 6500.0,
+            "change_pct": 1.44,
+            "y1_pct": 24.69,
+            "m1_pct": 34.81,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 20.24,
+                "pct": 22.52,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": 18.65,
+                "pct": 20.9,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -10.3,
+                "pct": -8.6,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": 22.21,
+                "pct": 24.52,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 20.24
+            "ytd_pct": 22.52
           },
           {
             "name": "현대글로비스",
             "code": "086280",
             "market": "코스피",
-            "cap": 168000,
-            "date": "2026-12-28",
-            "price": 223500.0,
-            "change": -11500.0,
-            "change_pct": -4.89,
-            "y1_pct": 25.14,
-            "m1_pct": 10.37,
+            "cap": 168750,
+            "date": "2026-12-29",
+            "price": 225000.0,
+            "change": 1500.0,
+            "change_pct": 0.67,
+            "y1_pct": 23.42,
+            "m1_pct": 11.11,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 23.75,
+                "pct": 24.58,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": 7.71,
+                "pct": 8.43,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": 22.06,
+                "pct": 22.88,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": 13.57,
+                "pct": 14.33,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 23.75
+            "ytd_pct": 24.58
           },
           {
             "name": "한국타이어앤테크놀로지",
             "code": "161390",
             "market": "코스피",
-            "cap": 80890,
-            "date": "2026-12-28",
-            "price": 64800.0,
-            "change": -600.0,
-            "change_pct": -0.92,
-            "y1_pct": 11.53,
-            "m1_pct": 7.46,
+            "cap": 80643,
+            "date": "2026-12-29",
+            "price": 65000.0,
+            "change": -200.0,
+            "change_pct": -0.31,
+            "y1_pct": 11.11,
+            "m1_pct": 7.79,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 11.15,
+                "pct": 11.49,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": 19.78,
+                "pct": 20.15,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": 4.68,
+                "pct": 5.01,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": 9.83,
+                "pct": 10.17,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 11.15
+            "ytd_pct": 11.49
           },
           {
             "name": "한온시스템",
             "code": "018880",
             "market": "코스피",
-            "cap": 40434,
-            "date": "2026-12-28",
-            "price": 3920.0,
-            "change": 70.0,
-            "change_pct": 1.82,
-            "y1_pct": 32.43,
-            "m1_pct": 24.44,
+            "cap": 40229,
+            "date": "2026-12-29",
+            "price": 3915.0,
+            "change": 30.0,
+            "change_pct": 0.77,
+            "y1_pct": 30.07,
+            "m1_pct": 24.29,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 32.21,
+                "pct": 32.04,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": 4.81,
+                "pct": 4.68,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": 2.22,
+                "pct": 2.09,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": 11.36,
+                "pct": 11.22,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 32.21
+            "ytd_pct": 32.04
           },
           {
             "name": "에스엘",
             "code": "005850",
             "market": "코스피",
-            "cap": 24200,
-            "date": "2026-12-28",
-            "price": 51500.0,
-            "change": -1200.0,
-            "change_pct": -2.28,
-            "y1_pct": 19.21,
-            "m1_pct": 31.38,
+            "cap": 24153,
+            "date": "2026-12-29",
+            "price": 52100.0,
+            "change": 600.0,
+            "change_pct": 1.17,
+            "y1_pct": 21.87,
+            "m1_pct": 32.91,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 20.19,
+                "pct": 21.59,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -7.04,
+                "pct": -5.96,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -9.17,
+                "pct": -8.11,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": 4.46,
+                "pct": 5.68,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 20.19
+            "ytd_pct": 21.59
           },
           {
             "name": "HL만도",
             "code": "204320",
             "market": "코스피",
-            "cap": 21718,
-            "date": "2026-12-28",
-            "price": 46600.0,
-            "change": 400.0,
-            "change_pct": 0.87,
-            "y1_pct": -13.54,
-            "m1_pct": 30.17,
+            "cap": 22140,
+            "date": "2026-12-29",
+            "price": 47200.0,
+            "change": 1350.0,
+            "change_pct": 2.94,
+            "y1_pct": -16.01,
+            "m1_pct": 31.84,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -20.61,
+                "pct": -19.59,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -4.99,
+                "pct": -3.77,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -4.9,
+                "pct": -3.67,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": 2.08,
+                "pct": 3.4,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -20.61
+            "ytd_pct": -19.59
           },
           {
             "name": "금호타이어",
             "code": "073240",
             "market": "코스피",
-            "cap": 15081,
-            "date": "2026-12-28",
-            "price": 5250.0,
-            "change": 30.0,
-            "change_pct": 0.57,
-            "y1_pct": -11.02,
-            "m1_pct": 4.17,
+            "cap": 15340,
+            "date": "2026-12-29",
+            "price": 5320.0,
+            "change": 80.0,
+            "change_pct": 1.53,
+            "y1_pct": -9.52,
+            "m1_pct": 5.56,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -10.41,
+                "pct": -9.22,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -11.76,
+                "pct": -10.59,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": 7.58,
+                "pct": 9.02,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -21.29,
+                "pct": -20.24,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -10.41
+            "ytd_pct": -9.22
           },
           {
             "name": "현대위아",
             "code": "011210",
             "market": "코스피",
-            "cap": 14685,
-            "date": "2026-12-28",
-            "price": 53900.0,
-            "change": -1100.0,
-            "change_pct": -2.0,
-            "y1_pct": -26.67,
-            "m1_pct": 7.91,
+            "cap": 14713,
+            "date": "2026-12-29",
+            "price": 54200.0,
+            "change": 200.0,
+            "change_pct": 0.37,
+            "y1_pct": -27.44,
+            "m1_pct": 8.51,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -28.8,
+                "pct": -28.4,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -30.09,
+                "pct": -29.7,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -15.65,
+                "pct": -15.18,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": 3.45,
+                "pct": 4.03,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -28.8
+            "ytd_pct": -28.4
           }
         ]
       },
@@ -3044,184 +2892,184 @@
             "name": "삼성생명",
             "code": "032830",
             "market": "코스피",
-            "cap": 548000,
-            "date": "2026-12-28",
-            "price": 274500.0,
-            "change": -3500.0,
-            "change_pct": -1.26,
-            "y1_pct": 68.92,
-            "m1_pct": 16.56,
+            "cap": 545000,
+            "date": "2026-12-29",
+            "price": 272500.0,
+            "change": -2000.0,
+            "change_pct": -0.73,
+            "y1_pct": 72.91,
+            "m1_pct": 15.71,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 74.18,
+                "pct": 72.91,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": 30.4,
+                "pct": 29.45,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -31.55,
+                "pct": -32.04,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -2.66,
+                "pct": -3.37,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 74.18
+            "ytd_pct": 72.91
           },
           {
             "name": "KB금융",
             "code": "105560",
             "market": "코스피",
-            "cap": 512524,
-            "date": "2026-12-28",
-            "price": 145000.0,
-            "change": 1500.0,
-            "change_pct": 1.05,
-            "y1_pct": 16.37,
-            "m1_pct": 0.0,
+            "cap": 509686,
+            "date": "2026-12-29",
+            "price": 143600.0,
+            "change": 100.0,
+            "change_pct": 0.07,
+            "y1_pct": 14.33,
+            "m1_pct": -0.97,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 16.28,
+                "pct": 15.16,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": 2.18,
+                "pct": 1.2,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -8.81,
+                "pct": -9.69,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -14.1,
+                "pct": -14.93,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 16.28
+            "ytd_pct": 15.16
           },
           {
             "name": "신한지주",
             "code": "055550",
             "market": "코스피",
-            "cap": 401807,
-            "date": "2026-12-28",
-            "price": 86900.0,
-            "change": 900.0,
-            "change_pct": 1.05,
-            "y1_pct": 13.15,
-            "m1_pct": 3.58,
+            "cap": 401344,
+            "date": "2026-12-29",
+            "price": 86500.0,
+            "change": 400.0,
+            "change_pct": 0.46,
+            "y1_pct": 11.04,
+            "m1_pct": 3.1,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 13.0,
+                "pct": 12.48,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -0.91,
+                "pct": -1.37,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -9.29,
+                "pct": -9.71,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -18.1,
+                "pct": -18.47,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 13.0
+            "ytd_pct": 12.48
           },
           {
             "name": "하나금융지주",
             "code": "086790",
             "market": "코스피",
-            "cap": 306487,
-            "date": "2026-12-28",
-            "price": 114200.0,
-            "change": 600.0,
-            "change_pct": 0.53,
-            "y1_pct": 21.75,
-            "m1_pct": -3.38,
+            "cap": 306756,
+            "date": "2026-12-29",
+            "price": 113800.0,
+            "change": 800.0,
+            "change_pct": 0.71,
+            "y1_pct": 19.92,
+            "m1_pct": -3.72,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 21.36,
+                "pct": 20.94,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": 7.13,
+                "pct": 6.75,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -0.35,
+                "pct": -0.7,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -12.15,
+                "pct": -12.46,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 21.36
+            "ytd_pct": 20.94
           },
           {
             "name": "삼성화재",
             "code": "000810",
             "market": "코스피",
-            "cap": 267885,
-            "date": "2026-12-28",
+            "cap": 266992,
+            "date": "2026-12-29",
             "price": 601000.0,
-            "change": 3000.0,
-            "change_pct": 0.5,
-            "y1_pct": 22.28,
+            "change": -2000.0,
+            "change_pct": -0.33,
+            "y1_pct": 21.17,
             "m1_pct": 14.69,
             "quarters": [
               {
@@ -3259,216 +3107,216 @@
             "name": "메리츠금융지주",
             "code": "138040",
             "market": "코스피",
-            "cap": 224413,
-            "date": "2026-12-28",
-            "price": 134800.0,
-            "change": 1300.0,
-            "change_pct": 0.97,
-            "y1_pct": 24.58,
-            "m1_pct": 7.93,
+            "cap": 229266,
+            "date": "2026-12-29",
+            "price": 136700.0,
+            "change": 2400.0,
+            "change_pct": 1.79,
+            "y1_pct": 22.16,
+            "m1_pct": 9.45,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 19.19,
+                "pct": 20.87,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": 21.01,
+                "pct": 22.71,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": 27.65,
+                "pct": 29.45,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": 6.73,
+                "pct": 8.23,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 19.19
+            "ytd_pct": 20.87
           },
           {
             "name": "우리금융지주",
             "code": "316140",
             "market": "코스피",
-            "cap": 222861,
-            "date": "2026-12-28",
-            "price": 30300.0,
-            "change": 100.0,
-            "change_pct": 0.33,
-            "y1_pct": 7.07,
-            "m1_pct": -2.57,
+            "cap": 222124,
+            "date": "2026-12-29",
+            "price": 30100.0,
+            "change": -100.0,
+            "change_pct": -0.33,
+            "y1_pct": 6.55,
+            "m1_pct": -3.22,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 8.21,
+                "pct": 7.5,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -5.46,
+                "pct": -6.08,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": 4.48,
+                "pct": 3.79,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -13.18,
+                "pct": -13.75,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 8.21
+            "ytd_pct": 7.5
           },
           {
             "name": "미래에셋증권",
             "code": "006800",
             "market": "코스피",
-            "cap": 140642,
-            "date": "2026-12-28",
-            "price": 26000.0,
-            "change": -350.0,
-            "change_pct": -1.33,
-            "y1_pct": 14.37,
-            "m1_pct": 12.31,
+            "cap": 146616,
+            "date": "2026-12-29",
+            "price": 26950.0,
+            "change": 1700.0,
+            "change_pct": 6.73,
+            "y1_pct": 14.55,
+            "m1_pct": 16.41,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 12.16,
+                "pct": 16.26,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -57.79,
+                "pct": -56.25,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -39.18,
+                "pct": -36.96,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -15.99,
+                "pct": -12.92,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 12.16
+            "ytd_pct": 16.26
           },
           {
             "name": "DB손해보험",
             "code": "005830",
             "market": "코스피",
-            "cap": 115805,
-            "date": "2026-12-28",
-            "price": 176900.0,
-            "change": 1900.0,
-            "change_pct": 1.09,
-            "y1_pct": 37.56,
-            "m1_pct": 10.08,
+            "cap": 115477,
+            "date": "2026-12-29",
+            "price": 176100.0,
+            "change": -2200.0,
+            "change_pct": -1.23,
+            "y1_pct": 36.51,
+            "m1_pct": 9.58,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 34.94,
+                "pct": 34.32,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": 8.0,
+                "pct": 7.51,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": 32.11,
+                "pct": 31.52,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -4.38,
+                "pct": -4.81,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 34.94
+            "ytd_pct": 34.32
           },
           {
             "name": "카카오뱅크",
             "code": "323410",
             "market": "코스피",
-            "cap": 104907,
-            "date": "2026-12-28",
-            "price": 22050.0,
-            "change": 250.0,
-            "change_pct": 1.15,
-            "y1_pct": 2.08,
-            "m1_pct": -2.0,
+            "cap": 103238,
+            "date": "2026-12-29",
+            "price": 21600.0,
+            "change": -100.0,
+            "change_pct": -0.46,
+            "y1_pct": -0.92,
+            "m1_pct": -4.0,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 2.08,
+                "pct": 0.0,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -7.93,
+                "pct": -9.81,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": 5.5,
+                "pct": 3.35,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": 10.86,
+                "pct": 8.6,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 2.08
+            "ytd_pct": 0.0
           }
         ]
       },
@@ -3479,431 +3327,431 @@
             "name": "NAVER",
             "code": "035420",
             "market": "코스피",
-            "cap": 249457,
-            "date": "2026-12-28",
-            "price": 157500.0,
-            "change": -1000.0,
-            "change_pct": -0.63,
-            "y1_pct": -31.97,
-            "m1_pct": -3.61,
+            "cap": 249774,
+            "date": "2026-12-29",
+            "price": 157100.0,
+            "change": 2500.0,
+            "change_pct": 1.62,
+            "y1_pct": -35.08,
+            "m1_pct": -3.86,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -35.05,
+                "pct": -35.22,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -21.84,
+                "pct": -22.03,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -20.85,
+                "pct": -21.06,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -18.69,
+                "pct": -18.9,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -35.05
+            "ytd_pct": -35.22
           },
           {
             "name": "삼성에스디에스",
             "code": "018260",
             "market": "코스피",
-            "cap": 235531,
-            "date": "2026-12-28",
-            "price": 306500.0,
-            "change": 500.0,
-            "change_pct": 0.16,
-            "y1_pct": 79.66,
-            "m1_pct": 52.11,
+            "cap": 224702,
+            "date": "2026-12-29",
+            "price": 291500.0,
+            "change": -12000.0,
+            "change_pct": -3.95,
+            "y1_pct": 69.97,
+            "m1_pct": 44.67,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 78.72,
+                "pct": 69.97,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": 104.2,
+                "pct": 94.2,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": 60.64,
+                "pct": 52.78,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": 39.95,
+                "pct": 33.11,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 78.72
+            "ytd_pct": 69.97
           },
           {
             "name": "카카오",
             "code": "035720",
             "market": "코스피",
-            "cap": 137123,
-            "date": "2026-12-28",
-            "price": 31550.0,
-            "change": 650.0,
-            "change_pct": 2.1,
-            "y1_pct": -45.7,
-            "m1_pct": 1.61,
+            "cap": 136247,
+            "date": "2026-12-29",
+            "price": 31000.0,
+            "change": 250.0,
+            "change_pct": 0.81,
+            "y1_pct": -49.35,
+            "m1_pct": -0.16,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -47.5,
+                "pct": -48.42,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -31.11,
+                "pct": -32.31,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -8.68,
+                "pct": -10.27,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -5.96,
+                "pct": -7.6,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -47.5
+            "ytd_pct": -48.42
           },
           {
             "name": "크래프톤",
             "code": "259960",
             "market": "코스피",
-            "cap": 91875,
-            "date": "2026-12-28",
-            "price": 201500.0,
-            "change": 4500.0,
-            "change_pct": 2.28,
-            "y1_pct": -16.91,
-            "m1_pct": -4.28,
+            "cap": 94604,
+            "date": "2026-12-29",
+            "price": 208000.0,
+            "change": 8900.0,
+            "change_pct": 4.47,
+            "y1_pct": -14.23,
+            "m1_pct": -1.19,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -18.09,
+                "pct": -15.45,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -20.98,
+                "pct": -18.43,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -14.62,
+                "pct": -11.86,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": 3.39,
+                "pct": 6.72,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -18.09
+            "ytd_pct": -15.45
           },
           {
             "name": "하이브",
             "code": "352820",
             "market": "코스피",
-            "cap": 76256,
-            "date": "2026-12-28",
-            "price": 175800.0,
-            "change": -1000.0,
-            "change_pct": -0.57,
-            "y1_pct": -44.1,
-            "m1_pct": -6.79,
+            "cap": 75006,
+            "date": "2026-12-29",
+            "price": 173700.0,
+            "change": -100.0,
+            "change_pct": -0.06,
+            "y1_pct": -45.72,
+            "m1_pct": -7.9,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -46.73,
+                "pct": -47.36,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -41.2,
+                "pct": -41.91,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -8.49,
+                "pct": -9.58,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": 12.26,
+                "pct": 10.92,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -46.73
+            "ytd_pct": -47.36
           },
           {
             "name": "카카오페이",
             "code": "377300",
             "market": "코스피",
-            "cap": 44796,
-            "date": "2026-12-28",
-            "price": 33050.0,
-            "change": 100.0,
-            "change_pct": 0.3,
-            "y1_pct": -31.36,
-            "m1_pct": -2.22,
+            "cap": 43578,
+            "date": "2026-12-29",
+            "price": 32200.0,
+            "change": 50.0,
+            "change_pct": 0.16,
+            "y1_pct": -35.54,
+            "m1_pct": -4.73,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -32.69,
+                "pct": -34.42,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -32.34,
+                "pct": -34.08,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -19.49,
+                "pct": -21.56,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -17.06,
+                "pct": -19.2,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -32.69
+            "ytd_pct": -34.42
           },
           {
             "name": "NC",
             "code": "036570",
             "market": "코스피",
-            "cap": 40180,
-            "date": "2026-12-28",
-            "price": 186800.0,
-            "change": 3500.0,
-            "change_pct": 1.91,
-            "y1_pct": -8.66,
-            "m1_pct": -1.16,
+            "cap": 40137,
+            "date": "2026-12-29",
+            "price": 186600.0,
+            "change": 2300.0,
+            "change_pct": 1.25,
+            "y1_pct": -7.39,
+            "m1_pct": -1.27,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -7.3,
+                "pct": -7.39,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -16.61,
+                "pct": -16.7,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -27.46,
+                "pct": -27.53,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -10.62,
+                "pct": -10.72,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -7.3
+            "ytd_pct": -7.39
           },
           {
             "name": "넷마블",
             "code": "251270",
             "market": "코스피",
-            "cap": 26314,
-            "date": "2026-12-28",
-            "price": 32400.0,
-            "change": 750.0,
-            "change_pct": 2.37,
-            "y1_pct": -32.99,
-            "m1_pct": 0.47,
+            "cap": 26070,
+            "date": "2026-12-29",
+            "price": 32100.0,
+            "change": 300.0,
+            "change_pct": 0.94,
+            "y1_pct": -33.68,
+            "m1_pct": -0.47,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -32.85,
+                "pct": -33.47,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -34.15,
+                "pct": -34.76,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -13.25,
+                "pct": -14.06,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -5.81,
+                "pct": -6.69,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -32.85
+            "ytd_pct": -33.47
           },
           {
             "name": "펄어비스",
             "code": "263750",
             "market": "코스닥",
-            "cap": 18445,
-            "date": "2026-12-28",
-            "price": 29450.0,
-            "change": 350.0,
-            "change_pct": 1.2,
-            "y1_pct": -20.62,
-            "m1_pct": -3.28,
+            "cap": 18319,
+            "date": "2026-12-29",
+            "price": 29100.0,
+            "change": 100.0,
+            "change_pct": 0.34,
+            "y1_pct": -21.77,
+            "m1_pct": -4.43,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -21.26,
+                "pct": -22.19,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -57.32,
+                "pct": -57.83,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -18.65,
+                "pct": -19.61,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -11.03,
+                "pct": -12.08,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -21.26
+            "ytd_pct": -22.19
           },
           {
             "name": "시프트업",
             "code": "462870",
             "market": "코스피",
-            "cap": 17001,
-            "date": "2026-12-28",
-            "price": 29150.0,
-            "change": 250.0,
-            "change_pct": 0.87,
-            "y1_pct": -18.0,
-            "m1_pct": 6.19,
+            "cap": 17088,
+            "date": "2026-12-29",
+            "price": 29200.0,
+            "change": 400.0,
+            "change_pct": 1.39,
+            "y1_pct": -17.86,
+            "m1_pct": 6.38,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -17.89,
+                "pct": -17.75,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -9.05,
+                "pct": -8.89,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -11.4,
+                "pct": -11.25,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -5.05,
+                "pct": -4.89,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -17.89
+            "ytd_pct": -17.75
           }
         ]
       },
@@ -3914,467 +3762,469 @@
             "name": "한화에어로스페이스",
             "code": "012450",
             "market": "코스피",
-            "cap": 380022,
-            "date": "2026-12-28",
-            "price": 738000.0,
-            "change": 1000.0,
-            "change_pct": 0.14,
-            "y1_pct": -15.17,
-            "m1_pct": 11.31,
+            "cap": 398585,
+            "date": "2026-12-29",
+            "price": 769000.0,
+            "change": 34000.0,
+            "change_pct": 4.63,
+            "y1_pct": -18.97,
+            "m1_pct": 15.99,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -21.57,
+                "pct": -18.28,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -40.91,
+                "pct": -38.43,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -25.83,
+                "pct": -22.71,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -26.71,
+                "pct": -23.63,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -21.57
+            "ytd_pct": -18.28
           },
           {
             "name": "두산에너빌리티",
             "code": "034020",
             "market": "코스피",
-            "cap": 347825,
-            "date": "2026-12-28",
-            "price": 54200.0,
-            "change": -700.0,
-            "change_pct": -1.28,
-            "y1_pct": -26.36,
-            "m1_pct": 23.46,
+            "cap": 355511,
+            "date": "2026-12-29",
+            "price": 55250.0,
+            "change": 1950.0,
+            "change_pct": 3.66,
+            "y1_pct": -27.78,
+            "m1_pct": 25.85,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -28.02,
+                "pct": -26.63,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -40.96,
+                "pct": -39.81,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -37.56,
+                "pct": -36.35,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -33.58,
+                "pct": -32.29,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -28.02
+            "ytd_pct": -26.63
           },
           {
             "name": "HD현대중공업",
             "code": "329180",
             "market": "코스피",
-            "cap": 288119,
-            "date": "2026-12-28",
-            "price": 273500.0,
-            "change": -5000.0,
-            "change_pct": -1.8,
-            "y1_pct": -46.58,
-            "m1_pct": 9.18,
+            "cap": 294941,
+            "date": "2026-12-29",
+            "price": 280000.0,
+            "change": 8500.0,
+            "change_pct": 3.13,
+            "y1_pct": -46.46,
+            "m1_pct": 11.78,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -46.27,
+                "pct": -44.99,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -41.18,
+                "pct": -39.78,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -53.8,
+                "pct": -52.7,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -36.91,
+                "pct": -35.41,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -46.27
+            "ytd_pct": -44.99
           },
           {
             "name": "LS ELECTRIC",
             "code": "010120",
             "market": "코스피",
-            "cap": 233550,
-            "date": "2026-12-28",
-            "price": 155700.0,
-            "change": -400.0,
-            "change_pct": -0.26,
-            "y1_pct": 71.1,
-            "m1_pct": 27.94,
+            "cap": 240000,
+            "date": "2026-12-29",
+            "price": 160000.0,
+            "change": 6800.0,
+            "change_pct": 4.44,
+            "y1_pct": 68.6,
+            "m1_pct": 31.47,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 69.24,
+                "pct": 73.91,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": 8.43,
+                "pct": 11.42,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -34.58,
+                "pct": -32.77,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -24.05,
+                "pct": -21.95,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 69.24
+            "ytd_pct": 73.91
           },
           {
             "name": "효성중공업",
             "code": "298040",
             "market": "코스피",
-            "cap": 202249,
-            "date": "2026-12-28",
-            "price": 2169000.0,
-            "change": -27000.0,
-            "change_pct": -1.23,
-            "y1_pct": 23.45,
-            "m1_pct": 25.81,
+            "cap": 212600,
+            "date": "2026-12-29",
+            "price": 2265000.0,
+            "change": 98000.0,
+            "change_pct": 4.52,
+            "y1_pct": 23.1,
+            "m1_pct": 31.38,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 21.79,
+                "pct": 27.18,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -11.69,
+                "pct": -7.78,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -36.91,
+                "pct": -34.12,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -21.78,
+                "pct": -18.32,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 21.79
+            "ytd_pct": 27.18
           },
           {
             "name": "HD현대일렉트릭",
             "code": "267260",
             "market": "코스피",
-            "cap": 197538,
-            "date": "2026-12-28",
-            "price": 548500.0,
-            "change": -3500.0,
-            "change_pct": -0.63,
-            "y1_pct": -28.21,
-            "m1_pct": 31.06,
+            "cap": 205829,
+            "date": "2026-12-29",
+            "price": 568000.0,
+            "change": 27000.0,
+            "change_pct": 4.99,
+            "y1_pct": -27.92,
+            "m1_pct": 35.72,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -29.13,
+                "pct": -26.61,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -34.07,
+                "pct": -31.73,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -43.57,
+                "pct": -41.56,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -17.15,
+                "pct": -14.2,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -29.13
+            "ytd_pct": -26.61
           },
           {
             "name": "HD한국조선해양",
             "code": "009540",
             "market": "코스피",
-            "cap": 190380,
-            "date": "2026-12-28",
-            "price": 268500.0,
-            "change": -3000.0,
-            "change_pct": -1.1,
-            "y1_pct": -33.37,
-            "m1_pct": 16.49,
+            "cap": 192857,
+            "date": "2026-12-29",
+            "price": 272000.0,
+            "change": 5000.0,
+            "change_pct": 1.87,
+            "y1_pct": -33.74,
+            "m1_pct": 18.0,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -34.03,
+                "pct": -33.17,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -21.95,
+                "pct": -20.93,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -23.29,
+                "pct": -22.29,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -17.0,
+                "pct": -15.92,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -34.03
+            "ytd_pct": -33.17
           },
           {
             "name": "한화오션",
             "code": "042660",
             "market": "코스피",
-            "cap": 156884,
-            "date": "2026-12-28",
-            "price": 51400.0,
-            "change": -800.0,
-            "change_pct": -1.53,
-            "y1_pct": -55.88,
-            "m1_pct": 15.12,
+            "cap": 160867,
+            "date": "2026-12-29",
+            "price": 52300.0,
+            "change": 2000.0,
+            "change_pct": 3.98,
+            "y1_pct": -54.76,
+            "m1_pct": 17.13,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": -54.75,
+                "pct": -53.96,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -57.24,
+                "pct": -56.49,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -48.75,
+                "pct": -47.86,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -34.77,
+                "pct": -33.63,
                 "ongoing": true
               }
             ],
-            "ytd_pct": -54.75
-          },
-          {
-            "name": "삼성중공업",
-            "code": "010140",
-            "market": "코스피",
-            "cap": 137192,
-            "date": "2026-12-28",
-            "price": 15570.0,
-            "change": -280.0,
-            "change_pct": -1.77,
-            "y1_pct": -34.99,
-            "m1_pct": 6.28,
-            "quarters": [
-              {
-                "label": "26.1Q",
-                "start": "2026-01-01",
-                "since": "연초",
-                "pct": -35.39,
-                "ongoing": false
-              },
-              {
-                "label": "26.2Q",
-                "start": "2026-04-01",
-                "since": "4/1",
-                "pct": -36.32,
-                "ongoing": false
-              },
-              {
-                "label": "26.3Q",
-                "start": "2026-07-01",
-                "since": "7/1",
-                "pct": -33.18,
-                "ongoing": false
-              },
-              {
-                "label": "26.4Q",
-                "start": "2026-10-01",
-                "since": "10/1",
-                "pct": -20.96,
-                "ongoing": true
-              }
-            ],
-            "ytd_pct": -35.39
+            "ytd_pct": -53.96
           },
           {
             "name": "한화시스템",
             "code": "272210",
             "market": "코스피",
-            "cap": 134794,
-            "date": "2026-12-28",
-            "price": 71500.0,
-            "change": 700.0,
-            "change_pct": 0.99,
-            "y1_pct": 30.71,
-            "m1_pct": 28.14,
+            "cap": 148680,
+            "date": "2026-12-29",
+            "price": 78300.0,
+            "change": 8200.0,
+            "change_pct": 11.7,
+            "y1_pct": 41.34,
+            "m1_pct": 40.32,
             "quarters": [
               {
                 "label": "26.1Q",
                 "start": "2026-01-01",
                 "since": "연초",
-                "pct": 31.43,
+                "pct": 43.93,
                 "ongoing": false
               },
               {
                 "label": "26.2Q",
                 "start": "2026-04-01",
                 "since": "4/1",
-                "pct": -37.34,
+                "pct": -31.38,
                 "ongoing": false
               },
               {
                 "label": "26.3Q",
                 "start": "2026-07-01",
                 "since": "7/1",
-                "pct": -2.05,
+                "pct": 7.26,
                 "ongoing": false
               },
               {
                 "label": "26.4Q",
                 "start": "2026-10-01",
                 "since": "10/1",
-                "pct": -4.67,
+                "pct": 4.4,
                 "ongoing": true
               }
             ],
-            "ytd_pct": 31.43
+            "ytd_pct": 43.93
+          },
+          {
+            "name": "삼성중공업",
+            "code": "010140",
+            "market": "코스피",
+            "cap": 134425,
+            "date": "2026-12-29",
+            "price": 15720.0,
+            "change": 550.0,
+            "change_pct": 3.63,
+            "y1_pct": -36.1,
+            "m1_pct": 7.3,
+            "quarters": [
+              {
+                "label": "26.1Q",
+                "start": "2026-01-01",
+                "since": "연초",
+                "pct": -34.77,
+                "ongoing": false
+              },
+              {
+                "label": "26.2Q",
+                "start": "2026-04-01",
+                "since": "4/1",
+                "pct": -35.71,
+                "ongoing": false
+              },
+              {
+                "label": "26.3Q",
+                "start": "2026-07-01",
+                "since": "7/1",
+                "pct": -32.53,
+                "ongoing": false
+              },
+              {
+                "label": "26.4Q",
+                "start": "2026-10-01",
+                "since": "10/1",
+                "pct": -20.2,
+                "ongoing": true
+              }
+            ],
+            "ytd_pct": -34.77
           }
         ]
       }
     ],
     "closed": null,
-    "kr_date": "2026-12-28"
+    "kr_date": "2026-12-29"
   },
   "digest": {
     "weekly": {
       "news": [
-        "공공기관 지방이전: 한은 등 이전 추진에 반발 노조 집회 및 대통령의 강경 방침",
-        "탄핵 정국: 조희대 대법원장 탄핵소추안 헌재 심판 착수 및 대학가와 법원의 집단 반발",
-        "사이버 보안: AI 악용 해킹으로 대기업 및 금융기관 연쇄 개인정보 유출 사고 발생"
+        "공공기관 지방이전: 한은 등 이전 반발 속 대통령 강경 추진",
+        "대법원장 탄핵 정국: 대학가 규탄 총회와 여야 극한 대치",
+        "사이버 보안 비상: AI 활용 해킹과 연쇄 개인정보 유출",
+        "정치 갈등: 헌정사상 첫 대법원장 탄핵 심판과 여야 대립"
       ],
       "market": [
-        "미국 통제법: 대중국 AI 반도체 수출통제 강화 법안 여파로 국내 반도체주 하락 압력",
-        "지수 변동성: 외국인 매도와 대외 불확실성 속 코스피 5,100~5,200선 박스권 등락",
-        "업종 차별화: CES 피지컬 AI 기대감 속 현대차·기아 등 자동차주 및 2차전지 반등"
+        "미국 대중국 통제: 반도체 수출 규제 강화 법안 파장",
+        "반도체 랠리: HBM4E 양산 및 AI 수요 기대감 확산",
+        "환율과 증시: 코스피 5,200선 공방과 변동성 장세",
+        "자동차·로봇: CES 기대감 속 현대차그룹주 강세"
       ],
       "days": 7
     },
     "monthly": {
       "news": [
-        "헌정사상 첫 탄핵: 국회의 조희대 대법원장 탄핵소추안 가결 및 헌재의 본격 심판 착수",
-        "공공기관 지방이전: 정부의 제2차 공공기관 이전 계획 발표와 한국은행 등의 거센 반발",
-        "부동산·주거: 서울 아파트값 하락 전환 및 토지거래허가구역 6개월 연장 조치",
-        "국정 지지율: 사법부 갈등과 인사 논란 여파로 대통령 및 여당 지지율 하락세 기록"
+        "사법부 파행: 조희대 대법원장 탄핵소추안 가결 및 헌재 심판",
+        "공공기관 이전: 정부의 2차 지방 이전 추진과 한은 등 반발",
+        "국정 지지율: 대통령 지지율 하락 및 여야 정당 지지세 역전",
+        "사이버 보안: AI 악용 해킹 및 주요 기업·기관 정보 유출"
       ],
       "market": [
-        "코스피 급등락: 증안펀드 기대감과 AI 호황으로 5,500선 터치 후 글로벌 악재로 조정",
-        "반도체 공급망: 미·중 반도체 수출통제 및 우회 수출 조사 속 HBM 주도권 경쟁 심화",
-        "환율 급등락: 대외 불확실성과 외인 자금 이탈 영향으로 원/달러 환율 1,350원대 돌파",
-        "보안 및 신기술: AI 악용 해킹 확산에 따른 보안주 급등 및 전 국민 AI 서비스 출시"
+        "코스피 급등락: 증안펀드 기대와 AI 수익성 우려로 5,000선 등락",
+        "반도체 공급망: 미국의 대중국 수출 통제와 텍사스 대규모 투자",
+        "수급과 환율: 외국인 자금 이탈 및 원/달러 환율 변동성 확대",
+        "대미 통상 압박: 트럼프의 관세 경고와 알래스카 LNG 투자 요구"
       ],
       "days": 30
     }
   },
-  "date": "2026-12-28"
+  "date": "2026-12-29"
 }

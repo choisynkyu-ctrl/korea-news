@@ -1,8 +1,8 @@
 {
- "date": "2026-12-28",
- "asof": "2026-12-28",
- "risk_now": 64.2,
- "safe_now": 35.8,
+ "date": "2026-12-29",
+ "asof": "2026-12-29",
+ "risk_now": 64.5,
+ "safe_now": 35.5,
  "risk_goal": 70.0,
  "risk_target_plan": 70.0,
  "band": [
@@ -11,10 +11,10 @@
  ],
  "out_band": true,
  "status": "범위 안",
- "risk_after": 72.4,
- "ret_total": 13.0,
- "ret_day": 0.1,
- "sp500_1m": 3.2,
+ "risk_after": 72.7,
+ "ret_total": 12.3,
+ "ret_day": -0.6,
+ "sp500_1m": 1.7,
  "crash": false,
  "crash_limit": 15.0,
  "check_month": false,
@@ -30,9 +30,9 @@
   {
    "sector": "미국 대형주",
    "group": "위험",
-   "now": 46.3,
+   "now": 46.6,
    "target": 41,
-   "gap": 5.3,
+   "gap": 5.6,
    "ret": 37.8
   },
   {
@@ -41,7 +41,7 @@
    "now": 5.8,
    "target": 12,
    "gap": -6.2,
-   "ret": 0.1
+   "ret": 0.3
   },
   {
    "sector": "국내 고배당주",
@@ -49,7 +49,7 @@
    "now": 10.6,
    "target": 13,
    "gap": -2.4,
-   "ret": -11.2
+   "ret": -11.9
   },
   {
    "sector": "리츠·인프라",
@@ -57,15 +57,15 @@
    "now": 1.4,
    "target": 4,
    "gap": -2.6,
-   "ret": 0.7
+   "ret": 1.1
   },
   {
    "sector": "국내 채권",
    "group": "안전",
-   "now": 17.3,
+   "now": 16.9,
    "target": 25,
-   "gap": -7.7,
-   "ret": 1.2
+   "gap": -8.1,
+   "ret": -2.3
   },
   {
    "sector": "금",
@@ -73,14 +73,14 @@
    "now": 1.4,
    "target": 5,
    "gap": -3.6,
-   "ret": -2.7
+   "ret": -3.3
   },
   {
    "sector": "대기현금",
    "group": "안전",
-   "now": 17.1,
+   "now": 17.2,
    "target": 0,
-   "gap": 17.1,
+   "gap": 17.2,
    "ret": null
   }
  ],
@@ -89,25 +89,25 @@
    "name": "ISA",
    "share": 10.6,
    "risk_in": 100.0,
-   "ret": -11.2
+   "ret": -11.9
   },
   {
    "name": "연금저축①",
-   "share": 46.3,
+   "share": 46.6,
    "risk_in": 100.0,
    "ret": 37.8
   },
   {
    "name": "연금저축②",
-   "share": 42.7,
-   "risk_in": 16.6,
-   "ret": 0.7
+   "share": 42.4,
+   "risk_in": 16.9,
+   "ret": -1.6
   },
   {
    "name": "IRP",
    "share": 0.3,
-   "risk_in": 36.7,
-   "ret": 0.7
+   "risk_in": 37.3,
+   "ret": -1.1
   }
  ],
  "projection": [
