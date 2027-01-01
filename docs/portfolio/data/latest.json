@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "asof": "2026-12-30",
  "risk_now": 64.5,
  "safe_now": 35.5,
@@ -14,7 +14,7 @@
  "risk_after": 72.7,
  "ret_total": 12.2,
  "ret_day": -0.1,
- "sp500_1m": -0.2,
+ "sp500_1m": -1.1,
  "crash": false,
  "crash_limit": 15.0,
  "check_month": false,

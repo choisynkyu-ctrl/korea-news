@@ -1,411 +1,532 @@
 {
-  "headline_of_day": "2026년 마지막 날 대법원장 탄핵 대치와 일몰법안 필리버스터가 이어지는 가운데, 물가 부담과 새해 제도 개편이 맞물렸습니다.",
-  "market_headline": "코스피는 반도체주 약세로 5,177.80에 마감한 반면, 2차전지와 바이오 대형주는 강한 반등세를 나타냈습니다.",
+  "headline_of_day": "새해 첫날 한국 수출이 역대 최대 1조 1,931억 달러를 돌파하며 세계 4위에 올라선 가운데, 이재명 대통령은 신년사에서 양극화 해소를 최우선 국정과제로 천명했습니다.",
+  "market_headline": "코스피는 직전 거래일 5,177.80으로 마감한 가운데, 뉴욕증시는 트럼프의 이란 재공습 검토설에 따른 WTI 유가 5.61% 급등과 긴축 우려로 하락했습니다.",
   "market_comment": [
-    "국내 증시: 반도체 약세 속 코스피 1.16% 하락, 2차전지·바이오 선방",
-    "해외 증시: 미 연준 긴축 우려에 다우 하락 및 S&P500 0.84% 내림세",
-    "환율 동향: 안전자산 선호 속 원/달러 1,333.22원으로 소폭 상승 마감",
-    "반도체 업종: 미 수출통제법 여파로 삼성전자·SK하이닉스 동반 2%대 하락"
+    "국내 증시: 반도체주 약세로 5,170선 마감, 2차전지·바이오는 강세",
+    "해외 증시: 이란 공습 검토설에 유가 급등, 뉴욕증시 4일 연속 하락",
+    "외환 시장: 원/달러 환율 1,330원대 초반 보합세로 안정권 유지",
+    "업종별 동향: 연말 2차전지·바이오 급등하며 대형 반도체와 차별화"
   ],
   "stories": [
     {
       "rank": 1,
       "category": "경제/정책",
-      "title": "올해 소비자물가 2.7% 상승…한은 \"1월에도 3% 안팎 고물가 지속\"",
-      "summary": "올해 소비자물가 상승률이 중동 긴장 등에 따른 고유가 영향으로 2.7%를 기록하며 3년 만에 가장 높은 수준을 나타냈습니다. 12월 물가상승률이 2.9%로 예상치를 웃돈 가운데 근원물가도 3.0% 오름세를 보였습니다. 한국은행은 내년 1월에도 내구재와 개인서비스를 중심으로 3% 내외의 높은 물가 상승세가 이어질 것으로 전망했습니다.",
-      "why_it_matters": "고물가 장기화로 가계의 실질 구매력이 제약되고 한국은행의 통화정책 긴축 부담이 이어질 수 있습니다.",
-      "related": [],
-      "sources": [
-        {
-          "name": "연합뉴스",
-          "title": "올해 물가 2.7%↑ 3년 만에 최고…석유최고가격제 없었다면 3.2%(종합2보)",
-          "link": "https://www.yna.co.kr/view/AKR20261231017353002"
-        },
-        {
-          "name": "한겨레",
-          "title": "올해 소비자물가 2.7%↑…3년 만에 최대 폭",
-          "link": "https://www.hani.co.kr/arti/economy/economy_general/1294447.html"
-        },
-        {
-          "name": "동아일보",
-          "title": "한은 “내년 1월 물가도 3% 안팎…근원물가 상당 기간 높은 오름세”",
-          "link": "https://www.donga.com/news/Economy/article/all/20261231/135296661/1"
-        },
-        {
-          "name": "KBS",
-          "title": "한은 “내년 1월 소비자물가 3% 안팎 높은 오름세 지속”",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KaERqQW1jM1VxcVFrUFYwbldNSDNjWEc1QXJaREkzcUVscjhPWlNXd0p3Z3VJMGlIOURXY1lveExsMENwSEFkTXlsMjlrLWRhN2tQUW81RDhoeTg?oc=5"
-        },
-        {
-          "name": "KB Think",
-          "title": "12월 소비자물가 2.9%↑·예상치 상회…근원물가 3.0% 상승(종합)",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE83cU93VnpvWmtHbHdBSmt2RDJXQ2RvUU56X3BkUjFOeGQzRFhjbzBtTUthZDNOTXEwbkZoaFNEbG1jcGFFakhLZWcyeHRGbm5ScVNpZWtBZGM3WHd4ZkttQUZ5UjJrMkVUQlhTeEQxRTdxZw?oc=5"
-        }
-      ],
-      "llm_rank": 2,
-      "outlets": 4,
-      "score": 0.797
-    },
-    {
-      "rank": 2,
-      "category": "증시/금융",
-      "title": "코스피 5,177선 폐장…롤러코스터 장세 속 연간 22.9% 상승 마감",
-      "summary": "2026년 국내 증시가 사상 최고치 경신과 급락을 반복하는 롤러코스터 장세 끝에 코스피 5,177.80으로 한 해 거래를 마쳤습니다. 연간 기준으로는 22.87% 상승률을 기록했으나 고점 대비 크게 밀리며 투자자들의 아쉬움을 남겼습니다. 증권가에서는 새해 초 반도체 실적 발표와 미중 갈등 향방이 증시 반등의 첫 시험대가 될 것으로 보고 있습니다.",
-      "why_it_matters": "유례없는 변동성을 겪은 국내 증시의 새해 반등 여부가 대형 반도체 실적과 글로벌 통상 환경에 달려 있음을 시사합니다.",
+      "title": "지난해 연간 수출 1조 1,931억 달러… 역대 최대·세계 4위 전망",
+      "summary": "지난해 한국 연간 수출액이 전년 대비 68.2% 증가한 1조 1,931억 달러를 기록해 사상 처음으로 1조 달러를 돌파했습니다. 연간 무역수지도 4,048억 달러 흑자로 사상 최대를 경신했으며, 12월 반도체 수출은 사상 처음으로 700억 달러를 넘어선 745억 달러를 기록했습니다.",
+      "why_it_matters": "반도체 슈퍼사이클에 힘입어 사상 최대 수출과 무역흑자를 달성함으로써 한국의 글로벌 무역 순위가 세계 4위권으로 도약했습니다.",
       "related": [
+        "반도체",
         "삼성전자",
         "SK하이닉스"
       ],
       "sources": [
         {
           "name": "연합뉴스",
-          "title": "\"연초 코스피, 반도체 실적·미중 갈등이 첫 시험대\"",
-          "link": "https://www.yna.co.kr/view/AKR20261231025000008"
+          "title": "작년 수출, 역대 최대 1조1천931억달러…세계 4위 전망(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20270101023952003"
         },
         {
           "name": "연합뉴스",
-          "title": "[2027 증시 전망] ③ 삼전닉스 합산 영업익 1천조 기대…주가 전망은 극과극",
-          "link": "https://www.yna.co.kr/view/AKR20261230032800008"
+          "title": "[2보] 작년 수출, 역대 최대 1조1천931억달러…세계 4위 전망",
+          "link": "https://www.yna.co.kr/view/AKR20270101023951003"
         },
         {
           "name": "연합뉴스",
-          "title": "[2027 증시 전망] ① 극단으로 갈리는 전망치…\"9천피\" vs \"5천피 밑\"",
-          "link": "https://www.yna.co.kr/view/AKR20261230084300008"
+          "title": "[속보] 작년 무역수지 역대 최대 4천48억달러 흑자",
+          "link": "https://www.yna.co.kr/view/AKR20270101025600003"
         },
         {
-          "name": "조선일보",
-          "title": "개미들 천불나게 하는 통계... 올해 코스피 상승률 22.9%로 주요 20國 중 1위",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSC14ZmhLeHNmOWZ4dnpla2t0THNDd21aWEtlRzhaTW1CY3l4VDhoWU92cFZxVzBuSVBsUEZOdWhwWFJsRDM5VGxfclRORm9HZE5nY01RcVVKS0tkX2phYnlKc0lZZkk0MHhtVkFMSldEcUo0emRSeWFTODRPWVVweQ?oc=5"
+          "name": "연합뉴스",
+          "title": "[속보] 12월 반도체 수출 745억달러…월간 첫 700억달러 돌파",
+          "link": "https://www.yna.co.kr/view/AKR20270101024900003"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "[속보] 작년 반도체 수출 5천342억달러로 208％↑…역대 최대",
+          "link": "https://www.yna.co.kr/view/AKR20270101025400003"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "[속보] 12월 수출 1천413억달러로 월 기준 최대…103％↑",
+          "link": "https://www.yna.co.kr/view/AKR20270101024000003"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "[1보] 작년 수출 1조1천931억달러로 68％ 증가…사상 최대",
+          "link": "https://www.yna.co.kr/view/AKR20270101023900003"
         },
         {
           "name": "한겨레",
-          "title": "‘일장춘몽’ 코스피, 올해 마지막 종가 5177…씁쓸한 성적표",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPd3JKWkxSWmY0N2FjNGlmZlU2Y2JBVFNJM3NPdkJBcG5XaVFPV2s2Vy01R1RnWk96ZXFLcWFYT0p2c2tHQlNLTGZ3NXlZdHhCUE44Qjlhb1o0V2xvU2dpVVVFcGZaaWc?oc=5"
+          "title": "[속보] 작년 수출 ‘역대 최대’ 1조1931억달러…세계 4위 전망",
+          "link": "https://www.hani.co.kr/arti/economy/marketing/1294614.html"
         },
         {
-          "name": "연합인포맥스",
-          "title": "대신證 \"코스피 역사적 저평가…새해 초반 분위기 반전될 것\"",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CNC1aN3NSQUd5TkRmb2hPNnpNRmxRNV9RLUd6QzRVQ2ctSUYySGEzb3BFbllGMDhJbVdnNE1UNXBrLThna3RZcGZjRng2UjNoZ0dNTHd5a3lNREw0SDZfTnFKWnNjNU15eVdIZkdIZTI?oc=5"
+          "name": "경향신문",
+          "title": "[속보] 12월 수출 1413억달러…월 기준 최고 기록",
+          "link": "https://www.khan.co.kr/article/202701010904001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+        },
+        {
+          "name": "동아일보",
+          "title": "반도체 호황에 날개 단 수출…세계 수출국 4위 고지",
+          "link": "https://www.donga.com/news/Economy/article/all/20270101/135301828/1"
+        },
+        {
+          "name": "조선일보",
+          "title": "지난해 수출 1조1931억달러 사상 최대… 세계 4위 전망",
+          "link": "https://www.chosun.com/economy/economy_general/2027/01/01/PKP3CEQOMNHVVJ63IZCZYXTISQ/"
+        },
+        {
+          "name": "매일경제",
+          "title": "[속보] 작년 수출 1조1931억달러로 68％ 증가…사상 최대",
+          "link": "https://www.mk.co.kr/news/economy/12247628"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "[속보] 12월 반도체 수출 745억달러…월간 첫 700달러 돌파",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KRGhVOW5PTUt2NHpiN2xMOUZSTWE5TGRtUlNHbl9qMjFnOUxBUmR0SHFMXzB5QnNhLWpPVi10Ri1CWUNTN2FnTWkxZTlzendTRXFTSzlrSjBDeEXSAWBBVV95cUxNRkJBUjZMUWFXelBJUEhzQUpCREhpaFNzc0IzRUJkX05lR2FEWm1IeTZJNlljbjBKM205d0pEd2xIN3BkcnVlRERKVVZIQW94WTlEUEpMY2xMU2prSmd4dzI?oc=5"
         }
       ],
       "llm_rank": 1,
-      "outlets": 3,
-      "score": 0.76
+      "outlets": 6,
+      "score": 1.0
+    },
+    {
+      "rank": 2,
+      "category": "정치",
+      "title": "이 대통령, 신년사서 \"양극화는 사회적 재난… 가용 자원 총동원\"",
+      "summary": "이재명 대통령은 2027년 신년사를 통해 양극화를 사회적·구조적 재난으로 규정하고 이를 극복하기 위해 가용한 모든 자원과 역량을 집중 투입하겠다고 밝혔습니다. 이 대통령은 탈진영·탈이념의 실용적 국정 운영을 강조하며 성장의 과실이 고루 돌아가는 민생 역전의 한 해를 만들겠다고 약속했습니다.",
+      "why_it_matters": "집권 2년 차 정부가 거시 지표 호조 이면의 사회적 격차 완화와 기본사회 정책을 본격 추진할 것임을 예고했습니다.",
+      "related": [],
+      "sources": [
+        {
+          "name": "경향신문",
+          "title": "이 대통령, 현충원 참배로 새해 일정 시작…“함께 행복·함께 성장”",
+          "link": "https://www.khan.co.kr/article/202701011030001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+        },
+        {
+          "name": "동아일보",
+          "title": "李 “함께 성장하는 대한민국”…국힘 “재판부터 받으시라”",
+          "link": "https://www.donga.com/news/Politics/article/all/20270101/135301719/1"
+        },
+        {
+          "name": "동아일보",
+          "title": "李, 새해 첫날 현충원 참배…“함께 행복한 나라, 함께 성장하는 대한민국”",
+          "link": "https://www.donga.com/news/Politics/article/all/20270101/135301547/1"
+        },
+        {
+          "name": "조선일보",
+          "title": "李, 현충원 참배로 새해 시작 “함께 행복한 나라 함께 성장하는 대한민국”",
+          "link": "https://www.chosun.com/politics/politics_general/2027/01/01/A7XHT2PCM5FHRKON5MSLNCNULE/"
+        },
+        {
+          "name": "SBS",
+          "title": "이 대통령, 새해 첫날 현충원 참배…\"함께 성장하는 대한민국\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919338"
+        },
+        {
+          "name": "SBS",
+          "title": "이 대통령 신년사 \"2027년, 양극화 극복하고 민생 역전\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919017"
+        },
+        {
+          "name": "SBS",
+          "title": "이 대통령 \"사회안전망에 구멍…기본사회 정책들 본격 논의해야\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918311"
+        },
+        {
+          "name": "JTBC",
+          "title": "'양극화' 9번 언급한 이 대통령 신년사…\"탈진영·탈이념 실용적 국정 운영 하겠다\"",
+          "link": "https://news.jtbc.co.kr/article/NB12335803"
+        },
+        {
+          "name": "JTBC",
+          "title": "이 대통령 \"국가적 재난, 양극화 해소 총력…생각 다른 목소리도 듣겠다\"",
+          "link": "https://news.jtbc.co.kr/article/NB12335790"
+        },
+        {
+          "name": "JTBC",
+          "title": "\"새해엔 많이 바뀔 겁니다\"…이 대통령 1순위는 '양극화'",
+          "link": "https://news.jtbc.co.kr/article/NB12335747"
+        },
+        {
+          "name": "뉴스핌",
+          "title": "李대통령, 새해 첫날 현충원 참배…\"함께 행복한 나라, 함께 성장하는 대한민국\"",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nVS1xRlFEQWNYbjlwNGdfaWM0UzAzRk9WdXNHc2M2RWJvcUZKNkt4OHZNS05LNHFnNHIycnk0cVhoSzVGM2JtY1JwS1k5U0RUMzlJbGM0X084a1Bl?oc=5"
+        }
+      ],
+      "llm_rank": 2,
+      "outlets": 5,
+      "score": 0.877
     },
     {
       "rank": 3,
       "category": "정치",
-      "title": "국회 '일몰법안' 연내 처리 무산 위기…사흘째 필리버스터 극한 대치",
-      "summary": "조희대 대법원장 탄핵소추안 처리에 반발한 국민의힘이 무제한 토론(필리버스터)을 사흘째 이어가면서 주요 일몰법안들의 연내 처리가 불투명해졌습니다. 더불어민주당은 민생 법안의 처리를 위해 필리버스터 중단을 촉구하며 입법 공백 책임을 야당에 돌렸습니다. 반면 국민의힘은 본회의 의결 법안 이송 지연은 여당의 책임이라며 맞서고 있습니다.",
-      "why_it_matters": "세법 및 고용 관련 일몰 법안이 제때 연장되지 못하면 새해 벽두부터 민생·산업 현장에 제도적 혼선이 발생할 수 있습니다.",
+      "title": "민주당 김민석 \"조희대 탄핵으로 헌정질서 수호\"… 여야 대치 심화",
+      "summary": "김민석 더불어민주당 대표는 새해 첫날 신년인사회에서 조희대 대법원장 탄핵심판을 완수해 민주주의와 헌정 질서를 바로 세우겠다는 정면 돌파 의지를 재확인했습니다. 반면 국민의힘 장동혁 대표는 현충원을 참배하며 당내 쇄신 요구에 선을 긋고 제폭구민을 언급하며 맞서 정치권 긴장이 고조되고 있습니다.",
+      "why_it_matters": "초유의 대법원장 탄핵 정국을 둘러싼 여야의 극한 대립이 지속되며 새해 정국 안정과 입법 드라이브에 난항이 예상됩니다.",
       "related": [],
       "sources": [
         {
+          "name": "연합뉴스",
+          "title": "장동혁 \"징계소송, 대법 판단 받을 것…비대위 요구 근거 가져와야\"",
+          "link": "https://www.yna.co.kr/view/AKR20270101032700001"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "국힘, 현충원 참배…장동혁 \"대한민국, 다시 국민의 나라로\"",
+          "link": "https://www.yna.co.kr/view/AKR20270101028800001"
+        },
+        {
+          "name": "한겨레",
+          "title": "김민석, 새해 첫날 “조희대 탄핵으로 헌정질서 바로 세울 것”",
+          "link": "https://www.hani.co.kr/arti/politics/politics_general/1294636.html"
+        },
+        {
+          "name": "한겨레",
+          "title": "장동혁 “이제 당 살 만하니 ‘너 나가라’?…임기 채울 것”",
+          "link": "https://www.hani.co.kr/arti/politics/politics_general/1294635.html"
+        },
+        {
+          "name": "경향신문",
+          "title": "김민석, 새해 첫인사로 “조희대 탄핵으로 민주주의 바로 세울 것”",
+          "link": "https://www.khan.co.kr/article/202701011031001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+        },
+        {
           "name": "동아일보",
-          "title": "한병도 “기괴한 입법 화풀이 멈추라” 국힘에 필버 중단 호소",
-          "link": "https://www.donga.com/news/Politics/article/all/20261231/135296891/2"
+          "title": "장동혁 현충원에 남긴 ‘제폭구민’…“포악한 것을 물리치다”",
+          "link": "https://www.donga.com/news/Politics/article/all/20270101/135301808/1"
         },
         {
-          "name": "매일경제",
-          "title": "정책조정회의 발언하는 한병도 더불어민주당 원",
-          "link": "https://www.mk.co.kr/news/politics/12246717"
+          "name": "동아일보",
+          "title": "김민석 새해 첫 행사에 친청계 불참…金 “탄핵으로 헌정 세울 것”",
+          "link": "https://www.donga.com/news/Politics/article/all/20270101/135301734/1"
+        },
+        {
+          "name": "조선일보",
+          "title": "헌재 “첨예한 대립, 깊이 숙고” vs 대법 “직무정지 빨리 해소돼야”",
+          "link": "https://www.chosun.com/national/court_law/2027/01/01/MKHDDNQCYNBBNPWR3XCA4VZCRM/"
+        },
+        {
+          "name": "조선일보",
+          "title": "김민석, 새해 첫날 “曺 탄핵으로 민주주의 세울 것”",
+          "link": "https://www.chosun.com/politics/politics_general/2027/01/01/LAUYSSGE3BBDHDUYMJW2RBAHCA/"
         },
         {
           "name": "SBS",
-          "title": "'일몰 법안' 5건 해 넘기나…사흘째 필리버스터",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917595"
+          "title": "김민석, 새해 첫날 \"조희대 탄핵으로 민주주의 세울 것\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919404"
         },
         {
           "name": "SBS",
-          "title": "여야, 이틀째 필리버스터 대치…못 끝내면 일몰법 연내 처리 무산",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917111"
+          "title": "돌멩이 또 소환한 대통령…김민석 \"전 이름부터 돌멩이\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918696"
         },
         {
           "name": "SBS",
-          "title": "정점식 \"여당, 일몰법 폐지 야당 탓 돌리려 정부에 이송 안 해\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917106"
+          "title": "김민석, 의원총회서 \"이미 시작된 탄핵 싸움, 모든 걸 다 걸고 하자\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918688"
+        },
+        {
+          "name": "SBS",
+          "title": "탄핵소추단, 조희대 직무정지 가처분 검토에 \"노골적인 시간끌기\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918647"
         },
         {
           "name": "JTBC",
-          "title": "여야, 사흘째 벼랑 끝 대치…일몰법 연내 처리 불투명",
-          "link": "https://news.jtbc.co.kr/article/NB12335607"
-        },
-        {
-          "name": "JTBC",
-          "title": "탄핵 이유로 필리버스터 '극한 대치'…일몰법 무산 위기",
-          "link": "https://news.jtbc.co.kr/article/NB12335558"
+          "title": "\"모든 걸 다 걸자\"는 김민석…새해 첫날도 \"탄핵으로 헌정질서 회복\"",
+          "link": "https://news.jtbc.co.kr/article/NB12335817"
         }
       ],
       "llm_rank": 4,
-      "outlets": 4,
-      "score": 0.711
+      "outlets": 7,
+      "score": 0.871
     },
     {
       "rank": 4,
-      "category": "산업/기업",
-      "title": "미 대중 반도체 수출통제 발효 임박…국내 반도체 업계 불확실성 고조",
-      "summary": "미국의 새 대중국 반도체 수출통제법 발효를 앞두고 뉴욕증시에서 반도체주가 일제히 하락한 가운데 국내 반도체주도 동반 약세를 보였습니다. 블룸버그는 중국이 미국의 통제법에 맞서 단계적 보복에 나설 것으로 전망했습니다. 국내 기업들은 AI 칩 자료 제출 요구 및 중국 내 생산공장의 미국 장비 도입 허가 만료 등 복합적인 통상 리스크에 직면했습니다.",
-      "why_it_matters": "미중 기술 패권 다툼이 격화되면서 한국 주력 수출품인 메모리 반도체의 공급망 불확실성과 실적 변동성이 커지고 있습니다.",
+      "category": "국제/외교",
+      "title": "트럼프 이란 재공습 검토 보도에 유가 급등… WTI 5%대 상승",
+      "summary": "도널드 트럼프 미국 대통령이 이란에 대한 대규모 공습 재개를 심각하게 검토하고 있다는 외신 보도가 나오면서 WTI 유가가 5.61% 급등해 80달러대로 올라섰습니다. 트럼프 대통령은 실제 폭격 여부는 아직 결정하지 않았다고 밝혔으나, 이란 측은 재공격 시 중동 전역을 넘어서는 전면전에 나설 것이라고 경고했습니다.",
+      "why_it_matters": "중동발 지정학적 불안 재점화는 국제유가 상승을 촉발해 진정되던 인플레이션과 글로벌 증시에 즉각적인 하방 압력으로 작용합니다.",
       "related": [
-        "삼성전자",
-        "SK하이닉스",
-        "한미반도체"
+        "정유",
+        "SK이노베이션"
       ],
       "sources": [
         {
           "name": "연합뉴스",
-          "title": "블룸버그 \"中, 美 반도체통제법에 단계적 보복\"",
-          "link": "https://www.yna.co.kr/view/AKR20261231024900009"
+          "title": "트럼프 이란 공습 재개 검토설에 국제유가 급등…WTI 5.9%↑",
+          "link": "https://www.yna.co.kr/view/AKR20270101010800072"
         },
         {
           "name": "연합뉴스",
-          "title": "수출통제법 발효 앞두고 반도체주 일제히 하락",
-          "link": "https://www.yna.co.kr/view/AKR20261231012500009"
+          "title": "트럼프 '이란 재공습 검토 보도'에 유가 5%대 급등",
+          "link": "https://www.yna.co.kr/view/AKR20261231151100009"
         },
         {
-          "name": "한국경제",
-          "title": "[단독] 美에 AI칩 자료 제출 거부 땐…韓 GPU 구매 막힐 수도 [김주완의 AX 인사이드]",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPYUVoSV9TbEEtcllRd19pdWpDVGtfRUYxZ0o2UVFjREE0a1U4ZFZ6bkEyOHkyUWFmOHMzR3BOUXhrcTA1M1RrQXZsY1pJazVuR05QdXBnaTdkdw?oc=5"
+          "name": "경향신문",
+          "title": "이란 안보소식통 “미 재공격시 중동 넘어 전면전···적과 연관된 모든 곳 표적”",
+          "link": "https://www.khan.co.kr/article/202701010910001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+        },
+        {
+          "name": "경향신문",
+          "title": "트럼프 “이란 폭격 재개 아직 결정 안 해”",
+          "link": "https://www.khan.co.kr/article/202701010843001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
         },
         {
           "name": "조선일보",
-          "title": "\"내년 1분기 낸드 가격 하락\" 잇따르는 메모리 고점론",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRzdTcVRYakV6TW80cnJCRzU0OTJ6NTdkZUdFalpRUFE4SzE0RVBRLXhUX3dsSXdfMGN5U1Mwb3A3aTV3aUNReDQwSnp0Z1pveUZIVVpoV05kWVUxOFljSVJrcl9kMHlGWElja09FbFd2VTVrMm1kUVpBcWJuMTJ3empDZw?oc=5"
+          "title": "트럼프, 새해 벽두에 이란 폭격하나… “아직 결정 안 해”",
+          "link": "https://www.chosun.com/international/us/2027/01/01/35DZHOJ5YZBOBAUJZNVLQOCT34/"
+        },
+        {
+          "name": "연합뉴스TV",
+          "title": "국제유가, 트럼프 이란공습 재개 검토설에 급등…WTI 6%↑",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XUndEZ3BISnZWMnkyb2RBbVVubjJlQjYtV0VhT0pSTTkzeWRmSzM0ZXRuMDBuY0E2Y2JWRHlRcnM0U3Q1d0xyYVREQVdZYWViSGpVR1VmTktlUHBTcm5yODJkS09YZ0E?oc=5"
+        },
+        {
+          "name": "연합뉴스TV",
+          "title": "’연말 산타랠리 없었다’…뉴욕증시 나흘 연속 하락",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ycVdQZGVmdUVJckg2d0tCdUdNZGQyd2xOQlNqWnAzN0Zjbzl2TVBnYWFBSjVlbXRoUWpkWVJ4UWs5V1VOYnlCR3F2V2NMbnBjMVpBOGlwbEhnaElvMXRRNjJEeTdZMTQ?oc=5"
         }
       ],
       "llm_rank": 3,
-      "outlets": 3,
-      "score": 0.674
+      "outlets": 4,
+      "score": 0.754
     },
     {
       "rank": 5,
-      "category": "정치",
-      "title": "이재명 대통령, 초대 공소청장 겸 검찰총장 후보자에 이정현 지명",
-      "summary": "이재명 대통령이 공석 1년 반 만에 현 정부 첫 검찰총장이자 향후 개편될 초대 공소청장 후보자로 이정현 직무대행을 지명했습니다. 청와대는 검찰 개혁 완수와 조직 안정성을 고려한 인사라고 설명했습니다. 이에 대해 국민의힘은 과거 이 후보자의 발언을 거론하며 대통령 관련 수사의 공소 취소를 겨냥한 코드 인사라고 강력 반발했습니다.",
-      "why_it_matters": "사법·검찰 개혁의 핵심 보직 인선이 마무리됨에 따라 향후 주요 정치적 재판의 유지 여부와 여야 대치가 한층 격화될 전망입니다.",
-      "related": [],
-      "sources": [
-        {
-          "name": "한겨레",
-          "title": "[뷰리핑] 이 대통령, 검찰총장 후보에 이정현 지명",
-          "link": "https://www.hani.co.kr/arti/politics/politics_general/1294454.html"
-        },
-        {
-          "name": "SBS",
-          "title": "첫 검찰총장 후보에 이정현…공소취소 논란 재점화?",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917376"
-        },
-        {
-          "name": "SBS",
-          "title": "첫 검찰총장 후보에 이정현…공소취소 논란 재점화하나",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917076"
-        },
-        {
-          "name": "SBS",
-          "title": "국민의힘, 이정현 검찰총장 지명에 \"공소취소 하겠단 선전포고\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917105"
-        },
-        {
-          "name": "JTBC",
-          "title": "검찰총장 후보자에 이정현 지명…공석 1년 반 만",
-          "link": "https://news.jtbc.co.kr/article/NB12335534"
-        },
-        {
-          "name": "서울신문",
-          "title": "‘공소취소’ 가능성 시사했던 이정현, 李정부 첫 검찰총장 지명",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pS2E2VEJFZEU1cnFacDQ2TVdBZEVPeGU4eVNsNEV6X0JaTUVDU3ppRC1GSEhiRHNId29VQmg1c0FPTDMwTjZ0WWstdWhiOXowUU9ESm5jUUdUTjFsYVRxTV80YWhUcVhveVZDOHhlR3FUcy1M?oc=5"
-        }
+      "category": "산업/기업",
+      "title": "트럼프, 美 공장 투자 시 車관세 10% 인하… 캐나다는 35% 인상",
+      "summary": "도널드 트럼프 미국 대통령이 미국 내 자동차 공장을 신·증설하는 기업에 대해 수입차 관세를 기존 15%에서 10%로 낮춰주기로 결정했습니다. 반면 캐나다산 승용차 및 주요 부품 관세는 35%로 대폭 인상하고 중국산 자동차 판매 금지법에 서명하는 등 무역 보호주의를 한층 강화했습니다.",
+      "why_it_matters": "미국 내 생산 시설 증설 여부에 따라 국내 완성차 업체의 대미 관세 부담과 글로벌 경쟁력이 크게 좌우될 수 있습니다.",
+      "related": [
+        "자동차",
+        "현대차",
+        "기아"
       ],
-      "llm_rank": 5,
-      "outlets": 4,
-      "score": 0.669
-    },
-    {
-      "rank": 6,
-      "category": "경제/정책",
-      "title": "정부, 2차 공공기관 140곳 지방이전 관보 고시…한은 등 제외",
-      "summary": "국토교통부가 별도 법 개정이 필요 없는 140개 공공기관의 지방이전 계획을 관보에 공식 고시하며 2차 이전을 본격화했습니다. 한국과학기술연구원은 대전, 한국지역난방공사는 전남광주통합특별시 등으로 이전 지역이 확정되었습니다. 반면 한국은행, 예금보험공사 등 법 개정이 필요한 34개 기관은 이번 고시에서 제외된 가운데 노조의 반발 집회가 열렸습니다.",
-      "why_it_matters": "대규모 공공기관 분산이 본격화되면서 국가 균형발전 기대와 함께 금융·연구 경쟁력 약화를 우려하는 갈등이 병존하고 있습니다.",
-      "related": [],
       "sources": [
         {
-          "name": "한겨레",
-          "title": "한은·예보 등 6개 기관 노조, 오늘 ‘지방 이전 반대’ 집회",
-          "link": "https://www.hani.co.kr/arti/economy/economy_general/1294465.html"
+          "name": "연합뉴스",
+          "title": "트럼프, 중국차 美판매 금지법 서명…정제구리 관세 15% 부과도(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261231084051009"
+        },
+        {
+          "name": "경향신문",
+          "title": "트럼프, 미국 내 공장 신·증설 시 자동차 관세 10%로 인하···현대차 투자 계획 인정될까",
+          "link": "https://www.khan.co.kr/article/202701011051001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+        },
+        {
+          "name": "경향신문",
+          "title": "트럼프, 캐나다 자동차 관세 35%로 인상···“한국·일본 등도 막대한 흑자국” 거론",
+          "link": "https://www.khan.co.kr/article/202701010852001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
         },
         {
           "name": "동아일보",
-          "title": "정부, 2차 공공기관 이전 140곳 관보 고시…한은 등 34곳은 법 개정 후",
-          "link": "https://www.donga.com/news/Politics/article/all/20261231/135296606/1"
-        },
-        {
-          "name": "매일경제",
-          "title": "경남에 달랑 6곳인데…절반은 노조가 이전 반대",
-          "link": "https://www.mk.co.kr/news/society/12246747"
-        },
-        {
-          "name": "조선일보",
-          "title": "\"한은·KIC 지방 이전… 동북아 금융허브 꿈 접나\"",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOajB0SGxFQ0RFbDVRWXFvYWdHNzlSSlIxU3dLQUFiZExPdzZDUGNQYlMwMklZbEwzNlkzU1VRenpsTVFuckU5WlZ3NnN1czlkZ2dPaE1CX1ZXLU9sc1dsUHdFeTZBM2pNMGFYQUtHYUM5MW1JOEpUcUp4THVLY3dxWHByaE5vMkRDSzU4a193?oc=5"
+          "title": "트럼프 “韓, 美서 막대한 무역 흑자 챙겼지만 이제 흐름 역전”",
+          "link": "https://www.donga.com/news/Inter/article/all/20270101/135301576/1"
         }
       ],
-      "llm_rank": 6,
-      "outlets": 4,
-      "score": 0.626
+      "llm_rank": 5,
+      "outlets": 3,
+      "score": 0.589
     },
     {
-      "rank": 7,
-      "category": "경제/정책",
-      "title": "새해 달라지는 경제·금융 제도…혼인지원금 100만원·월세공제 1400만원",
-      "summary": "정부가 발표한 '2027년부터 달라지는 것'에 따르면 새해 혼인신고를 하는 부부에게 소득과 무관하게 100만원이 지급됩니다. 월세 세액공제 한도는 연 1,400만원으로 확대되고 1주택자 종합부동산세 기본공제는 14억원으로 상향됩니다. 아울러 비수도권 국립대 30곳 신입생의 등록금이 전액 면제되며 근로장려금 수급 기준도 완화됩니다.",
-      "why_it_matters": "서민 주거비 완화와 청년층 자산 형성, 저출생 대책 등 일상생활과 직결된 세제·복지 혜택이 대폭 개편됩니다.",
-      "related": [],
+      "rank": 6,
+      "category": "산업/기업",
+      "title": "삼성전자·SK·두산 총수, 새해 화두로 일제히 'AI'·'적기 투자' 제시",
+      "summary": "최태원 SK그룹 회장은 신년사에서 메모리 경쟁력을 바탕으로 AI 인프라 사업과 전기화를 확장하는 'AI 플라이휠' 전략을 강조했습니다. 박정원 두산그룹 회장 역시 원전·가스터빈·반도체 소재 등 핵심 사업에 대한 적기 투자를 주문했으며 노태문 삼성전자 사장은 전자정보통신산업진흥회장에 취임해 산업 경쟁력 강화를 다짐했습니다.",
+      "why_it_matters": "주요 대기업 그룹사들이 AI 중심의 사업 구조 재편과 인프라 선점 투자를 최우선 경영 목표로 설정했습니다.",
+      "related": [
+        "SK하이닉스",
+        "두산에너빌리티",
+        "삼성전자"
+      ],
       "sources": [
         {
           "name": "연합뉴스",
-          "title": "[새해 달라지는 것] 거주 1주택 종부세 공제 14억…장기보유 혜택 축소",
-          "link": "https://www.yna.co.kr/view/AKR20261230140600002"
+          "title": "[신년사] SK 최태원 \"기회 맞물려 더 큰 성장 이끄는 AI 플라이휠 돌려야\"",
+          "link": "https://www.yna.co.kr/view/AKR20270101028900003"
         },
         {
           "name": "연합뉴스",
-          "title": "[새해 달라지는 것] 근로장려금 대상·지급액 확대…월세공제 한도 늘려",
-          "link": "https://www.yna.co.kr/view/AKR20261230130100002"
+          "title": "[신년사] 두산 박정원 \"적기 투자로 AI 시대 성장 기반 강화\"",
+          "link": "https://www.yna.co.kr/view/AKR20270101031700003"
         },
         {
           "name": "연합뉴스",
-          "title": "[새해 달라지는 것] 고배당주 배당소득 분리과세…전자 주주총회 의무화",
-          "link": "https://www.yna.co.kr/view/AKR20261230177900002"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "새해 혼인신고 부부에 100만원…지방 국립대 신입생 등록금 무료",
-          "link": "https://www.yna.co.kr/view/AKR20261230180500002"
-        },
-        {
-          "name": "한겨레",
-          "title": "내년부터 월세 세액공제 1400만원…혼인하면 100만원 지원",
-          "link": "https://www.hani.co.kr/arti/economy/economy_general/1294457.html"
+          "title": "노태문 삼성전자 사장, 전자정보통신산업진흥회장 취임",
+          "link": "https://www.yna.co.kr/view/AKR20270101030600003"
         },
         {
           "name": "경향신문",
-          "title": "근로장려금 최대 360만원, 월세세액공제 연간 1400만원까지[경제분야 2027 달라지는 점]",
-          "link": "https://www.khan.co.kr/article/202612311000111/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+          "title": "박정원 두산 회장 신년사 “적기 투자로 AI 시대 성장 기반 공고히”",
+          "link": "https://www.khan.co.kr/article/202701010948001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
         },
         {
           "name": "경향신문",
-          "title": "[2027 달라지는 것]경계선 지능 청소년 치료비 지원…혼인신고 부부에 100만원 지급",
-          "link": "https://www.khan.co.kr/article/202612311000061/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+          "title": "최태원 SK회장 신년사 “AI로 성장 이어가자”…‘틀 깨는 변화’도 주문",
+          "link": "https://www.khan.co.kr/article/202701010938001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
         },
         {
-          "name": "경향신문",
-          "title": "[2027 달라지는 것]지방국립대 신입생 등록금 ‘0원’···유아 무상교육 3세까지",
-          "link": "https://www.khan.co.kr/article/202612311000051/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+          "name": "조선일보",
+          "title": "[2027 신년사] 박정원 두산 회장 “적기 투자로 AI 시대 성장 기반 공고히”",
+          "link": "https://www.chosun.com/economy/industry-company/2027/01/01/MNTDKMJZMMZDMMRXGNTDQYJVGU/"
         },
         {
-          "name": "매일경제",
-          "title": "[속보]새해 혼인신고 부부에 100만원…지방 국립대 신입생 등록금 무료",
-          "link": "https://www.mk.co.kr/news/economy/12246724"
+          "name": "조선일보",
+          "title": "[2027 신년사] 최태원 SK 회장 “AI 인프라 키우고 전기화로 사업 확장”",
+          "link": "https://www.chosun.com/economy/industry-company/2027/01/01/GY3WMYZXGY3DMZLGG5SDAYLGG4/"
         }
       ],
-      "llm_rank": 7,
-      "outlets": 4,
-      "score": 0.583
+      "llm_rank": 6,
+      "outlets": 3,
+      "score": 0.546
     },
     {
-      "rank": 8,
-      "category": "산업/기업",
-      "title": "방미통위, 유진이엔티 YTN 최다출자자 자격 직권취소 결정",
-      "summary": "방송미디어통신위원회가 유진ENT에 내줬던 YTN 최다액출자자 변경승인 처분을 직권으로 취소하기로 의결했습니다. 처분이 확정되면 유진그룹은 YTN의 최대주주 지위를 상실하게 되며 방미통위는 의결권 제한을 통보할 방침입니다. 유진ENT 측은 정부 처분의 부당성을 주장하며 즉각 행정소송 등 법적 대응을 예고했습니다.",
-      "why_it_matters": "보도전문채널의 지배구조가 다시 원점으로 돌아갈 위기에 놓이면서 언론 지형 및 법적 공방에 따른 진통이 예상됩니다.",
+      "rank": 7,
+      "category": "정치",
+      "title": "여야 대치 속 일몰 4시간 앞두고 지방세법 등 5건 본회의 통과",
+      "summary": "국민의힘이 필리버스터를 전격 일부 중단하면서 연말 효력 상실 위기에 처했던 지방세기본법과 지방세법 개정안 등 주요 일몰법안 5건이 31일 밤 국회 본회의를 통과했습니다. 담배소비세분 지방교육세 공백 등을 가까스로 막았으나 여야 합의가 이뤄지지 않은 나머지 법안들은 1월 임시국회에서 다뤄질 예정입니다.",
+      "why_it_matters": "지방재정 및 교육 복지 예산의 대규모 결손 위기를 넘기며 민생 행정의 급한 불을 껐습니다.",
       "related": [],
       "sources": [
         {
           "name": "SBS",
-          "title": "방미통위, 유진이엔티의 'YTN 최대 주주 자격' 취소…의결권 제한 통보 예정",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917033"
+          "title": "지방세기본법 등 일몰법안 5건 극적 처리",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919019"
+        },
+        {
+          "name": "SBS",
+          "title": "새해 몇 시간 앞 일몰법안 극적 합의…\"2건 처리하기로\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918698"
+        },
+        {
+          "name": "SBS",
+          "title": "민주당 \"여야, 지방세법 등 2건 오늘 처리…나머지 3건은 1월 처리 합의\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918759"
+        },
+        {
+          "name": "SBS",
+          "title": "국민의힘, 오늘 밤 8시 필리버스터 중단…지방세법 등 2건 처리키로",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918745"
         },
         {
           "name": "JTBC",
-          "title": "방미통위, YTN 최대주주 변경승인 취소 가결…야권 위원 2명 퇴장",
-          "link": "https://news.jtbc.co.kr/article/NB12335581"
+          "title": "국힘 \"필리버스터 중단\"…일몰법안 추가 처리키로",
+          "link": "https://news.jtbc.co.kr/article/NB12335777"
+        },
+        {
+          "name": "JTBC",
+          "title": "지방세법 등 일몰법 5건 국회 통과…나머지 3건 폐기 수순",
+          "link": "https://news.jtbc.co.kr/article/NB12335780"
+        },
+        {
+          "name": "JTBC",
+          "title": "마지막 날까지 '볼모 잡힌' 민생법안…줄줄이 무산 위기",
+          "link": "https://news.jtbc.co.kr/article/NB12335774"
+        },
+        {
+          "name": "JTBC",
+          "title": "[단독]여야 일몰법 5건 중 2건 놓고 막판 줄다리기...\"매달 1300억원 날아가\"vs\"소급하면 될 일\"",
+          "link": "https://news.jtbc.co.kr/article/NB12335775"
+        },
+        {
+          "name": "동아일보",
+          "title": "‘치킨게임’ 여야, 4시간 남기고…5개 법안 일몰 면해",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SQ3VXM3lIRU1wN3Y1dlpFMTVLS3ZSV2hZUWVjN3ZxbWxUNXBCRHB6cXFmT3daRVVuci1pcWNuOHZSUVExSmNCR1cyYm41MEstWllZLWJMU1RRUVdDRFZ4c01JWHVSeERsYVh3WldHbFVxM25JbEpr0gFmQVVfeXFMTmMxYmd2QS1sQ05tbHB3bG5wUDdWREYtaDJJM3BycTIzVDYtZFBNRkFxLVEzQnJnTlc1T2dGUmxnMHJUMzRYcHh3Vm1HdlE2QnpwdW94VUd4MU5nSWhZWXVqTUZTbnNn?oc=5"
+        }
+      ],
+      "llm_rank": 8,
+      "outlets": 3,
+      "score": 0.46
+    },
+    {
+      "rank": 8,
+      "category": "경제/정책",
+      "title": "정부, 새해부터 휘발유 최고가격제 해제… 경유·등유는 유지",
+      "summary": "정부가 국제유가 안정 흐름과 국내 석유제품 가격 하락세를 반영해 1월 1일부로 휘발유에 적용되던 최고가격제를 해제했습니다. 다만 서민 난방비 및 물류 부담을 고려해 경유와 등유에 대한 가격 제한 조치는 당분간 유지하기로 결정했습니다.",
+      "why_it_matters": "유류 가격 안정 정책의 연착륙 시험대가 되는 동시에 소비자 주유비 체감 가격 변동에 직접적인 영향을 미칩니다.",
+      "related": [
+        "정유",
+        "SK이노베이션"
+      ],
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "title": "휘발유 최고가격제 1월 1일부로 해제…가격 더 내려갈 듯(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261231135451003"
         },
         {
           "name": "연합뉴스",
-          "title": "방미통위 'YTN 최대주주' 자격 직권취소…유진, 법적대응 예고(종합)",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5YjlOM094RS1ya2lvbnBPenI2TWZocGttMTd0SWZHQUJ4ZDloQ2pzUTRxRWtCX0lTQWs5b2pua0lQWmVCTTZRTDl3Zk1jSXV0a1VFRXhTRjRkYzTSAWBBVV95cUxOVGZ5RVdUSV9aakZpRnF2Y1hrc2Y5QTY4WHNoWE9CV0Z3Nk41UExJNzNaZ3c4QkxORlFTWVlobWpXZ1QyUGhmMGxRaTVNSGRyaXlvY0tJN0VyekF0bEZ0TDI?oc=5"
+          "title": "기름값 급등 막아준 방패 최고가격제…손실보전은 해결할 과제",
+          "link": "https://www.yna.co.kr/view/AKR20261231127700003"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "휘발유 최고가격제 1월 1일부로 해제…경유·등유는 유지",
+          "link": "https://www.yna.co.kr/view/AKR20261231135400003"
+        },
+        {
+          "name": "한겨레",
+          "title": "석유 최고가격제, 새해 첫날 휘발유부터 풀린다…경유·등유는 연장",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFByeGRfejZyUG5USlViemdLYmRVQzQ0cXI1ZjZqdG1vbThjcUtrYWpoR3JjTTQwM0lNaHJ2ZXZ6VE1yZVNRUEdGbnBhdnFPMWlmMEhYNjY3VUF2bUVuc0JnQWsxZjE1M19yRy1QWVVoOVI1QQ?oc=5"
         }
       ],
-      "llm_rank": 9,
-      "outlets": 3,
-      "score": 0.417
+      "llm_rank": 7,
+      "outlets": 2,
+      "score": 0.423
     },
     {
       "rank": 9,
       "category": "산업/기업",
-      "title": "문체부, 복합형 돔구장 후보지로 부산 북항·인천 문학 선정",
-      "summary": "문화체육관광부가 추진하는 스포츠·공연 복합형 돔구장 건립 공모에서 부산 북항과 인천 문학경기장이 최종 후보지로 선정되었습니다. 부산에는 4만 석 이상의 대규모 돔구장이 조성되어 롯데 자이언츠가 홈으로 활용할 예정이며, 인천에는 2만 석 이상의 중규모 돔구장이 들어섭니다. 대구 등 탈락한 지자체에서는 결정에 반발하는 등 지역 간 희비가 엇갈렸습니다.",
-      "why_it_matters": "지역 랜드마크 건립을 통해 대형 K-컬처 공연과 프로스포츠 인프라 확충 및 지역 경제 활성화가 기대됩니다.",
-      "related": [],
+      "title": "모바일 D램 공급가 30% 인상 합의설… 스마트폰 '칩플레이션' 우려",
+      "summary": "삼성전자가 모바일 D램 공급 가격을 최대 30% 인상하기로 주요 고객사와 합의한 것으로 알려지며 1분기 고정거래가격 상승이 전망됩니다. 온디바이스 AI 탑재 증가로 고성능 D램 수요가 급증함에 따라 완제품인 스마트폰 가격 인상 압박도 커지고 있습니다.",
+      "why_it_matters": "메모리 반도체 업계의 판가 인상에 따른 수익성 개선과 IT 기기 소비자 가격 연쇄 인상이 맞물리게 됩니다.",
+      "related": [
+        "반도체",
+        "삼성전자",
+        "SK하이닉스"
+      ],
       "sources": [
         {
-          "name": "연합뉴스",
-          "title": "전재수 \"부산 북항 돔구장 대한민국 심장될 것…후속조치 착수\"",
-          "link": "https://www.yna.co.kr/view/AKR20261231061300051"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "돔구장 유치 무산에 대구시민 '허탈'·'반발'…\"정치적 결정\"",
-          "link": "https://www.yna.co.kr/view/AKR20261231061000053"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "'정부 중규모 복합돔' 선정 인천 문학경기장…\"K컬처 플랫폼\"",
-          "link": "https://www.yna.co.kr/view/AKR20261231056400065"
-        },
-        {
-          "name": "한겨레",
-          "title": "롯데 자이언츠, 2034년부터 돔에서 경기한다",
-          "link": "https://www.hani.co.kr/arti/society/society_general/1294462.html"
-        },
-        {
           "name": "동아일보",
-          "title": "‘스포츠·공연 복합 돔구장’ 부산·인천에 들어선다",
-          "link": "https://www.donga.com/news/Culture/article/all/20261231/135296750/1"
+          "title": "애플마저 30% 인상 수용?…새해 스마트폰 가격 비상",
+          "link": "https://www.donga.com/news/Economy/article/all/20270101/135301663/1"
         },
         {
-          "name": "동아일보",
-          "title": "[속보]‘스포츠·공연 복합 돔구장’ 부산·인천에 들어선다",
-          "link": "https://www.donga.com/news/Society/article/all/20261231/135296695/1"
-        },
-        {
-          "name": "조선일보",
-          "title": "[속보] 문체부, 대규모 돔구장 후보지로 부산 북항 선정...중규모는 인천 문학",
-          "link": "https://www.chosun.com/national/national_general/2026/12/31/56EJCRGREZE2NP37ORETZ3VJJY/"
+          "name": "매일경제",
+          "title": "“스마트폰 교체 계획 미뤄야겠네”…모바일 D램값 최대 21% 상승할 듯",
+          "link": "https://www.mk.co.kr/news/business/12247644"
         }
       ],
-      "llm_rank": 13,
-      "outlets": 4,
-      "score": 0.326
+      "llm_rank": 9,
+      "outlets": 2,
+      "score": 0.337
     },
     {
       "rank": 10,
-      "category": "산업/기업",
-      "title": "공정위, 네이버-두나무 기업결합 불허…20조원대 합종연횡 좌초",
-      "summary": "공정거래위원회가 포털 플랫폼 네이버와 국내 최대 가상자산 거래소 업비트 운영사인 두나무의 기업결합을 최종 불허했습니다. 공정위는 거대 플랫폼과 가상자산 시장 1위 사업자의 결합이 독과점을 심화시킬 우려가 크다고 판단했습니다. 이에 따라 플랫폼 기반 금융 혁신을 추진하던 두 회사의 20조원대 빅딜 구상이 전면 재검토에 들어갔습니다.",
-      "why_it_matters": "빅테크의 디지털 자산 시장 진출에 대한 규제 당국의 엄격한 잣대가 확인되면서 관련 업계의 합종연횡이 위축될 수 있습니다.",
+      "category": "부동산",
+      "title": "새해부터 1주택자 전세대출 규제 강화… 실거주 여부 따라 차등",
+      "summary": "1월 1일부터 수도권 및 규제지역에서 아파트를 보유하고도 실거주하지 않는 1주택자의 신규 전세대출과 만기 연장이 전면 제한됩니다. 전세대출 보증비율도 10%포인트 축소되며 부동산 시장 내 갭투자 차단과 실거주 중심 유도 정책이 본격 시행됩니다.",
+      "why_it_matters": "다주택자뿐만 아니라 비거주 1주택자의 자금 조달 창구가 묶이면서 수도권 임대차 및 갭투자 시장 위축이 불가피합니다.",
       "related": [
-        "NAVER"
+        "은행",
+        "KB금융"
       ],
       "sources": [
         {
-          "name": "KBS",
-          "title": "네이버-두나무, 거물의 결합 ‘불허’…“독과점 우려”",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaQjdfU1VkenZMVkdzYTM3Sjl5VURDOGt5SzAtSEJldXBPVHRHNE1hMm1QSFdzUUZOSjVaYXRfZmo3RWZlN0lxbkNyQm5yMUV5WUVBQlBtOVp3TEpqd29OanlXbFA2dw?oc=5"
+          "name": "매일경제",
+          "title": "“오늘부터 전세대출 꽉 막힌다”…서울 아파트 실거주 안 한 1주택자 규제 강화",
+          "link": "https://www.mk.co.kr/news/economy/12247626"
+        },
+        {
+          "name": "Chosunbiz",
+          "title": "1주택자도 실거주 따라 세금·대출 갈린다… 6월엔 토허제 분수령",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaGtGNUd2MF9zYXFZbVZQQUk3U1d2LUl5Q3VJYmRhOUoxM25NaExSX0hmWFNKRTZkcHB5NWY2Z083TE5MSl9SNjhTd3JIQlJxWDF1RzU5SGVLbmstcGhCbEk5VG5sMmxxaWZYS3I2NFNBampuZVNROE1YQ1IyVFVZME1obEstZThiTlVySUEzQ2o3WjFpeS1vRNIBrAFBVV95cUxQb0duVHFNTWh1YlhmaU1hZEl5TkJ1aXRlMHVHb2pkYW5pdWFHUF9Rcl91Y1V0QWllLVJESkRXeGhnZWtqbDQ3U2UwYmRoTHZUYTRRMW1tcGNzNlVMWjJZSHV1LVAwcFU5WUtEQXdFWG1leG94NVJpaEtydnhSb20wRHhaZ2NYZTdhTUV0Qzg4ZG54QVUxOFRsVTdjNnBtcXBGdlNoNHJBLUZaVVhs?oc=5"
         }
       ],
-      "llm_rank": 8,
+      "llm_rank": 10,
       "outlets": 1,
-      "score": 0.3
+      "score": 0.214
     }
   ],
   "market": {
@@ -458,86 +579,86 @@
         "symbol": "^GSPC",
         "group": "해외 증시 · 미국",
         "decimals": 2,
-        "date": "2026-12-30",
-        "price": 7331.44,
-        "change": -61.96,
-        "change_pct": -0.84,
-        "y1_pct": 6.31,
-        "m1_pct": -0.18,
+        "date": "2026-12-31",
+        "price": 7265.61,
+        "change": -65.83,
+        "change_pct": -0.9,
+        "y1_pct": 6.14,
+        "m1_pct": -1.87,
         "quarters": [
           {
             "label": "26.1Q",
             "start": "2026-01-01",
             "since": "연초",
-            "pct": 7.1,
+            "pct": 6.14,
             "ongoing": false
           },
           {
             "label": "26.2Q",
             "start": "2026-04-01",
             "since": "4/1",
-            "pct": 12.3,
+            "pct": 11.29,
             "ongoing": false
           },
           {
             "label": "26.3Q",
             "start": "2026-07-01",
             "since": "7/1",
-            "pct": -2.24,
+            "pct": -3.12,
             "ongoing": false
           },
           {
             "label": "26.4Q",
             "start": "2026-10-01",
             "since": "10/1",
-            "pct": -4.18,
-            "ongoing": true
+            "pct": -5.04,
+            "ongoing": false
           }
         ],
-        "ytd_pct": 7.1
+        "ytd_pct": 6.14
       },
       {
         "name": "필라델피아 반도체",
         "symbol": "^SOX",
         "group": "해외 증시 · 미국",
         "decimals": 2,
-        "date": "2026-12-30",
-        "price": 9491.35,
-        "change": -143.45,
-        "change_pct": -1.49,
-        "y1_pct": 32.39,
-        "m1_pct": 0.56,
+        "date": "2026-12-31",
+        "price": 9339.92,
+        "change": -151.43,
+        "change_pct": -1.6,
+        "y1_pct": 31.86,
+        "m1_pct": -5.5,
         "quarters": [
           {
             "label": "26.1Q",
             "start": "2026-01-01",
             "since": "연초",
-            "pct": 34.0,
+            "pct": 31.86,
             "ongoing": false
           },
           {
             "label": "26.2Q",
             "start": "2026-04-01",
             "since": "4/1",
-            "pct": 25.08,
+            "pct": 23.08,
             "ongoing": false
           },
           {
             "label": "26.3Q",
             "start": "2026-07-01",
             "since": "7/1",
-            "pct": -33.38,
+            "pct": -34.44,
             "ongoing": false
           },
           {
             "label": "26.4Q",
             "start": "2026-10-01",
             "since": "10/1",
-            "pct": -24.84,
-            "ongoing": true
+            "pct": -26.04,
+            "ongoing": false
           }
         ],
-        "ytd_pct": 34.0
+        "ytd_pct": 31.86
       },
       {
         "name": "닛케이225",
@@ -588,42 +709,42 @@
         "group": "해외 증시 · 중국",
         "decimals": 2,
         "date": "2026-12-31",
-        "price": 3582.24,
-        "change": 19.74,
-        "change_pct": 0.55,
-        "y1_pct": -9.74,
-        "m1_pct": -1.94,
+        "price": 3610.97,
+        "change": 27.4,
+        "change_pct": 0.76,
+        "y1_pct": -9.02,
+        "m1_pct": -1.16,
         "quarters": [
           {
             "label": "26.1Q",
             "start": "2026-01-01",
             "since": "연초",
-            "pct": -9.74,
+            "pct": -9.02,
             "ongoing": false
           },
           {
             "label": "26.2Q",
             "start": "2026-04-01",
             "since": "4/1",
-            "pct": -7.96,
+            "pct": -7.22,
             "ongoing": false
           },
           {
             "label": "26.3Q",
             "start": "2026-07-01",
             "since": "7/1",
-            "pct": -12.51,
+            "pct": -11.81,
             "ongoing": false
           },
           {
             "label": "26.4Q",
             "start": "2026-10-01",
             "since": "10/1",
-            "pct": -6.77,
+            "pct": -6.02,
             "ongoing": false
           }
         ],
-        "ytd_pct": -9.74
+        "ytd_pct": -9.02
       },
       {
         "name": "원/달러",
@@ -631,42 +752,42 @@
         "group": "환율",
         "decimals": 2,
         "date": "2026-12-31",
-        "price": 1333.22,
-        "change": 2.67,
-        "change_pct": 0.2,
-        "y1_pct": -7.28,
-        "m1_pct": 0.7,
+        "price": 1330.31,
+        "change": -0.24,
+        "change_pct": -0.02,
+        "y1_pct": -7.48,
+        "m1_pct": 0.48,
         "quarters": [
           {
             "label": "26.1Q",
             "start": "2026-01-01",
             "since": "연초",
-            "pct": -7.28,
+            "pct": -7.48,
             "ongoing": false
           },
           {
             "label": "26.2Q",
             "start": "2026-04-01",
             "since": "4/1",
-            "pct": -11.32,
+            "pct": -11.51,
             "ongoing": false
           },
           {
             "label": "26.3Q",
             "start": "2026-07-01",
             "since": "7/1",
-            "pct": -13.91,
+            "pct": -14.1,
             "ongoing": false
           },
           {
             "label": "26.4Q",
             "start": "2026-10-01",
             "since": "10/1",
-            "pct": -1.74,
+            "pct": -1.96,
             "ongoing": false
           }
         ],
-        "ytd_pct": -7.28
+        "ytd_pct": -7.48
       },
       {
         "name": "원/엔(100엔)",
@@ -674,85 +795,85 @@
         "group": "환율",
         "decimals": 2,
         "date": "2026-12-31",
-        "price": 819.4,
-        "change": 1.79,
-        "change_pct": 0.22,
-        "y1_pct": -10.87,
-        "m1_pct": -1.15,
+        "price": 815.2,
+        "change": -2.41,
+        "change_pct": -0.29,
+        "y1_pct": -11.33,
+        "m1_pct": -1.66,
         "quarters": [
           {
             "label": "26.1Q",
             "start": "2026-01-01",
             "since": "연초",
-            "pct": -10.87,
+            "pct": -11.33,
             "ongoing": false
           },
           {
             "label": "26.2Q",
             "start": "2026-04-01",
             "since": "4/1",
-            "pct": -13.57,
+            "pct": -14.01,
             "ongoing": false
           },
           {
             "label": "26.3Q",
             "start": "2026-07-01",
             "since": "7/1",
-            "pct": -13.94,
+            "pct": -14.38,
             "ongoing": false
           },
           {
             "label": "26.4Q",
             "start": "2026-10-01",
             "since": "10/1",
-            "pct": -4.84,
+            "pct": -5.33,
             "ongoing": false
           }
         ],
-        "ytd_pct": -10.87
+        "ytd_pct": -11.33
       },
       {
         "name": "WTI 유가",
         "symbol": "CL=F",
         "group": "원자재",
         "decimals": 2,
-        "date": "2026-12-30",
-        "price": 77.74,
-        "change": -1.19,
-        "change_pct": -1.51,
-        "y1_pct": 34.15,
-        "m1_pct": -5.66,
+        "date": "2026-12-31",
+        "price": 80.64,
+        "change": 4.28,
+        "change_pct": 5.61,
+        "y1_pct": 40.44,
+        "m1_pct": -6.68,
         "quarters": [
           {
             "label": "26.1Q",
             "start": "2026-01-01",
             "since": "연초",
-            "pct": 35.39,
+            "pct": 40.44,
             "ongoing": false
           },
           {
             "label": "26.2Q",
             "start": "2026-04-01",
             "since": "4/1",
-            "pct": -22.35,
+            "pct": -19.46,
             "ongoing": false
           },
           {
             "label": "26.3Q",
             "start": "2026-07-01",
             "since": "7/1",
-            "pct": 13.36,
+            "pct": 17.59,
             "ongoing": false
           },
           {
             "label": "26.4Q",
             "start": "2026-10-01",
             "since": "10/1",
-            "pct": -16.29,
-            "ongoing": true
+            "pct": -13.17,
+            "ongoing": false
           }
         ],
-        "ytd_pct": 35.39
+        "ytd_pct": 40.44
       }
     ],
     "groups": [
@@ -4237,40 +4358,38 @@
         ]
       }
     ],
-    "closed": null,
+    "closed": "kr",
     "kr_date": "2026-12-30"
   },
   "digest": {
     "weekly": {
       "news": [
-        "조희대 탄핵 갈등: 대학가 규탄과 野 필리버스터로 정국 극한 대치",
-        "공공기관 지방이전: 140곳 이전 고시 속 한은 노조 등 반발 지속",
-        "미국의 쿠바 공습: 아바나 군사시설 타격으로 국제 안보리 충돌",
-        "사이버 침해 확산: 관세청·클라우드·AI 악용 연쇄 유출 비상"
+        "공공기관 지방이전: 한은 등 2차 이전 계획 관보 고시 및 노조 반발",
+        "대법원장 탄핵 정국: 헌재 탄핵심판 절차 개시 및 여야 극한 대치",
+        "경제정책방향: 정부 내년 민생 안정과 3대 분야 50조원 투입 추진",
+        "일몰법안 처리: 여야 필리버스터 대치 속 주요 법안 연말 진통"
       ],
       "market": [
-        "코스피 혼조 폐장: 미 수출통제와 매도 속 5,177선 마감",
-        "반도체 약세: 미 대중 수출통제법과 메모리 고점론에 투톱 조정",
-        "2차전지·바이오 선방: 연말 반발 매수 유입에 대형주 강세",
-        "환율 및 유가: 지정학 우려 속 환율 1,330원대·WTI 하락세"
+        "메모리 반도체: 미 수출통제법 여파와 고점론 속에 엇갈린 주가 흐름",
+        "자동차·2차전지: CES 피지컬 AI 기대감과 개별 호재로 차별화 반등",
+        "환율 및 유가: 미·이란 지정학적 긴장과 트럼프 발언에 따른 변동성 심화"
       ],
       "days": 7
     },
     "monthly": {
       "news": [
-        "사법부 탄핵 정국: 조희대 대법원장 탄핵안 가결 및 청년·법원 반발",
-        "2차 공공기관 이전: 한은 세종행 포함 발표 속 노조 총파업 불사",
-        "미 대외 압박 지속: 트럼프 방위비·관세 압박과 쿠바 공습 파장",
-        "연쇄 해킹 대란: 금융·공공·기업 전방위 AI 사이버 침해"
+        "정치 사법 갈등: 헌정사상 첫 대법원장 탄핵소추안 가결 및 헌재 심판",
+        "공공기관 이전: 정부의 2차 지방 이전 강행과 한국은행 등 노조 총파업",
+        "경제 성과: 사상 첫 연간 수출 1조 달러 돌파 및 반도체 호황 지속",
+        "대외 통상 리스크: 트럼프 2기 관세 압박 및 미·중 수출통제 강화"
       ],
       "market": [
-        "코스피 롤러코스터: 5,500선 탈환 뒤 AI·긴축 충격에 5,000선 급락",
-        "반도체 급등락: 미국 대중 통제법과 수익성 의구심에 주가 요동",
-        "자동차·방산 차별화: 로보틱스 기대감 및 美 중국차 규제 반사이익",
-        "환율 급등세: 미 긴축 및 위험회피로 원/달러 장중 1,350원 돌파"
+        "코스피 등락: 5,000선 안팎의 롤러코스터 장세 속 연간 20%대 상승",
+        "반도체 주도권: HBM4E 양산 경쟁과 미·중 공급망 규제에 따른 등락",
+        "보안 및 해킹: AI 해킹 사태 연쇄 발생에 따른 사이버 보안주 급등"
       ],
       "days": 30
     }
   },
-  "date": "2026-12-31"
+  "date": "2027-01-01"
 }
