@@ -49,3 +49,50 @@ jobs:
             --jq '.[0] | "\(.createdAt) \(.conclusion) \(.url)"')
           scripts/alert_issue.sh open "[$DAY] 아침 브리핑 미발송" \
             "오늘($DAY) 15:00 KST까지 카톡 발송 기록(KAKAO_SENT_DATE=${SENT:-없음})이 없습니다."$'\n\n'"- 일일 실행이 시작되지 않았거나(스케줄 누락·60일 무활동 비활성화), 발송 기록 저장에 실패했을 수 있습니다(GH_PAT 만료 등)."$'\n'"- 마지막 일일 실행: ${last:-없음}"$'\n\n'"Actions에서 Daily Korea Briefing을 수동 실행하면 바로 보낼 수 있습니다."
+
+      - name: GH_PAT 토큰 점검 (만료·권한)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          OWNER: ${{ github.repository_owner }}
+          PAT: ${{ secrets.GH_PAT }}
+          LABEL: token-expiry
+        run: |
+          # GH_PAT는 카카오 refresh token 자동 갱신과 발송 기록(KAKAO_SENT_DATE)에 쓴다. 문제가 생기면 Issue(token-expiry)로 알린다
+          fix="PC에서 실행: powershell -ExecutionPolicy Bypass -File scripts\\setup_secrets.ps1 -OnlyGhPat (이 저장소 전용 fine-grained 토큰, 권한 Secrets·Variables = Read and write)"
+          problem=""
+          if [ -z "$PAT" ]; then
+            problem="GH_PAT Secret이 없습니다. 카카오 토큰 자동 갱신과 하루 한 번 발송 기록이 동작하지 않습니다."
+          else
+            api() { curl -s -o /dev/null -D "$2" -w '%{http_code}' -H "Authorization: Bearer $PAT" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GH_REPO/$1"; }
+            s1=$(api actions/secrets/public-key /tmp/h1)
+            s2=$(api actions/variables /tmp/h2)
+            echo "Secrets 권한: HTTP $s1, Variables 권한: HTTP $s2"
+            if [ "$s1" = 401 ] || [ "$s2" = 401 ]; then
+              problem="GH_PAT가 만료됐거나 취소되었습니다 (HTTP 401)."
+            elif [ "$s1" != 200 ] || [ "$s2" != 200 ]; then
+              problem="GH_PAT 권한이 부족합니다 (Secrets: HTTP $s1, Variables: HTTP $s2)."
+            else
+              case "$PAT" in
+                github_pat_*) ;;
+                *) echo "::warning::GH_PAT가 모든 저장소에 권한이 있는 토큰(gh 로그인 토큰 또는 classic PAT)입니다. 이 저장소 전용 fine-grained 토큰으로 바꾸세요. $fix" ;;
+              esac
+              exp=$(grep -i '^github-authentication-token-expiration:' /tmp/h1 | cut -d' ' -f2- | tr -d '\r')
+              if [ -n "$exp" ]; then
+                days=$(( ( $(date -d "$exp" +%s) - $(date +%s) ) / 86400 ))
+                echo "GH_PAT 만료: $exp (${days}일 남음)"
+                # 14일 전부터 알리되, 매일 댓글이 쌓이지 않게 14·7·3일 전과 마지막 이틀에만 알린다
+                if [ "$days" -le 14 ] && { [ "$days" -eq 14 ] || [ "$days" -eq 7 ] || [ "$days" -le 3 ]; }; then
+                  problem="GH_PAT가 ${days}일 뒤($exp) 만료됩니다."
+                fi
+              else
+                echo "GH_PAT 만료일 없음"
+              fi
+            fi
+          fi
+          if [ -n "$problem" ]; then
+            scripts/alert_issue.sh open "GH_PAT 토큰 점검 필요" "$problem"$'\n\n'"$fix"
+          else
+            scripts/alert_issue.sh close "GH_PAT 점검 정상 ($(TZ=Asia/Seoul date +%F))."
+          fi

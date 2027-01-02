@@ -126,8 +126,13 @@ jobs:
             if [ -z "$GH_TOKEN" ]; then
               echo "::warning::refresh token이 갱신됐지만 GH_PAT이 없어 Secret을 업데이트하지 못했습니다. README의 토큰 재발급 절차를 따르세요."
             else
-              gh secret set KAKAO_REFRESH_TOKEN --repo "$GITHUB_REPOSITORY" < "$F"
-              echo "KAKAO_REFRESH_TOKEN Secret 업데이트 완료"
+              if gh secret set KAKAO_REFRESH_TOKEN --repo "$GITHUB_REPOSITORY" < "$F"; then
+                echo "KAKAO_REFRESH_TOKEN Secret 업데이트 완료"
+              else
+                echo "::error::카카오 refresh token이 갱신됐지만 KAKAO_REFRESH_TOKEN Secret 저장에 실패했습니다. GH_PAT 만료·권한(Secrets: Read and write)을 확인하고 scripts/setup_secrets.ps1 -OnlyGhPat 로 다시 등록하세요."
+                rm -f "$F"
+                exit 1
+              fi
             fi
             rm -f "$F"
           fi
@@ -198,8 +203,13 @@ jobs:
             if [ -z "$GH_TOKEN" ]; then
               echo "::warning::refresh token이 갱신됐지만 GH_PAT이 없어 Secret을 업데이트하지 못했습니다. README의 토큰 재발급 절차를 따르세요."
             else
-              gh secret set KAKAO_REFRESH_TOKEN --repo "$GITHUB_REPOSITORY" < "$F"
-              echo "KAKAO_REFRESH_TOKEN Secret 업데이트 완료"
+              if gh secret set KAKAO_REFRESH_TOKEN --repo "$GITHUB_REPOSITORY" < "$F"; then
+                echo "KAKAO_REFRESH_TOKEN Secret 업데이트 완료"
+              else
+                echo "::error::카카오 refresh token이 갱신됐지만 KAKAO_REFRESH_TOKEN Secret 저장에 실패했습니다. GH_PAT 만료·권한(Secrets: Read and write)을 확인하고 scripts/setup_secrets.ps1 -OnlyGhPat 로 다시 등록하세요."
+                rm -f "$F"
+                exit 1
+              fi
             fi
             rm -f "$F"
           fi
