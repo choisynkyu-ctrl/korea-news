@@ -116,9 +116,12 @@ def build(d: date) -> dict:
         while x.weekday() >= 5:
             x += pd.Timedelta(days=1)
         return x
-    buy = wk(today.replace(day=day))
+
+    def on_day(x):  # 매수일이 29~31일이면 짧은 달(2월·30일 달)은 말일로 (replace(day=31)은 오류)
+        return x.replace(day=min(day, x.days_in_month))
+    buy = wk(on_day(today))
     if today > buy + pd.Timedelta(days=3):
-        buy = wk((today + pd.offsets.MonthBegin(1)).replace(day=day))
+        buy = wk(on_day(today + pd.offsets.MonthBegin(1)))
     add_monthly = today < buy
     check = is_check_month(cfg, buy.month)
     sp = sp500_1m(md)

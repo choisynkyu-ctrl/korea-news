@@ -1,5 +1,5 @@
-# 연금 포트폴리오 계산용 (pension/ 은 PC 리밸런싱 프로그램과 같은 코드)
-pandas>=2.0,<4
-openpyxl>=3.1,<4
-yfinance>=0.2.40,<2
-numpy
+# 연금 포트폴리오 계산용 (pension/ 은 PC 리밸런싱 프로그램과 같은 코드). 버전 고정 이유는 requirements.txt 참고
+pandas==3.1.2
+openpyxl==3.1.5
+yfinance==1.9.0  # 야후 직접 요청이 실패할 때만 쓰는 2순위. 야후 변경으로 깨지면 먼저 올려 볼 것
+numpy==2.6.0

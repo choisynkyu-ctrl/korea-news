@@ -17,12 +17,14 @@ on:
 
 permissions:
   contents: write
+  pages: read   # Pages 반영 확인
 
 concurrency:
   group: daily-korea
   cancel-in-progress: false
 
 env:
+  PYTHONUNBUFFERED: "1"   # 파이썬 출력을 바로 로그에 찍어 단계 안의 실제 시간 흐름이 보이게 함
   # 하루 한 번만 카톡 발송: 마지막으로 보낸 날짜(저장소 변수, 아래 '발송 기록' 단계가 갱신). 같은 날이면 건너뜀
   KAKAO_SENT_DATE: ${{ vars.KAKAO_SENT_DATE }}
   FORCE_SEND: ${{ inputs.force }}
@@ -58,7 +60,7 @@ jobs:
           echo "sent=$sent" >> "$GITHUB_OUTPUT"
           echo "오늘($DAY): 대시보드 생성=$build, 카톡 이미 보냄=$sent"
 
-      - run: pip install -r requirements.txt -r requirements-portfolio.txt   # 건너뛰는 날도 카톡 단계(발송 여부 확인)에 필요
+      - run: pip install -r requirements.txt -r requirements-portfolio.txt -c constraints.txt   # 건너뛰는 날도 카톡 단계(발송 여부 확인)에 필요
 
       - name: 뉴스·시세 수집 · 선정 · 대시보드 생성
         id: news
@@ -96,9 +98,20 @@ jobs:
           done
           exit 1
 
-      - name: Pages 반영 대기
+      - name: Pages 반영 대기 (방금 push한 커밋이 배포될 때까지, 최대 5분)
         if: steps.push.outcome == 'success'
-        run: sleep 90
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          want=$(git rev-parse HEAD)
+          for i in $(seq 1 30); do
+            got=$(gh api "repos/$GITHUB_REPOSITORY/pages/builds/latest" --jq '"\(.status) \(.commit)"' 2>/dev/null || echo "? ?")
+            if [ "$got" = "built $want" ]; then echo "Pages 반영 완료 (${i}번째 확인)"; exit 0; fi
+            case "$got" in errored*) echo "::warning::Pages 빌드 오류: $got"; exit 0 ;; esac
+            echo "Pages 대기 중: $got"
+            sleep 10
+          done
+          echo "::warning::5분 안에 Pages 반영을 확인하지 못했습니다. 카톡 링크가 잠시 이전 화면을 보여줄 수 있습니다."
 
       - name: 카카오톡 전송 (세계 · 국내 · 연금 한 메시지)
         id: notify
@@ -170,7 +183,7 @@ jobs:
           python-version: "3.12"
           cache: pip
 
-      - run: pip install -r requirements.txt -r requirements-portfolio.txt
+      - run: pip install -r requirements.txt -r requirements-portfolio.txt -c constraints.txt
 
       - name: 매수 수량 다시 계산 (비공개, 커밋 안 함)
         continue-on-error: true

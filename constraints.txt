@@ -1,0 +1,28 @@
+# GitHub Actions 설치용 전체 버전 고정 (직접 쓰지 않는 하위 라이브러리 포함).
+# 2027-01-02 실행에서 실제로 설치된 버전. pip install -r requirements.txt -r requirements-portfolio.txt -c constraints.txt
+beautifulsoup4==4.15.0
+certifi==2026.11.20
+cffi==2.1.1
+charset_normalizer==3.5.3
+curl_cffi==0.18.0
+et-xmlfile==2.0.0
+feedparser==6.0.14
+feedparser-sgmllib==2.2.0
+idna==3.22
+lxml==6.2.1
+numpy==2.6.0
+openpyxl==3.1.5
+pandas==3.1.2
+peewee==4.5.5
+platformdirs==4.16.0
+protobuf==7.37.1
+pycparser==3.13
+python-dateutil==4.0.0
+pytz==2026.6
+requests==2.34.2
+soupsieve==4.1.6
+typing-extensions==4.16.0
+tzdata==2026.6
+urllib3==2.8.1
+websockets==17.4
+yfinance==1.9.0
