@@ -4,7 +4,12 @@ on:
   schedule:
     # 매일 06:20 KST (21:20 UTC). 간밤 미국 증시 마감(06:00 KST) 이후라 해외 지수까지 반영. GitHub 스케줄 지연 + Gemini 무료 등급 혼잡 시 재시도 시간을 고려해 미리 실행.
     - cron: "20 21 * * *"
-  workflow_dispatch: {}   # Actions 탭에서 수동 실행
+  workflow_dispatch:   # Actions 탭에서 수동 실행
+    inputs:
+      force:
+        description: "오늘 이미 카톡을 보냈어도 다시 보내기"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -14,6 +19,9 @@ concurrency:
   cancel-in-progress: false
 
 env:
+  # 하루 한 번만 카톡 발송: 마지막으로 보낸 날짜(저장소 변수, 아래 '발송 기록' 단계가 갱신). 같은 날이면 건너뜀
+  KAKAO_SENT_DATE: ${{ vars.KAKAO_SENT_DATE }}
+  FORCE_SEND: ${{ inputs.force }}
   DASHBOARD_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
   # 세계 뉴스 대시보드 주소 (저장소 변수). 비어 있으면 세계 뉴스 칸은 국내 대시보드로 연결
   WORLD_DASHBOARD_URL: ${{ vars.WORLD_DASHBOARD_URL }}
@@ -77,13 +85,19 @@ jobs:
           KAKAO_CLIENT_SECRET: ${{ secrets.KAKAO_CLIENT_SECRET }}
           KAKAO_REFRESH_TOKEN: ${{ secrets.KAKAO_REFRESH_TOKEN }}
           NEW_REFRESH_TOKEN_FILE: ${{ runner.temp }}/kakao_refresh_token
-        run: python -m src.main notify-all
+          SENT_MARK_FILE: ${{ runner.temp }}/kakao_sent
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          # 발송 기록은 실행 도중(같은 실행의 notify-retry 포함)에도 바뀌므로 지금 값을 다시 읽는다. 못 읽으면 실행 시작 때 값 사용
+          V="$(gh variable get KAKAO_SENT_DATE --repo "$GITHUB_REPOSITORY" 2>/dev/null)" && export KAKAO_SENT_DATE="$V"
+          python -m src.main notify-all
 
-      - name: 카카오 refresh token 자동 갱신
+      - name: 카카오 refresh token 자동 갱신 · 발송 기록 저장
         if: always()
         env:
           GH_TOKEN: ${{ secrets.GH_PAT }}
           F: ${{ runner.temp }}/kakao_refresh_token
+          SENT: ${{ runner.temp }}/kakao_sent
         run: |
           if [ -s "$F" ]; then
             if [ -z "$GH_TOKEN" ]; then
@@ -93,6 +107,16 @@ jobs:
               echo "KAKAO_REFRESH_TOKEN Secret 업데이트 완료"
             fi
             rm -f "$F"
+          fi
+          if [ -s "$SENT" ]; then
+            if [ -z "$GH_TOKEN" ]; then
+              echo "::warning::GH_PAT이 없어 발송 기록을 저장하지 못했습니다. 같은 날 다시 실행되면 카톡이 한 번 더 갈 수 있습니다."
+            else
+              gh variable set KAKAO_SENT_DATE --repo "$GITHUB_REPOSITORY" --body "$(cat "$SENT")" \
+                && echo "발송 기록 저장: $(cat "$SENT")" \
+                || echo "::warning::발송 기록(KAKAO_SENT_DATE) 저장 실패. 같은 날 다시 실행되면 카톡이 한 번 더 갈 수 있습니다."
+            fi
+            rm -f "$SENT"
           fi
 
       - name: 실행 결과 표시
@@ -132,14 +156,20 @@ jobs:
           KAKAO_CLIENT_SECRET: ${{ secrets.KAKAO_CLIENT_SECRET }}
           KAKAO_REFRESH_TOKEN: ${{ secrets.KAKAO_REFRESH_TOKEN }}
           NEW_REFRESH_TOKEN_FILE: ${{ runner.temp }}/kakao_refresh_token
+          SENT_MARK_FILE: ${{ runner.temp }}/kakao_sent
+          GH_TOKEN: ${{ secrets.GH_PAT }}
           WORLD_WAIT_MIN: "2"
-        run: python -m src.main notify-all
+        run: |
+          # 발송 기록은 실행 도중(같은 실행의 notify-retry 포함)에도 바뀌므로 지금 값을 다시 읽는다. 못 읽으면 실행 시작 때 값 사용
+          V="$(gh variable get KAKAO_SENT_DATE --repo "$GITHUB_REPOSITORY" 2>/dev/null)" && export KAKAO_SENT_DATE="$V"
+          python -m src.main notify-all
 
-      - name: 카카오 refresh token 자동 갱신
+      - name: 카카오 refresh token 자동 갱신 · 발송 기록 저장
         if: always()
         env:
           GH_TOKEN: ${{ secrets.GH_PAT }}
           F: ${{ runner.temp }}/kakao_refresh_token
+          SENT: ${{ runner.temp }}/kakao_sent
         run: |
           if [ -s "$F" ]; then
             if [ -z "$GH_TOKEN" ]; then
@@ -149,4 +179,14 @@ jobs:
               echo "KAKAO_REFRESH_TOKEN Secret 업데이트 완료"
             fi
             rm -f "$F"
+          fi
+          if [ -s "$SENT" ]; then
+            if [ -z "$GH_TOKEN" ]; then
+              echo "::warning::GH_PAT이 없어 발송 기록을 저장하지 못했습니다. 같은 날 다시 실행되면 카톡이 한 번 더 갈 수 있습니다."
+            else
+              gh variable set KAKAO_SENT_DATE --repo "$GITHUB_REPOSITORY" --body "$(cat "$SENT")" \
+                && echo "발송 기록 저장: $(cat "$SENT")" \
+                || echo "::warning::발송 기록(KAKAO_SENT_DATE) 저장 실패. 같은 날 다시 실행되면 카톡이 한 번 더 갈 수 있습니다."
+            fi
+            rm -f "$SENT"
           fi

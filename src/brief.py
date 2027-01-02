@@ -4,6 +4,11 @@
   오늘 날짜가 될 때까지 최대 WORLD_WAIT_MIN 분 기다린다. 끝내 안 되면 '준비 중'으로 표시하고 링크만 넣는다.
 - 리스트형 전송이 실패하면 예전처럼 항목별 텍스트 메시지 3개로 보낸다.
 - 매수일 3일 전 ~ 당일에는 비공개 매수 수량 메시지를 하나 더 보낸다 (공개 페이지에는 수량을 싣지 않음).
+- 하루 한 번만 보낸다: 브리핑이 전달되면(또는 전달됐을 수 있으면) SENT_MARK_FILE 에 날짜를 쓰고,
+  워크플로가 저장소 변수 KAKAO_SENT_DATE 로 저장한다. 같은 날 다시 실행되면(수동 실행·notify-retry·늦은 스케줄)
+  건너뛴다. 꼭 다시 보내려면 수동 실행에서 force 를 켠다(FORCE_SEND).
+- 브리핑이 한 번이라도 전달된 뒤의 실패(텍스트 일부, 매수 수량)는 경고만 남기고 실패로 끝내지 않는다.
+  실패로 끝나면 notify-retry 가 브리핑 전체를 다시 보내 중복이 되기 때문이다.
 """
 from __future__ import annotations
 
@@ -55,6 +60,31 @@ def _local(path) -> dict | None:
         return None
 
 
+def _already_sent(d: date) -> bool:
+    force = os.environ.get("FORCE_SEND", "").strip().lower() in ("1", "true", "yes")
+    return os.environ.get("KAKAO_SENT_DATE", "").strip() == d.isoformat() and not force
+
+
+def _mark_sent(d: date) -> None:
+    out = os.environ.get("SENT_MARK_FILE")
+    if out:
+        with open(out, "w", encoding="utf-8") as f:
+            f.write(d.isoformat())
+
+
+def _deliver(token: str, template: dict, d: date) -> None:
+    """메시지 하나를 보내고 발송 기록을 남긴다.
+    응답을 못 받은 경우(ReadTimeout)는 카카오에 이미 전달됐을 수 있어 보낸 것으로 친다(다시 보내면 중복)."""
+    try:
+        _send(token, template)
+    except requests.ReadTimeout:
+        _mark_sent(d)
+        print("::warning::카카오 응답 시간 초과: 메시지가 전달됐을 수 있어 다시 보내지 않습니다. "
+              "카톡에 안 왔으면 Actions에서 force를 켜고 수동 실행하세요.")
+        return
+    _mark_sent(d)
+
+
 def _short(name: str) -> str:
     for k, v in SHORT_ETF:
         if k in name:
@@ -63,6 +93,9 @@ def _short(name: str) -> str:
 
 
 def notify_all(d: date) -> None:
+    if _already_sent(d):
+        print(f"[brief] {d} 브리핑은 이미 보냈습니다. 건너뜁니다 (다시 보내려면 수동 실행에서 force 선택).")
+        return
     base = os.environ["DASHBOARD_URL"].rstrip("/") + "/"
     world_url = os.environ.get("WORLD_DASHBOARD_URL", "").strip()
     pf_url = base + "portfolio/"
@@ -105,14 +138,21 @@ def notify_all(d: date) -> None:
 
     token = refresh_access_token()
     try:
-        _send(token, template)
+        _deliver(token, template, d)
         print("[brief] 리스트 메시지 전송 완료")
     except RuntimeError as e:
         # 접속 자체가 안 된 경우(ConnectionError)는 위로 올려 notify-retry 가 다른 서버에서 다시 보내게 한다
         print(f"[brief] 리스트형 실패 → 텍스트 3개로 보냅니다: {e}")
-        for t, desc, u, _ in items:
-            _send(token, _text_template(f"{md} {t}\n{desc}", u))
-        print("[brief] 텍스트 3개 전송 완료")
+        for i, (t, desc, u, _) in enumerate(items):
+            try:
+                _deliver(token, _text_template(f"{md} {t}\n{desc}", u), d)
+            except Exception as e2:
+                if i == 0:
+                    raise   # 아무것도 안 갔으면 실패로 끝내 notify-retry 가 다시 보내게 한다
+                print(f"::warning::텍스트 {i + 1}/3번째부터 전송 실패 (앞의 {i}개는 전송됨, 중복 방지로 재시도 안 함): {e2}")
+                break
+        else:
+            print("[brief] 텍스트 3개 전송 완료")
 
     # 매수일이 가까우면 비공개 매수 수량
     pv = _local(private_path())
@@ -135,6 +175,10 @@ def notify_all(d: date) -> None:
                 chunks.append(cur)
             else:
                 chunks = [text]
-            for c in chunks:
-                _send(token, {"object_type": "text", "text": c, "link": link(pf_url), "button_title": "포트폴리오 열기"})
-            print("[brief] 매수 수량 메시지 전송")
+            try:
+                for c in chunks:
+                    _send(token, {"object_type": "text", "text": c, "link": link(pf_url), "button_title": "포트폴리오 열기"})
+                print("[brief] 매수 수량 메시지 전송")
+            except Exception as e:
+                # 브리핑은 이미 갔으므로 실패로 끝내지 않는다. 매수일까지는 다음 날 실행에서 다시 보낸다
+                print(f"::warning::매수 수량 메시지 전송 실패 (브리핑은 전송됨): {e}")
