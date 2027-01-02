@@ -239,23 +239,32 @@ def _buy(cash: float, pos: list[Position], target_val: dict[str, float],
     return cash
 
 
-def _buy_fixed(cash: float, pos: list[Position], targets: list[Target]) -> float:
-    """정액분할: 쓸 수 있는 현금을 종목별 월정액 비율로 나눠 각자 살 수 있는 만큼만 삽니다.
+def _buy_fixed(cash: float, pos: list[Position], targets: list[Target], reserve: float = 0.0) -> float:
+    """정액분할: 위험자산은 월정액까지만 사고, 남는 현금은 모두 안전자산(국고채)을 삽니다. 남은 현금 반환.
 
-    1주가 안 되는 남은 돈은 예수금으로 남아 다음 달 같은 비율로 다시 나뉩니다(이월).
+    위험자산을 먼저 계산하고, 안전자산이 여러 개면 남는 현금을 월정액 비율로 나눕니다.
+    reserve(현금버퍼)만큼은 쓰지 않습니다. 1주가 안 되는 남은 돈은 다음 달 안전자산 매수에 더해집니다.
     """
-    tot = sum(t.fixed_amt or 0 for t in targets)
-    if tot <= 0 or cash <= 0:
-        return cash
-    amt = {t.code: (t.fixed_amt or 0) / tot * cash for t in targets}
-    left = cash
-    for p in pos:
-        if p.price and amt.get(p.code, 0) >= p.price:
-            n = int(amt[p.code] // p.price)
-            p.order_qty += n
-            p.order_amt += n * p.price
-            left -= n * p.price
-    return left
+    amt = {t.code: t.fixed_amt or 0 for t in targets}
+    left = cash - reserve
+
+    def buy(p: Position, budget: float) -> float:
+        n = int(min(budget, left) // p.price)
+        if n <= 0:
+            return 0.0
+        p.order_qty += n
+        p.order_amt += n * p.price
+        return n * p.price
+
+    buyable = [p for p in pos if p.price and amt.get(p.code, 0) > 0]
+    for p in buyable:
+        if p.risky:
+            left -= buy(p, amt[p.code])
+    safe = [p for p in buyable if not p.risky]
+    tot, pool = sum(amt[p.code] for p in safe), left
+    for p in safe:
+        left -= buy(p, amt[p.code] / tot * pool)
+    return left + reserve
 
 
 def analyze_account(acc: Account, cfg: Config, md: MarketData, year: int,
@@ -308,7 +317,8 @@ def analyze_account(acc: Account, cfg: Config, md: MarketData, year: int,
                       " (다음 달 [계좌] 분할남은횟수를 1 줄이세요).")
 
     if acc.method == "정액분할":
-        cash = _buy_fixed(cash, pos, targets)
+        reserve = max(0.0, cash) * cfg.settings.get("현금버퍼", 1) / 100
+        cash = _buy_fixed(cash, pos, targets, reserve)
         min_amt = cfg.settings["최소주문금액"]
         for p in pos:
             if 0 < p.order_amt < min_amt:
@@ -319,11 +329,11 @@ def analyze_account(acc: Account, cfg: Config, md: MarketData, year: int,
         for p in pos:
             p.after_w = (p.value + p.order_amt) / after_total if after_total else 0.0
         amts = " + ".join(f"{t.name} {t.fixed_amt:,.0f}" for t in targets if t.fixed_amt)
-        note = (f"정액분할 계좌: 쓸 수 있는 현금을 월정액 비율({amts})로 나눠 매수합니다. "
+        note = (f"정액분할 계좌: 위험자산은 월정액({amts})까지만 사고, 남는 현금은 모두 안전자산을 삽니다. "
                 "1주가 안 되는 남은 돈은 다음 달로 이월됩니다. 매도는 하지 않습니다." + split_note)
         return AccountResult(acc, pos, value, acc.cash + extra, cash, "정액분할", 0.0,
                              sum(t.weight for t in targets if t.risky), sum(p.after_w for p in pos if p.risky),
-                             warnings, glide_note, add_monthly, note, 0.0, held)
+                             warnings, glide_note, add_monthly, note, reserve, held)
 
     target_val = {p.code: p.target_w * total for p in pos}
     if split:  # 목표는 전체 금액 기준, 이번 달은 종목마다 부족분의 1/남은횟수만 채움
