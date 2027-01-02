@@ -13,10 +13,10 @@ import json
 import os
 import sys
 import tempfile
-from datetime import date
+from datetime import date, datetime
 from pathlib import Path
 
-from .config import DOCS, KST
+from .config import DOCS, KR_CLOSE_SETTLED, KST
 
 ROOT = Path(__file__).resolve().parent.parent
 PENSION = ROOT / "pension"
@@ -57,6 +57,29 @@ def _r1(v: float) -> float:
     return round(v * 10) / 10
 
 
+def _is_kr(ticker: str) -> bool:
+    return ticker.endswith((".KS", ".KQ")) or ticker in ("^KS11", "^KQ11")
+
+
+def _drop_intraday(md, now: datetime | None = None) -> None:
+    """국내 장중(15:40 KST 전)에 실행되면 국내 종목·코스피의 오늘 값(장중 시세)을 지워 전날 종가를 쓰게 한다."""
+    import pandas as pd
+
+    now = (now or datetime.now(KST)).astimezone(KST)
+    if (now.hour, now.minute) >= KR_CLOSE_SETTLED:
+        return
+    today = pd.Timestamp(now.date())
+    kr = [t for t in md.close.columns if _is_kr(t)]
+    if not kr:
+        return
+    close, adj = md.close.copy(), md.adj.copy()
+    close.loc[close.index >= today, kr] = float("nan")
+    adj.loc[adj.index >= today, [t for t in kr if t in adj.columns]] = float("nan")
+    close = close.dropna(how="all")
+    md.close, md.adj = close, adj.reindex(close.index)
+    print(f"[portfolio] 국내 장중 실행({now:%H:%M} KST): 오늘 국내 시세 제외, 전날 종가 사용")
+
+
 def build(d: date) -> dict:
     sys.path.insert(0, str(PENSION))
     import market  # noqa: E402  (pension/market.py)
@@ -74,6 +97,7 @@ def build(d: date) -> dict:
     etf = [market.yahoo_ticker(c) for c in codes]
     tickers = list(dict.fromkeys(etf + [t for t, _, _ in market.MARKET_INDICATORS]))
     md = market.fetch(tickers, etf)
+    _drop_intraday(md)
 
     def closes(code: str) -> tuple[float | None, float | None, str]:
         s = md.close.get(market.yahoo_ticker(code))

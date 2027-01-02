@@ -3,6 +3,8 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 KST = ZoneInfo("Asia/Seoul")
+# 국내 정규장 종가가 확정된 것으로 보는 시각 (15:30 마감 + 동시호가·정정 여유). 이 전에 실행되면 오늘 시세는 장중 값이라 쓰지 않는다.
+KR_CLOSE_SETTLED = (15, 40)
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"              # GitHub Pages 루트

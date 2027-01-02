@@ -8,7 +8,7 @@ from datetime import date, datetime, timedelta, timezone
 
 import requests
 
-from .config import ALL_GROUP, CHART_RANGE, INDICES, PERIOD_RETURNS, QUARTERS, SCALE, STOCK_GROUPS, TOP_N
+from .config import ALL_GROUP, CHART_RANGE, INDICES, KR_CLOSE_SETTLED, KST, PERIOD_RETURNS, QUARTERS, SCALE, STOCK_GROUPS, TOP_N
 
 CHART = "https://query1.finance.yahoo.com/v8/finance/chart/{symbol}"
 NAVER = "https://m.stock.naver.com/api/stock/{code}/{kind}"
@@ -45,6 +45,12 @@ def _series(symbol: str) -> list[tuple[str, float]]:
             out[-1] = (d, v)
         elif not out or out[-1][0] < d:
             out.append((d, v))
+    # GitHub 스케줄이 늦어 국내 장중에 실행되면 오늘 값은 장중 시세다: 확정 종가만 남긴다
+    if off == timedelta(hours=9):
+        now = datetime.now(KST)
+        if (now.hour, now.minute) < KR_CLOSE_SETTLED:
+            today = now.date().isoformat()
+            out = [p for p in out if p[0] < today]
     return out
 
 
