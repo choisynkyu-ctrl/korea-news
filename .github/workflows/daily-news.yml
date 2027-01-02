@@ -190,3 +190,43 @@ jobs:
             fi
             rm -f "$SENT"
           fi
+
+  # 실패 알림: 카톡이 끝내 안 갔거나 뉴스·포트폴리오·대시보드 push가 실패하면 GitHub Issue를 열어
+  # 메일·GitHub 앱으로 알린다 (카톡이 막혀도 받을 수 있는 경로). 정상으로 끝나면 열린 실패 Issue를 닫는다.
+  alert:
+    needs: [run, notify-retry]
+    if: always() && needs.run.result != 'cancelled'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: scripts
+
+      - name: 실패 Issue 열기 / 정상이면 닫기
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          OWNER: ${{ github.repository_owner }}
+          RUN_RESULT: ${{ needs.run.result }}
+          NOTIFY: ${{ needs.run.outputs.notify }}
+          RETRY: ${{ needs.notify-retry.result }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          DAY=$(TZ=Asia/Seoul date +%F)
+          problems=""
+          if [ "$NOTIFY" != "success" ] && [ "$RETRY" != "success" ]; then
+            problems+="- 카카오톡 브리핑 발송 실패 (1차: ${NOTIFY:-실행 안 됨}, 재시도: ${RETRY:-없음}). 카카오 refresh token 만료(invalid_grant)나 접속 차단 여부를 확인하세요."$'\n'
+          fi
+          if [ "$RUN_RESULT" != "success" ]; then
+            problems+="- 실행 작업이 실패로 끝났습니다 (${RUN_RESULT}). 뉴스 생성·포트폴리오·대시보드 push 중 실패한 단계를 로그에서 확인하세요."$'\n'
+          fi
+          if [ -n "$problems" ]; then
+            scripts/alert_issue.sh open "[$DAY] 아침 브리핑 실패" \
+              "$DAY 아침 브리핑 실행에 문제가 있습니다."$'\n\n'"${problems}"$'\n'"실행 로그: $RUN_URL"
+          else
+            scripts/alert_issue.sh close "$DAY 실행이 정상으로 끝나 닫습니다. ($RUN_URL)"
+          fi

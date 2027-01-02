@@ -1,0 +1,51 @@
+name: Daily Briefing Watchdog
+
+# 일일 실행이 아예 시작되지 않거나(스케줄 누락·비활성화) 발송 기록이 남지 않은 날을 잡는다.
+# 일일 실행 안의 실패 알림(alert 작업)은 실행이 돌아야만 동작하므로, 이 감시는 따로 돈다.
+on:
+  schedule:
+    - cron: "0 6 * * *"   # 15:00 KST. 06:20 예정 실행이 몇 시간 늦어도 이때까지는 끝나 있어야 한다
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  issues: write
+  actions: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: scripts
+
+      - name: 오늘 카톡 발송 여부 확인
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          OWNER: ${{ github.repository_owner }}
+          SENT: ${{ vars.KAKAO_SENT_DATE }}
+        run: |
+          DAY=$(TZ=Asia/Seoul date +%F)
+          if [ "$SENT" = "$DAY" ]; then
+            echo "오늘($DAY) 브리핑 발송됨"
+            exit 0
+          fi
+          active=$(gh run list --workflow daily-news.yml --limit 5 --json status --jq '[.[] | select(.status != "completed")] | length')
+          if [ "$active" -gt 0 ]; then
+            echo "::warning::오늘 브리핑이 아직 안 나갔지만 일일 실행이 진행 중입니다. 실패하면 그 실행의 alert 작업이 알립니다."
+            exit 0
+          fi
+          # 일일 실행의 alert 작업이 최근 12시간 안에 이미 알렸으면 중복으로 알리지 않는다
+          recent=$(gh issue list --label daily-failure --state open --json updatedAt \
+            --jq '[.[] | select((.updatedAt | fromdateiso8601) > (now - 43200))] | length')
+          if [ "$recent" -gt 0 ]; then
+            echo "이미 열린 실패 Issue가 최근에 갱신됨: 건너뜀"
+            exit 0
+          fi
+          last=$(gh run list --workflow daily-news.yml --limit 1 --json createdAt,conclusion,url \
+            --jq '.[0] | "\(.createdAt) \(.conclusion) \(.url)"')
+          scripts/alert_issue.sh open "[$DAY] 아침 브리핑 미발송" \
+            "오늘($DAY) 15:00 KST까지 카톡 발송 기록(KAKAO_SENT_DATE=${SENT:-없음})이 없습니다."$'\n\n'"- 일일 실행이 시작되지 않았거나(스케줄 누락·60일 무활동 비활성화), 발송 기록 저장에 실패했을 수 있습니다(GH_PAT 만료 등)."$'\n'"- 마지막 일일 실행: ${last:-없음}"$'\n\n'"Actions에서 Daily Korea Briefing을 수동 실행하면 바로 보낼 수 있습니다."
