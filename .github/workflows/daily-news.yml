@@ -2,8 +2,12 @@ name: Daily Korea Briefing
 
 on:
   schedule:
-    # 매일 06:20 KST (21:20 UTC). 간밤 미국 증시 마감(06:00 KST) 이후라 해외 지수까지 반영. GitHub 스케줄 지연 + Gemini 무료 등급 혼잡 시 재시도 시간을 고려해 미리 실행.
-    - cron: "20 21 * * *"
+    # 매일 06:22 KST (21:22 UTC). 간밤 미국 증시 마감(06:00 KST) 이후라 해외 지수까지 반영.
+    # GitHub 예약 실행은 늦거나 빠질 수 있어 07:12·08:12 KST에도 예약한다. 이미 만든·보낸 날은 금방 끝난다
+    # (세계 뉴스 21:17·22:07·23:07 UTC보다 몇 분 뒤, 혼잡한 정각·30분은 피함).
+    - cron: "22 21 * * *"
+    - cron: "12 22 * * *"
+    - cron: "12 23 * * *"
   workflow_dispatch:   # Actions 탭에서 수동 실행
     inputs:
       force:
@@ -40,17 +44,35 @@ jobs:
           python-version: "3.12"
           cache: pip
 
-      - run: pip install -r requirements.txt -r requirements-portfolio.txt
+      - name: 오늘 할 일 확인 (이미 만든 날은 대시보드 생성을 건너뜀)
+        id: plan
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          DAY=$(TZ=Asia/Seoul date +%F)
+          SENT_NOW="$KAKAO_SENT_DATE"
+          V="$(gh variable get KAKAO_SENT_DATE --repo "$GITHUB_REPOSITORY" 2>/dev/null)" && SENT_NOW="$V"
+          if [ -f "docs/data/$DAY.json" ] && [ "$FORCE_SEND" != "true" ]; then build=false; else build=true; fi
+          if [ "$SENT_NOW" = "$DAY" ]; then sent=true; else sent=false; fi
+          echo "build=$build" >> "$GITHUB_OUTPUT"
+          echo "sent=$sent" >> "$GITHUB_OUTPUT"
+          echo "오늘($DAY): 대시보드 생성=$build, 카톡 이미 보냄=$sent"
+
+      - run: pip install -r requirements.txt -r requirements-portfolio.txt   # 건너뛰는 날도 카톡 단계(발송 여부 확인)에 필요
 
       - name: 뉴스·시세 수집 · 선정 · 대시보드 생성
         id: news
+        if: steps.plan.outputs.build == 'true'
         continue-on-error: true   # 실패해도 포트폴리오·세계 뉴스는 보낸다 (맨 끝에서 실행을 실패로 표시)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_BUDGET_MIN: "30"   # Gemini 대기 총 한도. 작업 한도 60분 중 카톡 단계(세계 뉴스 대기 최대 25분) 몫을 남긴다
         run: python -m src.main build
 
       - name: 연금 포트폴리오 (전날 종가, 공개 페이지는 비중 %만)
         id: portfolio
+        # 대시보드를 이미 만든 날에도 카톡을 아직 안 보냈으면 매수 수량(비공개 파일)을 위해 다시 계산한다 (커밋은 안 함)
+        if: steps.plan.outputs.build == 'true' || steps.plan.outputs.sent != 'true'
         continue-on-error: true
         env:
           PORTFOLIO_XLSX_B64: ${{ secrets.PORTFOLIO_XLSX_B64 }}
@@ -58,6 +80,7 @@ jobs:
 
       - name: 대시보드 커밋 (GitHub Pages 반영)
         id: push
+        if: steps.plan.outputs.build == 'true'
         continue-on-error: true   # push가 끝내 실패해도 카톡은 보낸다 (맨 끝에서 실행을 실패로 표시)
         run: |
           git config user.name "github-actions[bot]"

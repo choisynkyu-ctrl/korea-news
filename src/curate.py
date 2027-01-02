@@ -78,24 +78,41 @@ def _format_candidates(items: list[dict]) -> str:
 
 
 class Busy(Exception):
-    """일시적 혼잡(429/5xx) — 나중에 다시 시도할 가치가 있음."""
+    """일시적 혼잡(429/5xx, 연결 문제) — 나중에 다시 시도할 가치가 있음."""
+
+
+# 응답 대기 한도(초). 예전 300초는 혼잡 때 한 번에 5분씩 묶여 build가 20분 넘게 걸렸다
+CONNECT_TIMEOUT, READ_TIMEOUT = 10, 120
+# build 한 번에 Gemini에 쓸 수 있는 총 시간(분). 넘기면 더 기다리지 않고 실패 처리해 작업 시간 초과(강제 종료)를 막는다
+BUDGET_MIN = float(os.environ.get("GEMINI_BUDGET_MIN", "30"))
+_START = time.monotonic()
+
+
+def time_left() -> float:
+    """남은 Gemini 시간(초)."""
+    return BUDGET_MIN * 60 - (time.monotonic() - _START)
 
 
 def _call(model: str, prompt: str) -> dict:
+    """Gemini 1회 호출. 혼잡이면 Busy, 그 밖의 오류(모델 없음, 하루 한도 소진 등)는 RuntimeError."""
     body = {
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
         "generationConfig": {"responseMimeType": "application/json", "temperature": 0.3},
     }
     headers = {"x-goog-api-key": os.environ["GEMINI_API_KEY"]}
+    read = max(10, min(READ_TIMEOUT, time_left()))
     try:
-        r = requests.post(API.format(model=model), headers=headers, json=body, timeout=300)
+        r = requests.post(API.format(model=model), headers=headers, json=body, timeout=(CONNECT_TIMEOUT, read))
     except requests.RequestException as e:
-        raise Busy(str(e))
+        raise Busy(type(e).__name__)
     if r.status_code == 200:
         data = r.json()
         text = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"])
-        print(f"[curate] {model} 사용, tokens={data.get('usageMetadata', {})}")
+        print(f"[gemini] {model} 사용, tokens={data.get('usageMetadata', {})}")
         return json.loads(text)
+    # 하루 사용량 소진(429 + PerDay 한도)은 오늘 안에 풀리지 않으므로 기다리지 않는다
+    if r.status_code == 429 and "PerDay" in r.text:
+        raise RuntimeError("하루 사용 한도 소진 (429 PerDay)")
     if r.status_code in (429, 500, 502, 503, 504):
         raise Busy(f"{r.status_code}")
     raise RuntimeError(f"오류 {r.status_code}: {r.text[:300]}")
@@ -124,25 +141,40 @@ def _validate(data: dict) -> None:
 
 
 def generate(prompt: str, validate, rounds: int = 8, tag: str = "curate") -> dict:
-    """모델을 번갈아 가며 호출. 무료 등급 혼잡(503) 시 rounds번까지 기다렸다 재시도 (8회면 최대 약 20분)."""
+    """모델을 번갈아 가며 Gemini를 호출한다. 무료 등급은 혼잡 시 503을 자주 주므로
+    rounds번까지 기다렸다 재시도하되, 전체 시간은 BUDGET_MIN 분을 넘기지 않는다.
+    - 모델 없음·하루 한도 소진(RuntimeError): 그 모델은 이번 실행에서 제외
+    - 응답 형식 오류(JSON·필드 누락): 한 번은 봐주고 다음 라운드에 다시 시도, 두 번째면 제외"""
     models = list(MODELS)
+    strikes: dict[str, int] = {}
     errors: list[str] = []
     for rnd in range(rounds):
         for model in list(models):
+            if time_left() < 20:
+                break
             try:
                 data = _call(model, prompt)
                 validate(data)
                 return data
             except Busy as e:
-                print(f"[{tag}] {model} 혼잡({e})")
-            except Exception as e:
-                print(f"[{tag}] {model} 실패: {e}")
+                print(f"[{tag}] {model} 혼잡({e})", flush=True)
+            except RuntimeError as e:
+                print(f"[{tag}] {model} 제외: {e}", flush=True)
                 errors.append(f"{model}: {e}")
                 models.remove(model)
-        if not models or rnd == rounds - 1:
+            except Exception as e:  # 응답 형식 오류
+                strikes[model] = strikes.get(model, 0) + 1
+                print(f"[{tag}] {model} 응답 형식 오류 {strikes[model]}회: {e}", flush=True)
+                errors.append(f"{model}: {e}")
+                if strikes[model] >= 2:
+                    models.remove(model)
+        left = time_left()
+        if not models or rnd == rounds - 1 or left < 60:
+            if left < 60:
+                errors.append(f"시간 한도({BUDGET_MIN:g}분) 도달")
             break
-        wait = min(30 * (rnd + 1), 240)
-        print(f"[{tag}] 모든 모델 혼잡, {wait}초 후 다시 시도 ({rnd + 1}/{rounds})")
+        wait = min(30 * (rnd + 1), 240, left - 50)
+        print(f"[{tag}] 모든 모델 혼잡, {wait:.0f}초 후 다시 시도 ({rnd + 1}/{rounds}, 남은 시간 {left / 60:.1f}분)", flush=True)
         time.sleep(wait)
     raise RuntimeError("Gemini 호출 실패 (혼잡 또는 오류):\n" + "\n".join(errors))
 
